@@ -1,9 +1,9 @@
 {
-  "uppdaterad": "2026-11-27T13:24:46.225Z",
-  "antal": 381,
+  "uppdaterad": "2026-11-28T12:38:56.643Z",
+  "antal": 388,
   "kallor": {
     "Stockholms stadsbibliotek": {
-      "antal": 385,
+      "antal": 392,
       "fel": null
     },
     "kultur.stockholm": {
@@ -13,99 +13,6 @@
   },
   "utan_koordinat": 1,
   "evenemang": [
-    {
-      "id": "bib-wddbr81wd7i5j122wps7lvle",
-      "titel": "Fredagsmys",
-      "beskrivning": "Fredagsmys på biblioteket för dig som går på lågstadiet. Kom och lyssna på en bok, fika och pyssla lite!",
-      "arrangor": "Rinkeby bibliotek",
-      "plats": "Rinkeby bibliotek",
-      "stadsdel": null,
-      "lat": 59.38875,
-      "lon": 17.92707,
-      "datum": "2026-11-27",
-      "slutdatum": "2026-11-27",
-      "starttid": "15:00",
-      "sluttid": "16:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 7,
-        "till": 9,
-        "kalla": "skolstadium i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Bokklubb",
-      "underkategori": "Skaparverkstad",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjefredagar_1_818ecce31c.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/fredagsmys-18",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-f5k6rtta58o8xp4byvts3nhm",
-      "titel": "Helgpyssel",
-      "beskrivning": "Fredagar och lördagar är bibliotekets aktivitetsrum\nöppet för pyssel. \nAlla åldrar är välkomna men yngre barn behöver ha sällskap av en vuxen.",
-      "arrangor": "Stadsbiblioteket Spelbomskan",
-      "plats": "Stadsbiblioteket Spelbomskan",
-      "stadsdel": null,
-      "lat": 59.34327,
-      "lon": 18.05349,
-      "datum": "2026-11-27",
-      "slutdatum": "2026-11-27",
-      "starttid": "15:00",
-      "sluttid": "17:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_pyssel_d0d2294e63.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/helgpyssel-58",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-c3p0sc797gkvkpph16orycla",
-      "titel": "Familjefredag",
-      "beskrivning": "Varje vecka bjuder vi in till Familjefredag med aktiviteter för familjer med barn 0-5 år. Vi erbjuder en varierad mix av sagostunder, filmvisning, boktips och annat roligt, med ett nytt tema varje vecka. Välkomna!",
-      "arrangor": "Tensta bibliotek",
-      "plats": "Tensta bibliotek",
-      "stadsdel": null,
-      "lat": 59.39541,
-      "lon": 17.8978,
-      "datum": "2026-11-27",
-      "slutdatum": "2026-11-27",
-      "starttid": "16:00",
-      "sluttid": "16:45",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 0,
-        "till": 5,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": "Teater",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_56_5dbcf17bec.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/familjefredag-30",
-      "kalla": "Stockholms stadsbibliotek"
-    },
     {
       "id": "bib-bmanxnzjnafp935fivo20m9h",
       "titel": "Helgpyssel",
@@ -138,68 +45,6 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
-      "id": "bib-j2qi3sjdzgijj5x2dbcwyujx",
-      "titel": "Extraöppet för familjer med NPF",
-      "beskrivning": "Välkommen till oss på extraöppet för familjer med NPF, neuropsykiatriska funktionsnedsättningar såsom autismspektrumtillstånd, ADHD, ADD och liknande diagnoser. Bekanta er med biblioteket i lugn och ro, på era egna villkor. Det finns bibliotekarier på plats som kan hjälpa till med frågor om biblioteket, böcker och hur ni lånar. Det är bara att komma och gratis.",
-      "arrangor": "Stadsbiblioteket Spelbomskan",
-      "plats": "Stadsbiblioteket Spelbomskan",
-      "stadsdel": null,
-      "lat": 59.34327,
-      "lon": 18.05349,
-      "datum": "2026-11-28",
-      "slutdatum": "2026-11-28",
-      "starttid": "10:00",
-      "sluttid": "11:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Funktionsnedsättning",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_6b818c33_9b51_4ffc_abe0_e8fc49b6d774_52c60ef814.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-157",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-q0r7rutg1frkss2oakkf7ysg",
-      "titel": "Extraöppet för familjer med NPF",
-      "beskrivning": "Under hösten och våren har Hässelby gårds bibliotek extra öppet bara för familjer med NPF (neuropsykiatriska funktionsnedsättningar, till exempel autimsspektrumtillstånd, ADHD, ADD, och liknande diagnoser) under några lördagar. En möjlighet att bekanta er med biblioteket i lugn och ro på egna villkor. Det finns fika och enkelt pyssel för den som vill. Allt är gratis. Ingen föranmälan behövs till extraöppet på lördagar - det är bara att komma. Varmt välkomna!",
-      "arrangor": "Hässelby gårds bibliotek",
-      "plats": "Hässelby gårds bibliotek",
-      "stadsdel": null,
-      "lat": 59.36763,
-      "lon": 17.84372,
-      "datum": "2026-11-28",
-      "slutdatum": "2026-11-28",
-      "starttid": "10:00",
-      "sluttid": "11:00",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Funktionsnedsättning",
-      "underkategori": "Funktionsnedsättning",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_6b818c33_9b51_4ffc_abe0_e8fc49b6d774_ae06eeb514.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-171",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
       "id": "bib-srnxd1oz6mq30z6i3hj1mm5b",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag ställer fram pyssel till barn och deras vuxna. Pysslet står framme under bibliotekets öppettider och kan variera, ibland är det papperspyssel, pärlor, lera eller något annat klurigt att göra tillsammans. Varmt välkommen!",
@@ -228,68 +73,6 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjeloerdag_eb9ca0daee.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-85",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-yv5hp19sly4m8hddehpx15gr",
-      "titel": "Prova Gelli Print!",
-      "beskrivning": "Kom och prova att trycka fina mönster på papper med gelli plates! Kanske vill du göra ett snyggt julkort?\n\nAlla är välkomna att trycka mellan kl. 11 och 13. Pysslet passar allra bäst för barn i skolåldern, men yngre barn klarar detta med hjälp av sin medföljande vuxna person!\nMellan kl. 10 och 11 har vi extraöppet för familjer med NPF. Även då är det gelli plate tryck.",
-      "arrangor": "Hässelby gårds bibliotek",
-      "plats": "Hässelby gårds bibliotek",
-      "stadsdel": null,
-      "lat": 59.36763,
-      "lon": 17.84372,
-      "datum": "2026-11-28",
-      "slutdatum": "2026-11-28",
-      "starttid": "10:00",
-      "sluttid": "13:00",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": "Funktionsnedsättning",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_gelli_print_jul_72ffa54698.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/prova-gelli-print-2",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-b4ceu4ow95ejvso5gisxu5xy",
-      "titel": "Sång- och sagostund",
-      "beskrivning": "Vi läser, sjunger och ramsar ihop. Välkomna!",
-      "arrangor": "Vällingby bibliotek",
-      "plats": "Vällingby bibliotek",
-      "stadsdel": null,
-      "lat": 59.36245,
-      "lon": 17.8705,
-      "datum": "2026-11-28",
-      "slutdatum": "2026-11-28",
-      "starttid": "10:30",
-      "sluttid": "11:00",
-      "aterkommande": false,
-      "kraverBokning": true,
-      "alder": {
-        "fran": 1,
-        "till": 3,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": "Sångstund",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Sang_och_sagostund2026_8f2541a25c.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/sang-och-sagostund-2",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -383,161 +166,6 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_2_84dc72bf19.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lust-att-skapa-lordagar-for-barn-och-deras-vuxna-12",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-cd3km8bhm0e4qajf881opycy",
-      "titel": "Elevkonsert med Kulturskolan",
-      "beskrivning": "Välkommen på elevkonsert med Kulturskolan! Passa också på att träffa Kulturskolans pedagoger och få reda på mer om vilka kurser som erbjuds.",
-      "arrangor": "Tensta bibliotek",
-      "plats": "Tensta bibliotek",
-      "stadsdel": null,
-      "lat": 59.39541,
-      "lon": 17.8978,
-      "datum": "2026-11-28",
-      "slutdatum": "2026-11-28",
-      "starttid": "12:00",
-      "sluttid": "13:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Musik",
-      "underkategori": "Övrigt",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_60_6475fbbc87.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/elevkonsert-med-kulturskolan-16",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-rl4c8v2upr0zpoz5dkgl6knn",
-      "titel": "Öppen Kulturskola - Sagostund med gestaltning",
-      "beskrivning": "Öppen Kulturskola är en plats där du får upptäcka teater, konst och musik, prova på och utveckla ditt eget skapande. Med nyfikenhet och glädje får barnen utforska olika konstformer tillsammans med Kulturskolans pedagoger.",
-      "arrangor": "Tranströmerbiblioteket",
-      "plats": "Tranströmerbiblioteket",
-      "stadsdel": null,
-      "lat": 59.31458,
-      "lon": 18.07293,
-      "datum": "2026-11-28",
-      "slutdatum": "2026-11-28",
-      "starttid": "12:00",
-      "sluttid": "13:00",
-      "aterkommande": false,
-      "kraverBokning": true,
-      "alder": {
-        "fran": 6,
-        "till": 7,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Teater",
-      "underkategori": "Övrigt",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_oeppen_kulturskola_06182f08a1.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/oppen-kulturskola-sagostund-med-gestaltning-5",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-dun823posvuoucjp4tr37c4y",
-      "titel": "Arab film festival - nära dig",
-      "beskrivning": "Den här Familjelördagen visar vi kortfilmen The Escape to School. Arabiskt tal med svensk text. Du kan läsa mer om filmen nedan. Välkommen!",
-      "arrangor": "Bredängs bibliotek",
-      "plats": "Bredängs bibliotek",
-      "stadsdel": null,
-      "lat": 59.29464,
-      "lon": 17.934,
-      "datum": "2026-11-28",
-      "slutdatum": "2026-11-28",
-      "starttid": "13:00",
-      "sluttid": "13:30",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Film",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_School_876ffe4b82.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/arab-filmfestival-nara-dig-3",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-qa02xmxv5v98azd55np53w3x",
-      "titel": "Sagostund på finska",
-      "beskrivning": "Välkommen på en sagostund på finska! För alla barnfamiljer. Drop in! Ingen föranmälan behövs.",
-      "arrangor": "Östermalms bibliotek, Fältöversten",
-      "plats": "Östermalms bibliotek, Fältöversten",
-      "stadsdel": null,
-      "lat": 59.34011,
-      "lon": 18.09168,
-      "datum": "2026-11-28",
-      "slutdatum": "2026-11-28",
-      "starttid": "13:00",
-      "sluttid": "13:20",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_pa_finska_1_4e2a7d580f.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-finska-6",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-agaupjmua5g7z3ip99gjyjhq",
-      "titel": "Sagostund",
-      "beskrivning": "Välkommen till Rinkeby bibliotek och lyssna på saga! Vi läser bilderböcker som passar barn cirka 3-8 år, men givetvis är alla välkomna och vuxna får gärna lyssna tillsammans med sina barn!",
-      "arrangor": "Rinkeby bibliotek",
-      "plats": "Rinkeby bibliotek",
-      "stadsdel": null,
-      "lat": 59.38875,
-      "lon": 17.92707,
-      "datum": "2026-11-28",
-      "slutdatum": "2026-11-28",
-      "starttid": "13:00",
-      "sluttid": "13:30",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": 8,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bebissagostund_Kista_8965109d3b.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-415",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -2925,6 +2553,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-67",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-fncsc5cjjn9ekfzchoyibehw",
+      "titel": "Sagostund på japanska",
+      "beskrivning": "みんなでおいでよ「読み聞かせ」日本語　\n読み聞かせ、手遊び、歌を歌いながら日本語で一緒に楽しみましょう。\n対象年齢:幼児3〜5歳くらい(必ず大人の方同伴でお願いします)\nVi läser, leker och sjunger tillsammans\nPassar barn ca 3 till 5 år och deras föräldrar.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2026-12-05",
+      "slutdatum": "2026-12-05",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 5,
+        "kalla": "spann med till i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_kategori_sagostund2_f72f56f9f3.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-japanska-11",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -8012,37 +7671,6 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
-      "id": "bib-salh827wktbc5semhzq5198v",
-      "titel": "Läxhjälp",
-      "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
-      "arrangor": "Kista bibliotek",
-      "plats": "Kista bibliotek",
-      "stadsdel": null,
-      "lat": 59.40217,
-      "lon": 17.94552,
-      "datum": "2026-12-17",
-      "slutdatum": "2026-12-17",
-      "starttid": "17:00",
-      "sluttid": "19:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_d4c36ea5c0.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1230",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
       "id": "bib-v98x0hbt4xae7j7s41pnedne",
       "titel": "Läs för Bruno!",
       "beskrivning": "Vill du ha en fyrbent kompis som sällskap när du läser? Nu har du chansen! Läshunden Bruno besöker Kungsholmens bibliotek Internationella biblioteket tillsammans med sin ägare. Ett barn får läsa högt eller berätta om en bok i cirka 10 minuter, sedan finns det möjlighet att klappa eller umgås med Bruno i cirka 5 minuter. Lässtunden sker i bibliotekets ateljé. Bokningen till lässtunden ska göras av en vuxen som har möjlighet att närvara under lässtunden. För barn 6-12 år.",
@@ -8071,6 +7699,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Omslagsbild_foer_laeshund_Bruno_8ca1bb80e6.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/las-for-bruno-13",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-rxeflmpyzktixu8kl2sct7ix",
+      "titel": "Familjemysfredag med Julpyssel!",
+      "beskrivning": "Varmt välkomna till årets sista familjemysfredag på biblioteket! \n\nDenna gång dukar vi upp borden ute i biblioteken med material så att du tillsammans med ditt barn kan julpyssla.",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2026-12-18",
+      "slutdatum": "2026-12-18",
+      "starttid": "15:00",
+      "sluttid": "17:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_julpyssel_webb_4d18a06b7f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjemysfredag-med-julpyssel-1",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9593,6 +9252,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-bzmbihmrle2w3twsv8poql9m",
+      "titel": "Torsdagsklubben",
+      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-01-21",
+      "slutdatum": "2027-01-21",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-161",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-gxzr2lvj48i9ol9f77w7m58v",
       "titel": "Familjehelg",
       "beskrivning": "Varje lördag och söndag klockan 11 och 15 dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Det kan bli allt från sagostund, pyssel eller kanske ett spel. Ingen föranmälan behövs.",
@@ -9807,6 +9497,37 @@
       "underkategori": "Rim och ramsor",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babysang_490de91f58.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/babysang-190",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-v57oy0qf0bbmw3njhr8jodzq",
+      "titel": "Torsdagsklubben",
+      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-01-28",
+      "slutdatum": "2027-01-28",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-162",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -10058,6 +9779,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-yr3qhpkbgul5sh6pzdr0hy45",
+      "titel": "Torsdagsklubben",
+      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-02-04",
+      "slutdatum": "2027-02-04",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-163",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ze417evpujp8i30p0ua8h1oo",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -10182,6 +9934,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ur56i114mxrvhido2jvzwv8f",
+      "titel": "Torsdagsklubben",
+      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-02-11",
+      "slutdatum": "2027-02-11",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-164",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ozl39yct3ii12su2vikatsyd",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -10303,6 +10086,37 @@
       "underkategori": "Rim och ramsor",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babysang_490de91f58.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/babysang-193",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-vk94r435rx85v0qrxk3galzf",
+      "titel": "Torsdagsklubben",
+      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-02-18",
+      "slutdatum": "2027-02-18",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-165",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -10458,6 +10272,37 @@
       "underkategori": "Rim och ramsor",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babysang_490de91f58.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/babysang-194",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-i4kuzcslhypddfcfm335zd0g",
+      "titel": "Torsdagsklubben",
+      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-02-25",
+      "slutdatum": "2027-02-25",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-166",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -10678,6 +10523,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ulf1vay9nl31e0xlqy3vb330",
+      "titel": "Torsdagsklubben",
+      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-03-11",
+      "slutdatum": "2027-03-11",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-168",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ewx637g572gjv34voz4t6aen",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -10771,6 +10647,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-oo7ho6p3geahe0b8m2yfsoli",
+      "titel": "Torsdagsklubben",
+      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-03-18",
+      "slutdatum": "2027-03-18",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-169",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-d0k7hwvg02k57m90slcmv6nq",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -10861,6 +10768,37 @@
       "underkategori": "Rim och ramsor",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babysang_490de91f58.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/babysang-198",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-reg1bg2572cgivy4w2kiu1jh",
+      "titel": "Torsdagsklubben",
+      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-03-25",
+      "slutdatum": "2027-03-25",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-170",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11019,6 +10957,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-swi78w2gehr7wip9gob3f7p3",
+      "titel": "Torsdagsklubben",
+      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-04-08",
+      "slutdatum": "2027-04-08",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-172",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-m5dns7rmvbi8q69fchxyveju",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -11112,6 +11081,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-h2ijqkizhighefi1kwyewr8h",
+      "titel": "Torsdagsklubben",
+      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-04-15",
+      "slutdatum": "2027-04-15",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-173",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-y1g0f749l1tq628es7p4n20f",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -11202,6 +11202,37 @@
       "underkategori": "Rim och ramsor",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babysang_490de91f58.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/babysang-202",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-o9z70w0vsrza6eu6blzq4ocu",
+      "titel": "Torsdagsklubben",
+      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-04-22",
+      "slutdatum": "2027-04-22",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-174",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11326,6 +11357,37 @@
       "underkategori": "Rim och ramsor",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babysang_490de91f58.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/babysang-203",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-i6jopbdzz2rfazzu7jc3nz06",
+      "titel": "Torsdagsklubben",
+      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-04-29",
+      "slutdatum": "2027-04-29",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-175",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11484,6 +11546,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-rq8jjpgkmx54fkusp21tulu4",
+      "titel": "Torsdagsklubben",
+      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-05-13",
+      "slutdatum": "2027-05-13",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-177",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-f078tyc5jlyk0bhi7eysid3w",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -11574,6 +11667,37 @@
       "underkategori": "Rim och ramsor",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babysang_490de91f58.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/babysang-206",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-nsj0xvtzn3f8sjm2hiw5of1p",
+      "titel": "Torsdagsklubben",
+      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-05-20",
+      "slutdatum": "2027-05-20",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-178",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11670,6 +11794,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-lj1wscltwdmq9o4hpqjyri56",
+      "titel": "Torsdagsklubben",
+      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-05-27",
+      "slutdatum": "2027-05-27",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-179",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-rir42lgeo7n6vem2fdcamw2e",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -11732,6 +11887,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-hmvz1ofwjtkj02uhxj78u7yf",
+      "titel": "Torsdagsklubben",
+      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-06-03",
+      "slutdatum": "2027-06-03",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-180",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ljymf2u9ju5nuphid2fag24b",
       "titel": "Extraöppet för familjer med NPF",
       "beskrivning": "Brommaplans bibliotek  har extraöppet för familjer med NPF (neuropsykiatriska funktionsnedsättningar) under utvalda lördagar på hösten och våren",
@@ -11791,6 +11977,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Tisdagspyssel_e6fd3cbfc9.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lust-att-skapa-lordagar-for-barn-och-deras-vuxna-36",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-ararw4stkj52b53i0dj46ilo",
+      "titel": "Torsdagsklubben",
+      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-06-10",
+      "slutdatum": "2027-06-10",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-181",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
