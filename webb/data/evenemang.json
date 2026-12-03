@@ -1,266 +1,18 @@
 {
-  "uppdaterad": "2026-12-01T22:09:33.090Z",
-  "antal": 379,
+  "uppdaterad": "2026-12-03T03:22:38.828Z",
+  "antal": 460,
   "kallor": {
     "Stockholms stadsbibliotek": {
-      "antal": 382,
+      "antal": 398,
       "fel": null
     },
     "kultur.stockholm": {
-      "antal": 0,
-      "fel": "fetch failed"
+      "antal": 64,
+      "fel": null
     }
   },
-  "utan_koordinat": 1,
+  "utan_koordinat": 4,
   "evenemang": [
-    {
-      "id": "bib-k0ikxlv3id1s7qwy69s9gsy6",
-      "titel": "Babysång",
-      "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
-      "arrangor": "Hornstulls bibliotek",
-      "plats": "Hornstulls bibliotek",
-      "stadsdel": null,
-      "lat": 59.31598,
-      "lon": 18.03507,
-      "datum": "2026-12-02",
-      "slutdatum": "2026-12-02",
-      "starttid": "09:30",
-      "sluttid": "10:00",
-      "aterkommande": true,
-      "kraverBokning": true,
-      "alder": {
-        "fran": 0,
-        "till": 1,
-        "kalla": "månadsålder i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sångstund",
-      "underkategori": "Rim och ramsor",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babysang_490de91f58.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/babysang-166",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-b0fu9fx4bvwomb7f21v24uyz",
-      "titel": "Skriv ditt liv - föräldraledig",
-      "beskrivning": "Vi inspireras av texter och gör skrivövningar tillsammans i en bebisvänlig miljö.\nSmåbarnstiden och de reflektioner som kan dyka upp är en intensiv värdefull tid för dig och ditt barn att ha dokumenterad.\nVi träffas i  biblioteket tillsammans med era barn, tar del av olika självbiografier, gör skrivövningar och samtalar om skrivande. Inga förberedelser behövs.",
-      "arrangor": "Luma bibliotek",
-      "plats": "Luma bibliotek",
-      "stadsdel": null,
-      "lat": 59.30591,
-      "lon": 18.0969,
-      "datum": "2026-12-02",
-      "slutdatum": "2026-12-02",
-      "starttid": "10:30",
-      "sluttid": "12:00",
-      "aterkommande": false,
-      "kraverBokning": true,
-      "alder": {
-        "fran": 0,
-        "till": 1,
-        "kalla": "ord för spädbarn i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skrivarkurs",
-      "underkategori": "Skrivarkurs",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Traed_fdd8a427b5.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/skriv-ditt-liv-foraldraledig-5",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-w2su5lidztauaz7lzs7r8rvc",
-      "titel": "Rimma, ramsa, läsa!",
-      "beskrivning": "Välkommen till en mysig stund för de yngsta, där vi tillsammans utforskar språk. Vi varvar högläsning med rim, ramsor och sång och bjuder in till en stund fylld av ord, musik och gemenskap.",
-      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
-      "plats": "Kungsholmens bibliotek Internationella biblioteket",
-      "stadsdel": null,
-      "lat": 59.33288,
-      "lon": 18.03129,
-      "datum": "2026-12-02",
-      "slutdatum": "2026-12-02",
-      "starttid": "11:00",
-      "sluttid": "11:30",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 0,
-        "till": 2,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Rim och ramsor",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_bebis_a06b0ed87e.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/rimma-ramsa-lasa-8",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-oovjlh8qzyl8y09m1fr7ze99",
-      "titel": "Adventsläsning och lucköppning",
-      "beskrivning": "Kom och lyssna på Glitterkalendern – en julsaga och öppna dagens kalenderlucka!",
-      "arrangor": "Farsta bibliotek",
-      "plats": "Farsta bibliotek",
-      "stadsdel": null,
-      "lat": 59.24254,
-      "lon": 18.09001,
-      "datum": "2026-12-02",
-      "slutdatum": "2026-12-02",
-      "starttid": "15:30",
-      "sluttid": "15:45",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Adventslaesning_Bild_till_webben_4fa8b83ed6.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/adventslasning-och-luckoppning-29",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-ttsz3xx3ji8mzudf58k3i1sf",
-      "titel": "Högläsning",
-      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
-      "arrangor": "Östermalms bibliotek, Fältöversten",
-      "plats": "Östermalms bibliotek, Fältöversten",
-      "stadsdel": null,
-      "lat": 59.34011,
-      "lon": 18.09168,
-      "datum": "2026-12-02",
-      "slutdatum": "2026-12-02",
-      "starttid": "16:00",
-      "sluttid": "16:15",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": 6,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-67",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-jpbw2oxnpy4cuw3bpmp0leqp",
-      "titel": "Matteläxhjälp",
-      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!\nDrop-in!",
-      "arrangor": "Husby bibliotek",
-      "plats": "Husby bibliotek",
-      "stadsdel": null,
-      "lat": 59.40909,
-      "lon": 17.9262,
-      "datum": "2026-12-02",
-      "slutdatum": "2026-12-02",
-      "starttid": "16:00",
-      "sluttid": "18:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Mattecentrum_9e30122654.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-123",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-jgl85gjt6e8o0hiwko1yorhk",
-      "titel": "Sagoläsning",
-      "beskrivning": "Välkommen till Rinkeby bibliotek och lyssna på saga! Vi läser bilderböcker som passar barn cirka 3-8 år, men givetvis är alla välkomna och vuxna får gärna lyssna tillsammans med sina barn!",
-      "arrangor": "Rinkeby bibliotek",
-      "plats": "Rinkeby bibliotek",
-      "stadsdel": null,
-      "lat": 59.38875,
-      "lon": 17.92707,
-      "datum": "2026-12-02",
-      "slutdatum": "2026-12-02",
-      "starttid": "16:00",
-      "sluttid": "16:30",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": 8,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_strapisagostundbild_55dfce87bd.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/sagolasning-14",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-ch12gq72ui3j8ik5cyhlpnwg",
-      "titel": "Sagostund!",
-      "beskrivning": "Välkomna på sagostund!\nBibliotekarie högläser bilderböcker som passar barn från cirka 3 år.\n\nDrop in!",
-      "arrangor": "Stadsbiblioteket Spelbomskan",
-      "plats": "Stadsbiblioteket Spelbomskan",
-      "stadsdel": null,
-      "lat": 59.34327,
-      "lon": 18.05349,
-      "datum": "2026-12-02",
-      "slutdatum": "2026-12-02",
-      "starttid": "16:00",
-      "sluttid": "16:30",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": null,
-        "kalla": "undre gräns i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Nyhetsbrev_webb_76_ef0940f119.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-381",
-      "kalla": "Stockholms stadsbibliotek"
-    },
     {
       "id": "bib-s7bo57ctwyikxgdp55av3heg",
       "titel": "Föräldrakafé",
@@ -1347,6 +1099,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "kul-5-medeltida-jul-familjevisning-av-svartbrodraklostret",
+      "titel": "Medeltida jul – familjevisning av Svartbrödraklostret",
+      "beskrivning": "Vi reser tillbaka till medeltiden och lär känna om och hur man firade jul i staden.",
+      "arrangor": "Medeltidsmuseet",
+      "plats": "Svartbrödraklostrets härbärge, Gamla stan",
+      "stadsdel": null,
+      "lat": null,
+      "lon": null,
+      "datum": "2026-12-05",
+      "slutdatum": "2026-12-05",
+      "starttid": "13:00",
+      "sluttid": "14:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50–100 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2026/12/5-medeltida-jul-familjevisning-av-svartbrodraklostret/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-hbawgy4eul23b4a3b4tvbu0w",
       "titel": "Ord, bilder och fantasi – möt Katarina Strömgård",
       "beskrivning": "Katarina Strömgård berättar om sitt arbete som illustratör och författare, för att sedan låta barnen delta i en kreativ workshop på temat ”Skapa din egen varelse”. \nHur hittar en illustratör på människor, monster och andra varelser till sina böcker? Katarina lär ut sina bästa knep och vi skapar egna fantasivarelser med hjälp av slumpen.\nFör barn mellan 6–12\nVarmt välkommen till Husby bibliotek på lördag den 5 december kl. 13.30.",
@@ -1593,6 +1376,37 @@
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-43",
       "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "kul-historiedetektiverna-mysteriet-med-den-snarkande-ankan",
+      "titel": "Historiedetektiverna: Mysteriet med den snarkande änkan",
+      "beskrivning": "Änkan Bökman levde i Gamla stan på 1500-talet. Tre äkta män hann hon med och nu ligger hon och snarkar på museet. Trodde vi … Passar barn från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2026-12-06",
+      "slutdatum": "2026-12-06",
+      "starttid": "11:30",
+      "sluttid": "12:15",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2026/12/historiedetektiverna-mysteriet-med-den-snarkande-ankan/",
+      "kalla": "kultur.stockholm"
     },
     {
       "id": "bib-d6la9y5ugr0081vgfep9zyj3",
@@ -4230,6 +4044,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "kul-autobelli-skapande-verkstad-for-barn-och-familjer",
+      "titel": "Autobelli – skapande verkstad för barn och familjer",
+      "beskrivning": "Välkommen till vår skapande verkstad – en plats där fantasin får flöda och händerna får jobba.",
+      "arrangor": "Stockholms stad",
+      "plats": "Skarpnäcks kulturhus, Skarpnäcks allé 25",
+      "stadsdel": null,
+      "lat": 59.2679,
+      "lon": 18.12892,
+      "datum": "2026-12-12",
+      "slutdatum": "2026-12-12",
+      "starttid": "11:30",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": null,
+        "text": null,
+        "status": "okant"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://kultur.stockholm/kalendarium/kalendarium/2026/12/autobelli-skapande-verkstad-for-barn-och-familjer/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-g830e93w8ytv9s3utuc712cy",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -4321,6 +4166,99 @@
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bebissagostund_Kista_8965109d3b.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-417",
       "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "kul-12-medeltida-jul-familjevisning-av-svartbrodraklostret",
+      "titel": "Medeltida jul – familjevisning av Svartbrödraklostret",
+      "beskrivning": "Vi reser tillbaka till medeltiden och lär känna om och hur man firade jul i staden.",
+      "arrangor": "Medeltidsmuseet",
+      "plats": "Svartbrödraklostrets härbärge, Gamla stan",
+      "stadsdel": null,
+      "lat": null,
+      "lon": null,
+      "datum": "2026-12-12",
+      "slutdatum": "2026-12-12",
+      "starttid": "13:00",
+      "sluttid": "14:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50–100 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2026/12/12-medeltida-jul-familjevisning-av-svartbrodraklostret/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-tova-in-julen",
+      "titel": "Tova in julen",
+      "beskrivning": "Tova juldekorationer med oss.",
+      "arrangor": "Stockholms stad",
+      "plats": "Skarpnäcks kulturhus, Skarpnäcks allé 25",
+      "stadsdel": null,
+      "lat": 59.2679,
+      "lon": 18.12892,
+      "datum": "2026-12-12",
+      "slutdatum": "2026-12-12",
+      "starttid": "13:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": null,
+        "text": null,
+        "status": "okant"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://kultur.stockholm/kalendarium/kalendarium/2026/12/tova-in-julen/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-operatidsresan",
+      "titel": "Operatidsresan",
+      "beskrivning": "Följ med på en resa genom operans historia i Operatidsresan av Operaporten.",
+      "arrangor": "Stockholms stad",
+      "plats": "Skarpnäcks kulturhus, Skarpnäcks allé 25",
+      "stadsdel": null,
+      "lat": 59.2679,
+      "lon": 18.12892,
+      "datum": "2026-12-12",
+      "slutdatum": "2026-12-12",
+      "starttid": "13:00",
+      "sluttid": "13:40",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": null,
+        "text": null,
+        "status": "okant"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://kultur.stockholm/kalendarium/kalendarium/2026/12/operatidsresan/",
+      "kalla": "kultur.stockholm"
     },
     {
       "id": "bib-cs3m4vwa7tg2ocq73jatc2y1",
@@ -4568,6 +4506,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Sagostund_Oerby_514b51caab.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-434",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-lf7ojfgk0bnqq2kkdxbop1ah",
+      "titel": "Familjesöndag: Lär känna Yalda-en persisk tradition",
+      "beskrivning": "Upptäck den persiska högtiden Yalda, som firas under årets längsta natt. Genom diktläsning, en specialskapad animation och kreativt pyssel får barnen lära sig mer om högtidens traditioner och betydelse. Aktiviteterna genomförs parallellt på persiska och svenska. Välkommen till en kreativ och kulturell familjesöndag!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2026-12-13",
+      "slutdatum": "2026-12-13",
+      "starttid": "14:30",
+      "sluttid": "15:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Poesi",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Unn_testar_2_9b1b6ee999.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjesondag-lar-kanna-yalda-1",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -6307,6 +6276,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-zk3m0dtr5cp7pz52mdpsxzkc",
+      "titel": "Tipsrunda",
+      "beskrivning": "Varje dag under jullov kan du komma till biblioteket och svara på frågor om populära barnböcker. Du kan även vara med i en gissningstävling!",
+      "arrangor": "Tensta bibliotek",
+      "plats": "Tensta bibliotek",
+      "stadsdel": null,
+      "lat": 59.39541,
+      "lon": 17.8978,
+      "datum": "2026-12-18",
+      "slutdatum": "2027-01-10",
+      "starttid": "10:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Frågesport",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Tipsrunda_5e0c1ff409.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/tipsrunda-9",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-v98x0hbt4xae7j7s41pnedne",
       "titel": "Läs för Bruno!",
       "beskrivning": "Vill du ha en fyrbent kompis som sällskap när du läser? Nu har du chansen! Läshunden Bruno besöker Kungsholmens bibliotek Internationella biblioteket tillsammans med sin ägare. Ett barn får läsa högt eller berätta om en bok i cirka 10 minuter, sedan finns det möjlighet att klappa eller umgås med Bruno i cirka 5 minuter. Lässtunden sker i bibliotekets ateljé. Bokningen till lässtunden ska göras av en vuxen som har möjlighet att närvara under lässtunden. För barn 6-12 år.",
@@ -6710,6 +6710,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "kul-historiedetektiverna-mysteriet-med-den-forsvunna-naktergalen",
+      "titel": "Historiedetektiverna: Mysteriet med den försvunna näktergalen",
+      "beskrivning": "En av världens vackraste röster är borta. Nu vill en tidsresande vaktmästare att vi ska lösa mysteriet och hitta rösten. Från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2026-12-19",
+      "slutdatum": "2026-12-19",
+      "starttid": "11:30",
+      "sluttid": "12:15",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2026/12/historiedetektiverna-mysteriet-med-den-forsvunna-naktergalen/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-jlltmi23596o2lve4hen75oz",
       "titel": "Öppen ateljé för barn i alla åldrar",
       "beskrivning": "Vi ses några lördagar i ateljén och provar olika typer av skapande, material och tekniker.\nTvå insläpp, klockan 12 och klockan 14. Biljetter hämtas samma dag i barndisken. Alla som är med, både vuxna och barn, behöver biljett. Det är såklart gratis!\nVälkomna!",
@@ -7082,6 +7113,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-gu70m15h6l1e5i7mpjcjn3gy",
+      "titel": "Vinterverkstad: återbruk & glitter!",
+      "beskrivning": "Varmt välkommen in i vår kreativa ateljé där vi ger gammalt material nytt liv. Tillsammans utforskar vi vinterns magi med hjälp av återbruk och glitter. Bara fantasin sätter dina gränser. Från 6 år. Drop in. Ta gärna med en tom glasburk med lock och en minifigur!",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2026-12-21",
+      "slutdatum": "2026-12-21",
+      "starttid": "14:00",
+      "sluttid": "16:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_58_ce3b08cb75.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/vinterverkstad-aterbruk-glitter-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-or5zcgisnch8laxzdvnfhcmx",
+      "titel": "Vinterverkstad: Skapa julpapper & julkort!",
+      "beskrivning": "Designa ditt eget omslagspapper och gör personliga julkort med stämplar, färg och fantasi. Drop-in för alla barn och unga!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2026-12-21",
+      "slutdatum": "2026-12-21",
+      "starttid": "14:00",
+      "sluttid": "16:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbkalender_ideer_15_ccd606a5d2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/vinterverkstad-skapa-julpapper-julkort-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-bw0tfzejslshzazgdpiu20dp",
       "titel": "Adventsläsning och lucköppning",
       "beskrivning": "Kom och lyssna på Glitterkalendern – en julsaga och öppna dagens kalenderlucka!",
@@ -7175,6 +7268,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ln5pxv3yh88p31of11lxs7mr",
+      "titel": "Klara, färdiga, gissa!",
+      "beskrivning": "Ett spelhäng för alla snabbtänkta och kreativa barn. Vi spelar Stad och land, Med andra ord och Vem är jag? Du kan delta i lag eller individuellt.",
+      "arrangor": "Tensta bibliotek",
+      "plats": "Tensta bibliotek",
+      "stadsdel": null,
+      "lat": 59.39541,
+      "lon": 17.8978,
+      "datum": "2026-12-22",
+      "slutdatum": "2026-12-22",
+      "starttid": "13:30",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Övrigt",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Klara_faerdiga_gissa_bild_cd40441331.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/klara-fardiga-gissa-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-z7am8w4eysthksqjcienpj4n",
       "titel": "Sångstund med babblarna!",
       "beskrivning": "Sanna Lejweman bjuder på en härlig sångstund med Babblarna full av sång, musik och rörelse! Vi sjunger och leker med Babblarna och utforskar spännande lekar tillsammans. Det blir en stund fylld av ren glädje där små fötter får stampa och små händer får klappa precis hur mycket de vill!",
@@ -7203,6 +7327,68 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_kategori_sangstund_0def6e199f.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sangstund-med-babblarna-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-de1r5xu9vszuefe9rquqgeoz",
+      "titel": "Vinterverkstad: återbruk & glitter!",
+      "beskrivning": "Varmt välkommen in i vår kreativa ateljé där vi ger gammalt material nytt liv. Tillsammans utforskar vi vinterns magi med hjälp av återbruk och glitter. Bara fantasin sätter dina gränser. Från 6 år. Drop in. Ta gärna med en tom glasburk med lock och en minifigur!",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2026-12-22",
+      "slutdatum": "2026-12-22",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_58_ce3b08cb75.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/vinterverkstad-aterbruk-glitter-2",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-navm3szes34daeklid19mp5r",
+      "titel": "Vinterverkstad: Skapa julpapper & julkort!",
+      "beskrivning": "Designa ditt eget omslagspapper och gör personliga julkort med stämplar, färg och fantasi. Drop-in för alla barn och unga!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2026-12-22",
+      "slutdatum": "2026-12-22",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbkalender_ideer_15_ccd606a5d2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/vinterverkstad-skapa-julpapper-julkort-2",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7330,6 +7516,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "kul-26-familjevandring-i-gamla-stan",
+      "titel": "Familjevandring i Gamla stan",
+      "beskrivning": "Upptäck vad gränderna döljer genom berättelser från medeltiden. Passar barn från 5 år.",
+      "arrangor": "Medeltidsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2026-12-26",
+      "slutdatum": "2026-12-26",
+      "starttid": "13:00",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 5,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50–100 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2026/12/26-familjevandring-i-gamla-stan/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-aztwsjwf0syvoy0yvl3j8cdh",
       "titel": "Måndaghäng- aktiviteter för dig mellan 7-9 år",
       "beskrivning": "Är du 7-9 år ?  Vad gillar du att göra?\nVi har aktiviteter på Skärholmens bibliotek varje måndag kl.14-15.30. Var med och bestäm vad vi ska göra. Du kan till exempel Delta i en bokklubb, skapa, träffa och hänga med kompisar, testa VR, spela brädspel och rollspel, delta i teaterlekar och frågesporter. Drop in.  Välkommen!",
@@ -7358,6 +7575,37 @@
       "underkategori": "Sagostund",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Webben_evenemang_Skaerholmens_bibliotek_barn_och_ungdom_2025_12_10_T155949_124_3529baf2fd.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mandaghang-aktiviteter-for-dig-mellan-7-9-ar-53",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-uupn6zrxhevdpimevfhtbbi4",
+      "titel": "Vinterverkstad: Önsketräd!",
+      "beskrivning": "Vad hoppas du på inför det nya året? Kom och hjälp oss att få bibliotekets önsketräd att blomma! I ateljén skapar vi vackra kort och dekorationer där du får skriva eller rita dina drömmar, önskningar och mål inför 2027, och hänger sedan upp dem i trädet tillsammans med andra. För alla barn och unga. Drop-in.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2026-12-28",
+      "slutdatum": "2026-12-28",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_57_14256ce796.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/vinterverkstad-onsketrad-1",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7423,6 +7671,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-h89t49zmyvea5etzwr5dyqkl",
+      "titel": "Nyårspoesi- och konstworkshop",
+      "beskrivning": "Vad drömmer du om inför det nya året? Vi kombinerar ord och bild i en kreativ workshop för barn från 6 år och deras vuxna. Drop in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2026-12-29",
+      "slutdatum": "2026-12-29",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_36_86be968a43.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/nyarspoesi-och-konstworkshop-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-lf99l23kzv616ue3lnbmy6hf",
+      "titel": "Vinterverkstad: Önsketräd!",
+      "beskrivning": "Vad hoppas du på inför det nya året? Kom och hjälp oss att få bibliotekets önsketräd att blomma! I ateljén skapar vi vackra kort och dekorationer där du får skriva eller rita dina drömmar, önskningar och mål inför 2027, och hänger sedan upp dem i trädet tillsammans med andra. För alla barn och unga. Drop-in.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2026-12-29",
+      "slutdatum": "2026-12-29",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_57_14256ce796.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/vinterverkstad-onsketrad-2",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-pqgjp8ex0db3sbde2xrk9jk9",
       "titel": "Önskefönstret",
       "beskrivning": "Vad ser du framför dig för det nya året som snart är här? Kom och lyssna på en berättelse och måla vad du ser genom ditt önskefönster! För dig som är 6-12 år.",
@@ -7454,6 +7764,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-djbihpvjabgg4nfi6fksytuq",
+      "titel": "Partyhattsverkstad!",
+      "beskrivning": "Skapa årets snyggaste nyårshatt! En festlig kreativ timme för familjer och barn i alla åldrar. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2026-12-30",
+      "slutdatum": "2026-12-30",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_bild_jullovshaeng_d816c5046a.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/partyhattsverkstad-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-segu3kvqqneoh0gnalypf1t7",
+      "titel": "Vinterverkstad: Önsketräd!",
+      "beskrivning": "Vad hoppas du på inför det nya året? Kom och hjälp oss att få bibliotekets önsketräd att blomma! I ateljén skapar vi vackra kort och dekorationer där du får skriva eller rita dina drömmar, önskningar och mål inför 2027, och hänger sedan upp dem i trädet tillsammans med andra. För alla barn och unga. Drop-in.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2026-12-30",
+      "slutdatum": "2026-12-30",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_57_14256ce796.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/vinterverkstad-onsketrad-3",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-n4dpqt8bbmu2231m64u30fym",
       "titel": "Önskefönstret",
       "beskrivning": "Vad ser du framför dig för det nya året som snart är här? Kom och lyssna på en berättelse och måla vad du ser genom ditt önskefönster! För dig som är 6-12 år.",
@@ -7482,6 +7854,99 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Husby_Nyarspyssel_och_paerlor_894d0c68f3.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/onskefonstret-3",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-dgzysfiqugbdxui098t91sr5",
+      "titel": "Nyårsdisco!",
+      "beskrivning": "Vi avslutar året med en riktig fest! Kom och dansa ut det gamla året tillsammans med oss när vi skruvar upp musiken, släcker ner och låter discokulorna glittra. Det blir svängiga hits, rörelseglädje och garanterad nyårsstämning innan tolvslaget! För alla danssugna barn. Drop in.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2026-12-30",
+      "slutdatum": "2026-12-30",
+      "starttid": "15:30",
+      "sluttid": "16:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Dans",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Disco_20a7de571a.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/nyarsdisco-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "kul-2-familjevandring-i-gamla-stan",
+      "titel": "Familjevandring i Gamla stan",
+      "beskrivning": "Upptäck vad gränderna döljer genom berättelser från medeltiden. Passar barn från 5 år.",
+      "arrangor": "Medeltidsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-01-02",
+      "slutdatum": "2027-01-02",
+      "starttid": "13:00",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 5,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50–100 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/01/2-familjevandring-i-gamla-stan/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "bib-f5h448yf2g20bzt0nqdzqd0r",
+      "titel": "Böcker, bollar & pingisrace",
+      "beskrivning": "Kickstarta det nya året med både fart och fantasi! Vi ställer fram pingisbordet i sagorummet för spontana matcher, trix och turneringar, varvat med spännande boktips för dig som vill hitta årets första läsäventyr. Ta med en kompis eller utmana någon på plats! Från 6 år. Drop in hela dagen i sagorummet.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-01-04",
+      "slutdatum": "2027-01-04",
+      "starttid": "00:00",
+      "sluttid": "00:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Övrigt",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbkalender_ideer_6_57c236df52.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/bocker-bollar-pingisrace-1",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7609,6 +8074,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-yg23kyagdxijpojsprp27blf",
+      "titel": "Böcker, bollar & pingisrace",
+      "beskrivning": "Kickstarta det nya året med både fart och fantasi! Vi ställer fram pingisbordet i sagorummet för spontana matcher, trix och turneringar, varvat med spännande boktips för dig som vill hitta årets första läsäventyr. Ta med en kompis eller utmana någon på plats! Från 6 år. Drop in hela dagen i sagorummet.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-01-05",
+      "slutdatum": "2027-01-05",
+      "starttid": "00:00",
+      "sluttid": "00:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Övrigt",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbkalender_ideer_6_57c236df52.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/bocker-bollar-pingisrace-2",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-qil41sn64fhohqenqhyunbr7",
       "titel": "Taktil workshop – Läs, skapa, känn!",
       "beskrivning": "Hur känns hårt och mjukt? Hur känns en rå potatis?\nTillsammans skapar vi bilder att läsa med händerna, utifrån olika taktila material.\nFör familjer med funktionsnedsättning, till exempel NPF, IF eller synnedsättning. Passar barn från 6 år.",
@@ -7637,6 +8133,99 @@
       "underkategori": "Funktionsnedsättning",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Skapandematerial_30668797f6.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/taktil-workshop-las-skapa-kann-3",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-h5cr27wqoasqo4dj2n4sh0ba",
+      "titel": "Yogasaga ”Vinter” med Biblioteket PLAY",
+      "beskrivning": "Behöver du en lugn och mysig stund innan skolan och förskolan drar igång igen? I sagorummet rullar avkopplande och lekfull sagoyoga på stor skärm via Biblioteket Play. Följ instruktionerna i videon på egen hand eller tillsammans med en vuxen, utan ledare på plats, och kliv in i sagornas värld genom mjuka rörelser och fantasi. Rekommenderas från 4 år. Drop in hela dagen i sagorummet.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-01-07",
+      "slutdatum": "2027-01-07",
+      "starttid": "00:00",
+      "sluttid": "00:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 4,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Biblioteket Play",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbkalender_ideer_14_53ef9d2439.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/yogasaga-vinter-med-biblioteket-play-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-x1ysezxo4l8okiouq4zmexdy",
+      "titel": "Konstworkshop: Karlaplan i vinterskrud",
+      "beskrivning": "Hur ser vårt närområde ut i full vinterskrud? Kom och skapa dina egna konstverk inspirerade av konstverket ”Karlaplan” av Maurice Moberg som hänger på biblioteket. Från 4 år. Drop in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-01-07",
+      "slutdatum": "2027-01-07",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 4,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbkalender_ideer_16_05ea1a14b8.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/konstworkshop-karlaplan-i-vinterskrud-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-ek4bvm7mni2kg2a3isqjvu6z",
+      "titel": "Vinterstaden",
+      "beskrivning": "Här får varje deltagare möjlighet att bygga sin unika struktur till vår gemensamma vinterstad. Vad tycker du saknas: en stuga, utomhusbastu eller ishall? Vi bygger fram staden tillsammans. Kom med din idé, allt skaparmaterial finns på plats.",
+      "arrangor": "Tensta bibliotek",
+      "plats": "Tensta bibliotek",
+      "stadsdel": null,
+      "lat": 59.39541,
+      "lon": 17.8978,
+      "datum": "2027-01-08",
+      "slutdatum": "2027-01-08",
+      "starttid": "14:00",
+      "sluttid": "16:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Vinterstaden_bild_d30f2bec47.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/vinterstaden-1",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7671,6 +8260,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-gn3z32lhyavisnj9ywn04n2r",
+      "titel": "Yogasaga ”Vinter” med Biblioteket PLAY",
+      "beskrivning": "Behöver du en lugn och mysig stund innan skolan och förskolan drar igång igen? I sagorummet rullar avkopplande och lekfull sagoyoga på stor skärm via Biblioteket Play. Följ instruktionerna i videon på egen hand eller tillsammans med en vuxen, utan ledare på plats, och kliv in i sagornas värld genom mjuka rörelser och fantasi. Rekommenderas från 4 år. Drop in hela dagen i sagorummet.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-01-10",
+      "slutdatum": "2027-01-10",
+      "starttid": "00:00",
+      "sluttid": "00:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 4,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Biblioteket Play",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbkalender_ideer_14_53ef9d2439.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/yogasaga-vinter-med-biblioteket-play-2",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-k3ogxc9ao575ukziy6q23cxu",
       "titel": "Familjehelg",
       "beskrivning": "Varje lördag och söndag klockan 11 och 15 dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Det kan bli allt från sagostund, pyssel eller kanske ett spel. Ingen föranmälan behövs.",
@@ -7700,6 +8320,99 @@
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjehelg_bc2fdd6723.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-216",
       "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "kul-historiedetektiverna-mysteriet-med-den-snarkande-ankan",
+      "titel": "Historiedetektiverna: Mysteriet med den snarkande änkan",
+      "beskrivning": "Änkan Bökman levde i Gamla stan på 1500-talet. Tre äkta män hann hon med och nu ligger hon och snarkar på museet. Trodde vi … Passar barn från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-01-10",
+      "slutdatum": "2027-01-10",
+      "starttid": "11:30",
+      "sluttid": "12:15",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/01/historiedetektiverna-mysteriet-med-den-snarkande-ankan/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-spokvisning-for-hela-familjen",
+      "titel": "Spökvisning för hela familjen",
+      "beskrivning": "Vad kan vårt gamla hus bära för hemskheter? Följ med och kolla! Från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-01-10",
+      "slutdatum": "2027-01-10",
+      "starttid": "14:00",
+      "sluttid": "14:35",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/01/spokvisning-for-hela-familjen/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-spokvisning-for-hela-familjen2",
+      "titel": "Spökvisning för hela familjen",
+      "beskrivning": "Vad kan vårt gamla hus bära för hemskheter? Följ med och kolla! Från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-01-10",
+      "slutdatum": "2027-01-10",
+      "starttid": "15:00",
+      "sluttid": "15:35",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/01/spokvisning-for-hela-familjen2/",
+      "kalla": "kultur.stockholm"
     },
     {
       "id": "bib-mx5grum9yq4bcbx9odlrkm7q",
@@ -7888,6 +8601,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "kul-historiedetektiverna-mysteriet-med-den-snarkande-ankan2",
+      "titel": "Historiedetektiverna: Mysteriet med den snarkande änkan",
+      "beskrivning": "Änkan Bökman levde i Gamla stan på 1500-talet. Tre äkta män hann hon med och nu ligger hon och snarkar på museet. Trodde vi … Passar barn från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-01-17",
+      "slutdatum": "2027-01-17",
+      "starttid": "11:30",
+      "sluttid": "12:15",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/01/historiedetektiverna-mysteriet-med-den-snarkande-ankan2/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-historiedetektiverna-mysteriet-med-den-forsvunna-naktergalen",
+      "titel": "Historiedetektiverna: Mysteriet med den försvunna näktergalen",
+      "beskrivning": "En av världens vackraste röster är borta. Nu vill en tidsresande vaktmästare att vi ska lösa mysteriet och hitta rösten. Från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-01-17",
+      "slutdatum": "2027-01-17",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/01/historiedetektiverna-mysteriet-med-den-forsvunna-naktergalen/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-gxxm6hxx80dafx1gqzj5lzw2",
       "titel": "Måndaghäng- aktiviteter för dig mellan 7-9 år",
       "beskrivning": "Är du 7-9 år ?  Vad gillar du att göra?\nVi har aktiviteter på Skärholmens bibliotek varje måndag kl.14-15.30. Var med och bestäm vad vi ska göra. Du kan till exempel Delta i en bokklubb, skapa, träffa och hänga med kompisar, testa VR, spela brädspel och rollspel, delta i teaterlekar och frågesporter. Drop in.  Välkommen!",
@@ -8074,6 +8849,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-n9c49cyx853tlxtnwkv7q2ld",
+      "titel": "Extraöppet för familjer med NPF",
+      "beskrivning": "Hornstulls bibliotek har extra öppet bara \nför familjer med NPF - neuropsykiatriska funktionsvariationer. Till exempel Autimsspektrumtillstånd, ADHD, ADD, och liknande tankespektra. (dvs Att ta in flera skilda infallsvinklar i stället för att låsa sig vid en enda idé.) Välkomna mellan klockan 10.00 – 11.30 lördagen 23/1, 13/2, 6/3, 17/4 & 8/5.\n\nALLTID SAGOSTUND VID SCENEN KL. 10.15 (För den som vill)",
+      "arrangor": "Hornstulls bibliotek",
+      "plats": "Hornstulls bibliotek",
+      "stadsdel": null,
+      "lat": 59.31598,
+      "lon": 18.03507,
+      "datum": "2027-01-23",
+      "slutdatum": "2027-01-23",
+      "starttid": "10:00",
+      "sluttid": "11:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 11,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Funktionsnedsättning",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Autism_4a2475775e.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-207",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-gxzr2lvj48i9ol9f77w7m58v",
       "titel": "Familjehelg",
       "beskrivning": "Varje lördag och söndag klockan 11 och 15 dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Det kan bli allt från sagostund, pyssel eller kanske ett spel. Ingen föranmälan behövs.",
@@ -8103,6 +8909,37 @@
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjehelg_bc2fdd6723.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-219",
       "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "kul-historiedetektiverna-mysteriet-med-den-snarkande-ankan22",
+      "titel": "Historiedetektiverna: Mysteriet med den snarkande änkan",
+      "beskrivning": "Änkan Bökman levde i Gamla stan på 1500-talet. Tre äkta män hann hon med och nu ligger hon och snarkar på museet. Trodde vi … Passar barn från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-01-23",
+      "slutdatum": "2027-01-23",
+      "starttid": "11:30",
+      "sluttid": "12:15",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/01/historiedetektiverna-mysteriet-med-den-snarkande-ankan22/",
+      "kalla": "kultur.stockholm"
     },
     {
       "id": "bib-btkha6mdd31qlx9id94bv9h0",
@@ -8136,6 +8973,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "kul-historiedetektiverna-mysteriet-med-den-forsvunna-naktergalen2",
+      "titel": "Historiedetektiverna: Mysteriet med den försvunna näktergalen",
+      "beskrivning": "En av världens vackraste röster är borta. Nu vill en tidsresande vaktmästare att vi ska lösa mysteriet och hitta rösten. Från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-01-23",
+      "slutdatum": "2027-01-23",
+      "starttid": "14:00",
+      "sluttid": "14:45",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/01/historiedetektiverna-mysteriet-med-den-forsvunna-naktergalen2/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-mw2dn47qydg6ego17shnrndk",
       "titel": "Familjehelg",
       "beskrivning": "Varje lördag och söndag klockan 11 och 15 dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Det kan bli allt från sagostund, pyssel eller kanske ett spel. Ingen föranmälan behövs.",
@@ -8164,6 +9032,68 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjehelg_bc2fdd6723.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-220",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "kul-historiedetektiverna-mysteriet-med-den-forsvunna-naktergalen22",
+      "titel": "Historiedetektiverna: Mysteriet med den försvunna näktergalen",
+      "beskrivning": "En av världens vackraste röster är borta. Nu vill en tidsresande vaktmästare att vi ska lösa mysteriet och hitta rösten. Från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-01-24",
+      "slutdatum": "2027-01-24",
+      "starttid": "11:30",
+      "sluttid": "12:15",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/01/historiedetektiverna-mysteriet-med-den-forsvunna-naktergalen22/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "bib-s2oxh6wjtqb2gg04544do0z1",
+      "titel": "Nyfiken på Rymden",
+      "beskrivning": "Lönnebergakvartetten – den sjungande stråkkvartetten – bjuder in till en nära upplevelse av musik och instrument i interaktion med barnen.\nMusiken drömmer, brusar och svänger genom 14 miljarder år. Det blir Star Wars, Strauss, Blommig falukorv, faktaforskning, drömmar och därtill berättelser från Lönnebergakvartettens möte med astronauten Christer Fuglesang, Sveriges första rymdfarare.\nGenom gestaltande, spel, sång och interagerande med publiken lyfter Lönnebergakvartetten musik, tankar och upplevelser till nya dimensioner.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-01-24",
+      "slutdatum": "2027-01-24",
+      "starttid": "14:00",
+      "sluttid": "14:45",
+      "aterkommande": false,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 4,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Musik",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hemsida_23_e4596c73cc.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/nyfiken-pa-rymden-1",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -8413,6 +9343,37 @@
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjehelg_bc2fdd6723.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-221",
       "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "kul-historiedetektiverna-mysteriet-med-den-snarkande-ankan222",
+      "titel": "Historiedetektiverna: Mysteriet med den snarkande änkan",
+      "beskrivning": "Änkan Bökman levde i Gamla stan på 1500-talet. Tre äkta män hann hon med och nu ligger hon och snarkar på museet. Trodde vi … Passar barn från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-01-30",
+      "slutdatum": "2027-01-30",
+      "starttid": "11:30",
+      "sluttid": "12:15",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/01/historiedetektiverna-mysteriet-med-den-snarkande-ankan222/",
+      "kalla": "kultur.stockholm"
     },
     {
       "id": "bib-xi02i94l9b8onp2qhg5xq504",
@@ -8694,6 +9655,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "kul-historiedetektiverna-mysteriet-med-den-forsvunna-naktergalen2",
+      "titel": "Historiedetektiverna: Mysteriet med den försvunna näktergalen",
+      "beskrivning": "En av världens vackraste röster är borta. Nu vill en tidsresande vaktmästare att vi ska lösa mysteriet och hitta rösten. Från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-02-06",
+      "slutdatum": "2027-02-06",
+      "starttid": "11:30",
+      "sluttid": "12:15",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/02/historiedetektiverna-mysteriet-med-den-forsvunna-naktergalen2/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-ze417evpujp8i30p0ua8h1oo",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -8909,6 +9901,68 @@
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-164",
       "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-u5vr5jumlcq9srbbn7dsjg40",
+      "titel": "Extraöppet för familjer med NPF",
+      "beskrivning": "Hornstulls bibliotek har extra öppet bara \nför familjer med NPF - neuropsykiatriska funktionsvariationer. Till exempel Autimsspektrumtillstånd, ADHD, ADD, och liknande tankespektra. (dvs Att ta in flera skilda infallsvinklar i stället för att låsa sig vid en enda idé.) Välkomna mellan klockan 10.00 – 11.30 lördagen 23/1, 13/2, 6/3, 17/4 & 8/5.\n\nALLTID SAGOSTUND VID SCENEN KL. 10.15 (För den som vill)",
+      "arrangor": "Hornstulls bibliotek",
+      "plats": "Hornstulls bibliotek",
+      "stadsdel": null,
+      "lat": 59.31598,
+      "lon": 18.03507,
+      "datum": "2027-02-13",
+      "slutdatum": "2027-02-13",
+      "starttid": "10:00",
+      "sluttid": "11:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 11,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Funktionsnedsättning",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Autism_4a2475775e.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-208",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "kul-historiedetektiverna-mysteriet-med-den-snarkande-ankan2222",
+      "titel": "Historiedetektiverna: Mysteriet med den snarkande änkan",
+      "beskrivning": "Änkan Bökman levde i Gamla stan på 1500-talet. Tre äkta män hann hon med och nu ligger hon och snarkar på museet. Trodde vi … Passar barn från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-02-13",
+      "slutdatum": "2027-02-13",
+      "starttid": "11:30",
+      "sluttid": "12:15",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/02/historiedetektiverna-mysteriet-med-den-snarkande-ankan2222/",
+      "kalla": "kultur.stockholm"
     },
     {
       "id": "bib-ozl39yct3ii12su2vikatsyd",
@@ -9190,6 +10244,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "kul-astrid-lindgrens-sagolika-stockholm",
+      "titel": "Astrid Lindgrens sagolika Stockholm",
+      "beskrivning": "En vandring i Vasastan till platser som inspirerat till berättelser i sagornas och lägereldarnas värld! Från 6 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Vasastan",
+      "stadsdel": null,
+      "lat": 59.34135,
+      "lon": 18.04895,
+      "datum": "2027-02-21",
+      "slutdatum": "2027-02-21",
+      "starttid": "11:30",
+      "sluttid": "12:45",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/02/astrid-lindgrens-sagolika-stockholm/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-historiedetektiverna-mysteriet-med-den-forsvunna-naktergalen",
+      "titel": "Historiedetektiverna: Mysteriet med den försvunna näktergalen",
+      "beskrivning": "En av världens vackraste röster är borta. Nu vill en tidsresande vaktmästare att vi ska lösa mysteriet och hitta rösten. Från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-02-21",
+      "slutdatum": "2027-02-21",
+      "starttid": "14:00",
+      "sluttid": "14:45",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/02/historiedetektiverna-mysteriet-med-den-forsvunna-naktergalen/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-a0bjgluqzc58g4py3dp2jdeu",
       "titel": "Måndaghäng- aktiviteter för dig mellan 7-9 år",
       "beskrivning": "Är du 7-9 år ?  Vad gillar du att göra?\nVi har aktiviteter på Skärholmens bibliotek varje måndag kl.14-15.30. Var med och bestäm vad vi ska göra. Du kan till exempel Delta i en bokklubb, skapa, träffa och hänga med kompisar, testa VR, spela brädspel och rollspel, delta i teaterlekar och frågesporter. Drop in.  Välkommen!",
@@ -9345,6 +10461,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "kul-26-familjevandring-i-gamla-stan",
+      "titel": "Familjevandring i Gamla stan",
+      "beskrivning": "Upptäck vad gränderna döljer genom berättelser från medeltiden. Passar barn från 5 år.",
+      "arrangor": "Medeltidsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-02-26",
+      "slutdatum": "2027-02-26",
+      "starttid": "13:00",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 5,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50–100 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/02/26-familjevandring-i-gamla-stan/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-pw7i72lkcm5l0wptw61i2f2p",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -9405,6 +10552,37 @@
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-110",
       "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "kul-27-pappa-gosta-en-familjevandring-i-gustav-vasas-spar",
+      "titel": "Pappa Gösta – en familjevandring i Gustav Vasas spår",
+      "beskrivning": "Följ med i spåren efter Sveriges främste 1500-talskung och hans barn. Passar barn från 5 år.",
+      "arrangor": "Medeltidsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-02-27",
+      "slutdatum": "2027-02-27",
+      "starttid": "13:00",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 5,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50–100 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/02/27-pappa-gosta-en-familjevandring-i-gustav-vasas-spar/",
+      "kalla": "kultur.stockholm"
     },
     {
       "id": "bib-s8qym9ww92miiqhtlygfkk9u",
@@ -9469,6 +10647,99 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "kul-jakten-pa-jack",
+      "titel": "Jakten på Jack",
+      "beskrivning": "Följ med på en magisk tur runt Gamla stan med Jack och hans vänner från de populära barnböckerna. Vandringen passar barn i åldrarna 6–10 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-03-02",
+      "slutdatum": "2027-03-02",
+      "starttid": "10:30",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 10,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/03/jakten-pa-jack/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-historiedetektiverna-mysteriet-med-den-snarkande-ankan",
+      "titel": "Historiedetektiverna: Mysteriet med den snarkande änkan",
+      "beskrivning": "Änkan Bökman levde i Gamla stan på 1500-talet. Tre äkta män hann hon med och nu ligger hon och snarkar på museet. Trodde vi … Passar barn från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-03-02",
+      "slutdatum": "2027-03-02",
+      "starttid": "11:30",
+      "sluttid": "12:15",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/03/historiedetektiverna-mysteriet-med-den-snarkande-ankan/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-astrid-lindgrens-sagolika-stockholm",
+      "titel": "Astrid Lindgrens sagolika Stockholm",
+      "beskrivning": "En vandring i Vasastan till platser som inspirerat till berättelser i sagornas och lägereldarnas värld! Från 6 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Vasastan",
+      "stadsdel": null,
+      "lat": 59.34135,
+      "lon": 18.04895,
+      "datum": "2027-03-02",
+      "slutdatum": "2027-03-02",
+      "starttid": "14:00",
+      "sluttid": "15:15",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/03/astrid-lindgrens-sagolika-stockholm/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-xrtntli85evr6gcznffrv1js",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -9500,6 +10771,316 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "kul-jakten-pa-jack2",
+      "titel": "Jakten på Jack",
+      "beskrivning": "Följ med på en magisk tur runt Gamla stan med Jack och hans vänner från de populära barnböckerna. Vandringen passar barn i åldrarna 6–10 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-03-03",
+      "slutdatum": "2027-03-03",
+      "starttid": "10:30",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 10,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/03/jakten-pa-jack2/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-historiedetektiverna-mysteriet-med-den-forsvunna-naktergalen",
+      "titel": "Historiedetektiverna: Mysteriet med den försvunna näktergalen",
+      "beskrivning": "En av världens vackraste röster är borta. Nu vill en tidsresande vaktmästare att vi ska lösa mysteriet och hitta rösten. Från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-03-03",
+      "slutdatum": "2027-03-03",
+      "starttid": "11:30",
+      "sluttid": "12:15",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/03/historiedetektiverna-mysteriet-med-den-forsvunna-naktergalen/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-astrid-lindgrens-sagolika-stockholm2",
+      "titel": "Astrid Lindgrens sagolika Stockholm",
+      "beskrivning": "En vandring i Vasastan till platser som inspirerat till berättelser i sagornas och lägereldarnas värld! Från 6 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Vasastan",
+      "stadsdel": null,
+      "lat": 59.34135,
+      "lon": 18.04895,
+      "datum": "2027-03-03",
+      "slutdatum": "2027-03-03",
+      "starttid": "14:00",
+      "sluttid": "15:15",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/03/astrid-lindgrens-sagolika-stockholm2/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-bygg-lov",
+      "titel": "Bygg-lov",
+      "beskrivning": "I vår verkstad får du bestämma hur ett nytt Stockholm ska se ut. Och så avslöjar vi flaskskeppets hemlighet! Från 6 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, hörsalen plan 2",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-03-04",
+      "slutdatum": "2027-03-04",
+      "starttid": null,
+      "sluttid": null,
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 30,
+        "text": "30 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/03/bygg-lov/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-jakten-pa-jack22",
+      "titel": "Jakten på Jack",
+      "beskrivning": "Följ med på en magisk tur runt Gamla stan med Jack och hans vänner från de populära barnböckerna. Vandringen passar barn i åldrarna 6–10 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-03-04",
+      "slutdatum": "2027-03-04",
+      "starttid": "10:30",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 10,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/03/jakten-pa-jack22/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-4-alla-agg-i-en-korg",
+      "titel": "Alla ägg i en korg",
+      "beskrivning": "Familjevandring i Gamla stan med påsktema. Passar barn från 5 år.",
+      "arrangor": "Medeltidsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-03-04",
+      "slutdatum": "2027-03-04",
+      "starttid": "13:00",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 5,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50–100 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/03/4-alla-agg-i-en-korg/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-jakten-pa-jack222",
+      "titel": "Jakten på Jack",
+      "beskrivning": "Följ med på en magisk tur runt Gamla stan med Jack och hans vänner från de populära barnböckerna. Vandringen passar barn i åldrarna 6–10 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-03-05",
+      "slutdatum": "2027-03-05",
+      "starttid": "10:30",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 10,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/03/jakten-pa-jack222/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-5-glomda-drakar-och-skatter",
+      "titel": "Glömda drakar och skatter",
+      "beskrivning": "Följ med på historiejakt i Gamla stan för barn från 5 år. Hör fascinerande berättelser om bortglömda drakar, modiga drottningar och dolda källarvrår.",
+      "arrangor": "Medeltidsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-03-05",
+      "slutdatum": "2027-03-05",
+      "starttid": "13:00",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 5,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50–100 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/03/5-glomda-drakar-och-skatter/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "bib-vqfjptvvo6q27njvgixaei7z",
+      "titel": "Extraöppet för familjer med NPF",
+      "beskrivning": "Hornstulls bibliotek har extra öppet bara \nför familjer med NPF - neuropsykiatriska funktionsvariationer. Till exempel Autimsspektrumtillstånd, ADHD, ADD, och liknande tankespektra. (dvs Att ta in flera skilda infallsvinklar i stället för att låsa sig vid en enda idé.) Välkomna mellan klockan 10.00 – 11.30 lördagen 23/1, 13/2, 6/3, 17/4 & 8/5.\n\nALLTID SAGOSTUND VID SCENEN KL. 10.15 (För den som vill)",
+      "arrangor": "Hornstulls bibliotek",
+      "plats": "Hornstulls bibliotek",
+      "stadsdel": null,
+      "lat": 59.31598,
+      "lon": 18.03507,
+      "datum": "2027-03-06",
+      "slutdatum": "2027-03-06",
+      "starttid": "10:00",
+      "sluttid": "11:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 11,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Funktionsnedsättning",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Autism_4a2475775e.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-209",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "kul-jakten-pa-jack2222",
+      "titel": "Jakten på Jack",
+      "beskrivning": "Följ med på en magisk tur runt Gamla stan med Jack och hans vänner från de populära barnböckerna. Vandringen passar barn i åldrarna 6–10 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-03-06",
+      "slutdatum": "2027-03-06",
+      "starttid": "10:30",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 10,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/03/jakten-pa-jack2222/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-uitnut4cfz2vu58abuy9kxkh",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -9529,6 +11110,68 @@
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Tisdagspyssel_e6fd3cbfc9.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lust-att-skapa-lordagar-for-barn-och-deras-vuxna-23",
       "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "kul-6-alla-agg-i-en-korg",
+      "titel": "Alla ägg i en korg",
+      "beskrivning": "Familjevandring i Gamla stan med påsktema. Passar barn från 5 år.",
+      "arrangor": "Medeltidsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-03-06",
+      "slutdatum": "2027-03-06",
+      "starttid": "13:00",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 5,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50–100 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/03/6-alla-agg-i-en-korg/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-historiedetektiverna-mysteriet-med-den-snarkande-ankan2",
+      "titel": "Historiedetektiverna: Mysteriet med den snarkande änkan",
+      "beskrivning": "Änkan Bökman levde i Gamla stan på 1500-talet. Tre äkta män hann hon med och nu ligger hon och snarkar på museet. Trodde vi … Passar barn från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-03-06",
+      "slutdatum": "2027-03-06",
+      "starttid": "15:00",
+      "sluttid": "15:45",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/03/historiedetektiverna-mysteriet-med-den-snarkande-ankan2/",
+      "kalla": "kultur.stockholm"
     },
     {
       "id": "bib-pymctrwcohmtlualiu3v4v1h",
@@ -9717,6 +11360,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "kul-13-familjevandring-i-gamla-stan",
+      "titel": "Familjevandring i Gamla stan",
+      "beskrivning": "Upptäck vad gränderna döljer genom berättelser från medeltiden. Passar barn från 5 år.",
+      "arrangor": "Medeltidsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-03-13",
+      "slutdatum": "2027-03-13",
+      "starttid": "13:00",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 5,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50–100 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/03/13-familjevandring-i-gamla-stan/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-rzt6vufem52qa48x2kitej3e",
       "titel": "Mysiga måndagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 16-17 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Drop in. Välkomna in och pyssla!",
@@ -9903,6 +11577,99 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "kul-20-pappa-gosta-en-familjevandring-i-gustav-vasas-spar",
+      "titel": "Pappa Gösta – en familjevandring i Gustav Vasas spår",
+      "beskrivning": "Följ med i spåren efter Sveriges främste 1500-talskung och hans barn. Passar barn från 5 år.",
+      "arrangor": "Medeltidsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-03-20",
+      "slutdatum": "2027-03-20",
+      "starttid": "13:00",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 5,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50–100 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/03/20-pappa-gosta-en-familjevandring-i-gustav-vasas-spar/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-astrid-lindgrens-sagolika-stockholm22",
+      "titel": "Astrid Lindgrens sagolika Stockholm",
+      "beskrivning": "En vandring i Vasastan till platser som inspirerat till berättelser i sagornas och lägereldarnas värld! Från 6 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Vasastan",
+      "stadsdel": null,
+      "lat": 59.34135,
+      "lon": 18.04895,
+      "datum": "2027-03-21",
+      "slutdatum": "2027-03-21",
+      "starttid": "11:30",
+      "sluttid": "12:45",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/03/astrid-lindgrens-sagolika-stockholm22/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-historiedetektiverna-mysteriet-med-den-snarkande-ankan22",
+      "titel": "Historiedetektiverna: Mysteriet med den snarkande änkan",
+      "beskrivning": "Änkan Bökman levde i Gamla stan på 1500-talet. Tre äkta män hann hon med och nu ligger hon och snarkar på museet. Trodde vi … Passar barn från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-03-21",
+      "slutdatum": "2027-03-21",
+      "starttid": "14:00",
+      "sluttid": "14:45",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/03/historiedetektiverna-mysteriet-med-den-snarkande-ankan22/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-gw1mguesf12fqwltnysfq2s9",
       "titel": "Mysiga måndagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 16-17 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Drop in. Välkomna in och pyssla!",
@@ -10058,6 +11825,99 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "kul-stoppa-trolldomskommissionen",
+      "titel": "Stoppa Trolldomskommissionen!",
+      "beskrivning": "Nu är tiden knapp. Du måste rädda häxanklagade kvinnor som dömts till döden!",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-03-30",
+      "slutdatum": "2027-03-30",
+      "starttid": null,
+      "sluttid": null,
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/03/stoppa-trolldomskommissionen/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-jakten-pa-jack22222",
+      "titel": "Jakten på Jack",
+      "beskrivning": "Följ med på en magisk tur runt Gamla stan med Jack och hans vänner från de populära barnböckerna. Vandringen passar barn i åldrarna 6–10 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-03-30",
+      "slutdatum": "2027-03-30",
+      "starttid": "10:30",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 10,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/03/jakten-pa-jack22222/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-amulettverkstad2",
+      "titel": "Amulettverkstad",
+      "beskrivning": "Tillverka din egen amulett som kan både ge skydd och kraft!",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, hörsalen plan 2",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-03-30",
+      "slutdatum": "2027-03-30",
+      "starttid": "12:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 30,
+        "text": "30 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/03/amulettverkstad2/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-w3a5s0fs6uwgvp3jcyaiy4ws",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -10089,6 +11949,254 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "kul-jakten-pa-jack222222",
+      "titel": "Jakten på Jack",
+      "beskrivning": "Följ med på en magisk tur runt Gamla stan med Jack och hans vänner från de populära barnböckerna. Vandringen passar barn i åldrarna 6–10 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-03-31",
+      "slutdatum": "2027-03-31",
+      "starttid": "10:30",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 10,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/03/jakten-pa-jack222222/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-amulettverkstad",
+      "titel": "Amulettverkstad",
+      "beskrivning": "Tillverka din egen amulett som kan både ge skydd och kraft!",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, hörsalen plan 2",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-03-31",
+      "slutdatum": "2027-03-31",
+      "starttid": "12:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 30,
+        "text": "30 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/03/amulettverkstad/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-31-alla-agg-i-en-korg",
+      "titel": "Alla ägg i en korg",
+      "beskrivning": "Familjevandring i Gamla stan med påsktema. Passar barn från 5 år.",
+      "arrangor": "Medeltidsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-03-31",
+      "slutdatum": "2027-03-31",
+      "starttid": "13:00",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 5,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50–100 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/03/31-alla-agg-i-en-korg/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-jakten-pa-jack",
+      "titel": "Jakten på Jack",
+      "beskrivning": "Följ med på en magisk tur runt Gamla stan med Jack och hans vänner från de populära barnböckerna. Vandringen passar barn i åldrarna 6–10 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-04-01",
+      "slutdatum": "2027-04-01",
+      "starttid": "10:30",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 10,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/04/jakten-pa-jack/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-1-familjevandring-i-gamla-stan",
+      "titel": "Familjevandring i Gamla stan",
+      "beskrivning": "Upptäck vad gränderna döljer genom berättelser från medeltiden. Passar barn från 5 år.",
+      "arrangor": "Medeltidsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-04-01",
+      "slutdatum": "2027-04-01",
+      "starttid": "13:00",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 5,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50–100 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/04/1-familjevandring-i-gamla-stan/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-jakten-pa-jack2",
+      "titel": "Jakten på Jack",
+      "beskrivning": "Följ med på en magisk tur runt Gamla stan med Jack och hans vänner från de populära barnböckerna. Vandringen passar barn i åldrarna 6–10 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-04-02",
+      "slutdatum": "2027-04-02",
+      "starttid": "10:30",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 10,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/04/jakten-pa-jack2/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-2-alla-agg-i-en-korg",
+      "titel": "Alla ägg i en korg",
+      "beskrivning": "Familjevandring i Gamla stan med påsktema. Passar barn från 5 år.",
+      "arrangor": "Medeltidsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-04-02",
+      "slutdatum": "2027-04-02",
+      "starttid": "13:00",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 5,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50–100 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/04/2-alla-agg-i-en-korg/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-historiedetektiverna-mysteriet-med-den-snarkande-ankan",
+      "titel": "Historiedetektiverna: Mysteriet med den snarkande änkan",
+      "beskrivning": "Änkan Bökman levde i Gamla stan på 1500-talet. Tre äkta män hann hon med och nu ligger hon och snarkar på museet. Trodde vi … Passar barn från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-04-03",
+      "slutdatum": "2027-04-03",
+      "starttid": "11:30",
+      "sluttid": "12:15",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/04/historiedetektiverna-mysteriet-med-den-snarkande-ankan/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-vhjd0juoej5usplu3pusundt",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -10118,6 +12226,37 @@
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Tisdagspyssel_e6fd3cbfc9.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lust-att-skapa-lordagar-for-barn-och-deras-vuxna-27",
       "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "kul-3-glomda-drakar-och-skatter",
+      "titel": "Glömda drakar och skatter",
+      "beskrivning": "Följ med på historiejakt i Gamla stan för barn från 5 år. Hör fascinerande berättelser om bortglömda drakar, modiga drottningar och dolda källarvrår.",
+      "arrangor": "Medeltidsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-04-03",
+      "slutdatum": "2027-04-03",
+      "starttid": "13:00",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 5,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50–100 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/04/3-glomda-drakar-och-skatter/",
+      "kalla": "kultur.stockholm"
     },
     {
       "id": "bib-kuavwcha2q9gy4uoxnux0840",
@@ -10244,6 +12383,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "kul-astrid-lindgrens-sagolika-stockholm222",
+      "titel": "Astrid Lindgrens sagolika Stockholm",
+      "beskrivning": "En vandring i Vasastan till platser som inspirerat till berättelser i sagornas och lägereldarnas värld! Från 6 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Vasastan",
+      "stadsdel": null,
+      "lat": 59.34135,
+      "lon": 18.04895,
+      "datum": "2027-04-10",
+      "slutdatum": "2027-04-10",
+      "starttid": "11:30",
+      "sluttid": "12:45",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/04/astrid-lindgrens-sagolika-stockholm222/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-m5dns7rmvbi8q69fchxyveju",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -10304,6 +12474,37 @@
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-113",
       "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "kul-10-familjevandring-i-gamla-stan",
+      "titel": "Familjevandring i Gamla stan",
+      "beskrivning": "Upptäck vad gränderna döljer genom berättelser från medeltiden. Passar barn från 5 år.",
+      "arrangor": "Medeltidsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-04-10",
+      "slutdatum": "2027-04-10",
+      "starttid": "13:00",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 5,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50–100 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/04/10-familjevandring-i-gamla-stan/",
+      "kalla": "kultur.stockholm"
     },
     {
       "id": "bib-r791srglhnostpv3boba6rt6",
@@ -10430,6 +12631,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-hzxjtej24xydz265lxvypscy",
+      "titel": "Extraöppet för familjer med NPF",
+      "beskrivning": "Hornstulls bibliotek har extra öppet bara \nför familjer med NPF - neuropsykiatriska funktionsvariationer. Till exempel Autimsspektrumtillstånd, ADHD, ADD, och liknande tankespektra. (dvs Att ta in flera skilda infallsvinklar i stället för att låsa sig vid en enda idé.) Välkomna mellan klockan 10.00 – 11.30 lördagen 23/1, 13/2, 6/3, 17/4 & 8/5.\n\nALLTID SAGOSTUND VID SCENEN KL. 10.15 (För den som vill)",
+      "arrangor": "Hornstulls bibliotek",
+      "plats": "Hornstulls bibliotek",
+      "stadsdel": null,
+      "lat": 59.31598,
+      "lon": 18.03507,
+      "datum": "2027-04-17",
+      "slutdatum": "2027-04-17",
+      "starttid": "10:00",
+      "sluttid": "11:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 11,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Funktionsnedsättning",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Autism_4a2475775e.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-210",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "kul-historiedetektiverna-mysteriet-med-den-forsvunna-naktergalen",
+      "titel": "Historiedetektiverna: Mysteriet med den försvunna näktergalen",
+      "beskrivning": "En av världens vackraste röster är borta. Nu vill en tidsresande vaktmästare att vi ska lösa mysteriet och hitta rösten. Från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-04-17",
+      "slutdatum": "2027-04-17",
+      "starttid": "11:30",
+      "sluttid": "12:15",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/04/historiedetektiverna-mysteriet-med-den-forsvunna-naktergalen/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-y1g0f749l1tq628es7p4n20f",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -10459,6 +12722,37 @@
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Tisdagspyssel_e6fd3cbfc9.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lust-att-skapa-lordagar-for-barn-och-deras-vuxna-29",
       "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "kul-17-glomda-drakar-och-skatter",
+      "titel": "Glömda drakar och skatter",
+      "beskrivning": "Följ med på historiejakt i Gamla stan för barn från 5 år. Hör fascinerande berättelser om bortglömda drakar, modiga drottningar och dolda källarvrår.",
+      "arrangor": "Medeltidsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-04-17",
+      "slutdatum": "2027-04-17",
+      "starttid": "13:00",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 5,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50–100 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/04/17-glomda-drakar-och-skatter/",
+      "kalla": "kultur.stockholm"
     },
     {
       "id": "bib-cjgobgevnbrybuhncx9wp0ss",
@@ -10678,6 +12972,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "kul-24-pappa-gosta-en-familjevandring-i-gustav-vasas-spar",
+      "titel": "Pappa Gösta – en familjevandring i Gustav Vasas spår",
+      "beskrivning": "Följ med i spåren efter Sveriges främste 1500-talskung och hans barn. Passar barn från 5 år.",
+      "arrangor": "Medeltidsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-04-24",
+      "slutdatum": "2027-04-24",
+      "starttid": "13:00",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 5,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50–100 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/04/24-pappa-gosta-en-familjevandring-i-gustav-vasas-spar/",
+      "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "kul-kulturknatten2",
+      "titel": "Kulturknatten",
+      "beskrivning": "Häng med på knattenatt redan på eftermiddagen!",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-04-24",
+      "slutdatum": "2027-04-24",
+      "starttid": "15:00",
+      "sluttid": "18:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/04/kulturknatten2/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-q1r7pu79b6ll8e5lb1th02nt",
       "titel": "Mysiga måndagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 16-17 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Drop in. Välkomna in och pyssla!",
@@ -10802,6 +13158,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "kul-jakten-pa-jack",
+      "titel": "Jakten på Jack",
+      "beskrivning": "Följ med på en magisk tur runt Gamla stan med Jack och hans vänner från de populära barnböckerna. Vandringen passar barn i åldrarna 6–10 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Gamla stan",
+      "stadsdel": null,
+      "lat": 59.32495,
+      "lon": 18.07064,
+      "datum": "2027-05-02",
+      "slutdatum": "2027-05-02",
+      "starttid": "11:30",
+      "sluttid": "13:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 10,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/05/jakten-pa-jack/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-r6f7wnwh66vgfy6012wpf8zc",
       "titel": "Mysiga måndagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 16-17 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Drop in. Välkomna in och pyssla!",
@@ -10895,6 +13282,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-hooo0l6t7kdsro6gyl0l7bs6",
+      "titel": "Extraöppet för familjer med NPF",
+      "beskrivning": "Hornstulls bibliotek har extra öppet bara \nför familjer med NPF - neuropsykiatriska funktionsvariationer. Till exempel Autimsspektrumtillstånd, ADHD, ADD, och liknande tankespektra. (dvs Att ta in flera skilda infallsvinklar i stället för att låsa sig vid en enda idé.) Välkomna mellan klockan 10.00 – 11.30 lördagen 23/1, 13/2, 6/3, 17/4 & 8/5.\n\nALLTID SAGOSTUND VID SCENEN KL. 10.15 (För den som vill)",
+      "arrangor": "Hornstulls bibliotek",
+      "plats": "Hornstulls bibliotek",
+      "stadsdel": null,
+      "lat": 59.31598,
+      "lon": 18.03507,
+      "datum": "2027-05-08",
+      "slutdatum": "2027-05-08",
+      "starttid": "10:00",
+      "sluttid": "11:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 11,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Funktionsnedsättning",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Autism_4a2475775e.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-211",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "kul-historiedetektiverna-mysteriet-med-den-snarkande-ankan2",
+      "titel": "Historiedetektiverna: Mysteriet med den snarkande änkan",
+      "beskrivning": "Änkan Bökman levde i Gamla stan på 1500-talet. Tre äkta män hann hon med och nu ligger hon och snarkar på museet. Trodde vi … Passar barn från 7 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Stadsmuseet, Slussen",
+      "stadsdel": null,
+      "lat": 59.31959,
+      "lon": 18.07126,
+      "datum": "2027-05-08",
+      "slutdatum": "2027-05-08",
+      "starttid": "11:30",
+      "sluttid": "12:15",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/05/historiedetektiverna-mysteriet-med-den-snarkande-ankan2/",
+      "kalla": "kultur.stockholm"
+    },
+    {
       "id": "bib-mxbwohd488p1o7p0dl4vwind",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -10924,6 +13373,37 @@
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Tisdagspyssel_e6fd3cbfc9.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lust-att-skapa-lordagar-for-barn-och-deras-vuxna-32",
       "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "kul-familjevisning-av-blockmakarens-hus",
+      "titel": "Familjevisning av Blockmakarens hus",
+      "beskrivning": "Här får vår yngre publik följa med in och se hur vanliga familjer levde för 100 år sedan.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Södermalm",
+      "stadsdel": null,
+      "lat": null,
+      "lon": null,
+      "datum": "2027-05-08",
+      "slutdatum": "2027-05-08",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/05/familjevisning-av-blockmakarens-hus/",
+      "kalla": "kultur.stockholm"
     },
     {
       "id": "bib-squ5lg315hzr0xbpzuvims77",
@@ -11451,6 +13931,37 @@
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Tisdagspyssel_e6fd3cbfc9.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lust-att-skapa-lordagar-for-barn-och-deras-vuxna-35",
       "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "kul-astrid-lindgrens-sagolika-stockholm",
+      "titel": "Astrid Lindgrens sagolika Stockholm",
+      "beskrivning": "En vandring i Vasastan till platser som inspirerat till berättelser i sagornas och lägereldarnas värld! Från 6 år.",
+      "arrangor": "Stadsmuseet",
+      "plats": "Vasastan",
+      "stadsdel": null,
+      "lat": 59.34135,
+      "lon": 18.04895,
+      "datum": "2027-05-30",
+      "slutdatum": "2027-05-30",
+      "starttid": "13:00",
+      "sluttid": "14:15",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 50,
+        "text": "50 kr",
+        "status": "kostar"
+      },
+      "kategori": "Barn och familj",
+      "underkategori": null,
+      "bild": null,
+      "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/05/astrid-lindgrens-sagolika-stockholm/",
+      "kalla": "kultur.stockholm"
     },
     {
       "id": "bib-v00au8ui9tph6ywra3yed3wy",
