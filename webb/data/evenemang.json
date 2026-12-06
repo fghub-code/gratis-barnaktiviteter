@@ -1,9 +1,9 @@
 {
-  "uppdaterad": "2026-12-05T12:51:17.984Z",
-  "antal": 382,
+  "uppdaterad": "2026-12-06T12:49:34.269Z",
+  "antal": 404,
   "kallor": {
     "Stockholms stadsbibliotek": {
-      "antal": 383,
+      "antal": 405,
       "fel": null
     },
     "kultur.stockholm": {
@@ -13,347 +13,6 @@
   },
   "utan_koordinat": 0,
   "evenemang": [
-    {
-      "id": "bib-heilm8s7k2qv30c2il4k0svu",
-      "titel": "Helgpyssel",
-      "beskrivning": "Fredagar och lördagar är bibliotekets aktivitetsrum öppet för pyssel. Alla åldrar är välkomna men yngre barn behöver ha sällskap av en vuxen.",
-      "arrangor": "Stadsbiblioteket Spelbomskan",
-      "plats": "Stadsbiblioteket Spelbomskan",
-      "stadsdel": null,
-      "lat": 59.34327,
-      "lon": 18.05349,
-      "datum": "2026-12-05",
-      "slutdatum": "2026-12-05",
-      "starttid": "00:00",
-      "sluttid": "00:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_pyssel_d0d2294e63.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/helgpyssel-77",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-hmmhid1pk2hqm7nw1s9v4swf",
-      "titel": "Familjelördag",
-      "beskrivning": "Varje lördag ställer fram pyssel till barn och deras vuxna. Pysslet står framme under bibliotekets öppettider och kan variera, ibland är det papperspyssel, pärlor, lera eller något annat klurigt att göra tillsammans. Varmt välkommen!",
-      "arrangor": "Högdalens bibliotek",
-      "plats": "Högdalens bibliotek",
-      "stadsdel": null,
-      "lat": 59.26346,
-      "lon": 18.04257,
-      "datum": "2026-12-05",
-      "slutdatum": "2026-12-05",
-      "starttid": "10:00",
-      "sluttid": "17:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjeloerdag_eb9ca0daee.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-86",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-as69ey66p9g61g0v00vqxqjf",
-      "titel": "Familjehelg",
-      "beskrivning": "Varje lördag och söndag klockan 11 och 15 dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Det kan bli allt från sagostund, pyssel eller kanske ett spel. Ingen föranmälan behövs.",
-      "arrangor": "Farsta bibliotek",
-      "plats": "Farsta bibliotek",
-      "stadsdel": null,
-      "lat": 59.24254,
-      "lon": 18.09001,
-      "datum": "2026-12-05",
-      "slutdatum": "2026-12-05",
-      "starttid": "11:00",
-      "sluttid": "16:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjehelg_bc2fdd6723.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-209",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-iq2wvynpwp1gg7k0qnbpbmqn",
-      "titel": "Familjelördag",
-      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
-      "arrangor": "Bredängs bibliotek",
-      "plats": "Bredängs bibliotek",
-      "stadsdel": null,
-      "lat": 59.29464,
-      "lon": 17.934,
-      "datum": "2026-12-05",
-      "slutdatum": "2026-12-05",
-      "starttid": "11:00",
-      "sluttid": "15:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 0,
-        "till": 13,
-        "kalla": "spann utan enhet"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": "Skaparverkstad",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-67",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-q5op26tiohu96mtprfcx3xg1",
-      "titel": "Öppen ateljé för barn i alla åldrar",
-      "beskrivning": "Vi ses några lördagar i ateljén och provar olika typer av skapande, material och tekniker.\nTvå insläpp, klockan 12 och klockan 14. Biljetter hämtas samma dag i barndisken. Alla som är med, både vuxna och barn, behöver biljett. Det är såklart gratis!\nVälkomna!",
-      "arrangor": "Tranströmerbiblioteket",
-      "plats": "Tranströmerbiblioteket",
-      "stadsdel": null,
-      "lat": 59.31458,
-      "lon": 18.07293,
-      "datum": "2026-12-05",
-      "slutdatum": "2026-12-05",
-      "starttid": "12:00",
-      "sluttid": "15:30",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_skapande_9cdc158a1e.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/oppen-atelje-for-barn-i-alla-aldrar-51",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-b4786ebwojs2w74bcjta5d6w",
-      "titel": "Lust att skapa-lördagar för barn och deras vuxna",
-      "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
-      "arrangor": "Hornstulls bibliotek",
-      "plats": "Hornstulls bibliotek",
-      "stadsdel": null,
-      "lat": 59.31598,
-      "lon": 18.03507,
-      "datum": "2026-12-05",
-      "slutdatum": "2026-12-05",
-      "starttid": "12:00",
-      "sluttid": "14:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 4,
-        "till": null,
-        "kalla": "undre gräns i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_2_84dc72bf19.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/lust-att-skapa-lordagar-for-barn-och-deras-vuxna-13",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-woxas6lq6oydzc0lm4nnn5vr",
-      "titel": "Lördagsklubben",
-      "beskrivning": "Lördagsklubben på Husby bibliotek fortsätter! Ett antal lördagar under hösten (se kalendariet) ses vi och gör olika skapande aktiviteter ihop så som målar, pysslar, skriver, skapar smycken, spelar spel och får tips på nya böcker. Du får väldigt gärna komma med egna förslag och idéer på vad vi kan hitta på tillsammans! För dig som är 4-12 år och medföljande familj. Ingen föranmälan behövs, hoppas att vi ses!",
-      "arrangor": "Husby bibliotek",
-      "plats": "Husby bibliotek",
-      "stadsdel": null,
-      "lat": 59.40909,
-      "lon": 17.9262,
-      "datum": "2026-12-05",
-      "slutdatum": "2026-12-05",
-      "starttid": "13:00",
-      "sluttid": "14:00",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 4,
-        "till": 12,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-105",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-hbawgy4eul23b4a3b4tvbu0w",
-      "titel": "Ord, bilder och fantasi – möt Katarina Strömgård",
-      "beskrivning": "Katarina Strömgård berättar om sitt arbete som illustratör och författare, för att sedan låta barnen delta i en kreativ workshop på temat ”Skapa din egen varelse”. \nHur hittar en illustratör på människor, monster och andra varelser till sina böcker? Katarina lär ut sina bästa knep och vi skapar egna fantasivarelser med hjälp av slumpen.\nFör barn mellan 6–12\nVarmt välkommen till Husby bibliotek på lördag den 5 december kl. 13.30.",
-      "arrangor": "Husby bibliotek",
-      "plats": "Husby bibliotek",
-      "stadsdel": null,
-      "lat": 59.40909,
-      "lon": 17.9262,
-      "datum": "2026-12-05",
-      "slutdatum": "2026-12-05",
-      "starttid": "13:30",
-      "sluttid": "14:30",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 6,
-        "till": 12,
-        "kalla": "spann utan enhet"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Författarträff",
-      "underkategori": "Skaparverkstad",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Katarina_Stroemgard_web_c8f7ae5dd7.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/ord-bilder-och-fantasi-mot-katarina-stromgard-1",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-r00vps63prm5b76mfe38m4e6",
-      "titel": "Knattedisco (0-10 år)",
-      "beskrivning": "Knattedisco! Vårt stora studierum blir dansgolv när biblioteket bjuder alla barn 0-10 år på disco till finsk musik. Popcorn och sväng utlovas! Muksudisco! Muutamme opiskeluhuoneen muksudiscoksi eli tervetuloa mukaan hyppimään äidit, isät, mummut ja ukit. Tarjolla poppareita sekä tanssia. Tervetuloa! Ota mukaan: iloinen mieli ja tanssisukat.",
-      "arrangor": "Högdalens bibliotek",
-      "plats": "Högdalens bibliotek",
-      "stadsdel": null,
-      "lat": 59.26346,
-      "lon": 18.04257,
-      "datum": "2026-12-05",
-      "slutdatum": "2026-12-05",
-      "starttid": "14:00",
-      "sluttid": "15:00",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 0,
-        "till": 10,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Dans",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_FINSKA_VECKAN_Knattedisco_cc655caa74.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/knattedisco-0-10-ar-1",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-l9lnbm8tws5j8e5hvrqcs457",
-      "titel": "Sagostund på teckenspråk",
-      "beskrivning": "Cecilia Järbrink berättar en saga på teckenspråk. Programmet är kostnadsfritt och du behöver inte föranmäla dig. Det går bra att äta medhavd matsäck på biblioteket.",
-      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
-      "plats": "Kungsholmens bibliotek Internationella biblioteket",
-      "stadsdel": null,
-      "lat": 59.33288,
-      "lon": 18.03129,
-      "datum": "2026-12-05",
-      "slutdatum": "2026-12-05",
-      "starttid": "14:00",
-      "sluttid": "15:00",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbkalender_ideer_3_d93ee848d1.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-teckensprak-14",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-fpvg7an1aea3dfn9yibh3r3y",
-      "titel": "Adventsläsning och lucköppning",
-      "beskrivning": "Kom och lyssna på Glitterkalendern – en julsaga och öppna dagens kalenderlucka!",
-      "arrangor": "Farsta bibliotek",
-      "plats": "Farsta bibliotek",
-      "stadsdel": null,
-      "lat": 59.24254,
-      "lon": 18.09001,
-      "datum": "2026-12-05",
-      "slutdatum": "2026-12-05",
-      "starttid": "15:30",
-      "sluttid": "15:45",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Adventslaesning_Bild_till_webben_4fa8b83ed6.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/adventslasning-och-luckoppning-32",
-      "kalla": "Stockholms stadsbibliotek"
-    },
     {
       "id": "bib-giyswk3tqlwh6ihdq26ukmx2",
       "titel": "Familjehelg",
@@ -383,37 +42,6 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjehelg_bc2fdd6723.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-210",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-b9zet9iugms6uk0ue5gns9ad",
-      "titel": "Sagostund på franska",
-      "beskrivning": "Bienvenue à l’heure du conte !\nVi läser barnböcker på franska. Efteråt är du välkommen att stanna kvar en stund för att pyssla, umgås och prata franska.",
-      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
-      "plats": "Kungsholmens bibliotek Internationella biblioteket",
-      "stadsdel": null,
-      "lat": 59.33288,
-      "lon": 18.03129,
-      "datum": "2026-12-06",
-      "slutdatum": "2026-12-06",
-      "starttid": "11:00",
-      "sluttid": "12:00",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": 6,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": "Skaparverkstad",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Nyhetsbrev_webb_6_5b6fdbaf14.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-franska-2",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7609,6 +7237,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-jyicmvooxfjxkbeeisfhj5tk",
+      "titel": "Matteläxhjälp",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-01-18",
+      "slutdatum": "2027-01-18",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mattelaexhjaelp_3e840d5f8d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-126",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-jq0zti0p7shb9sakxxv3bp3c",
       "titel": "Tisdagsklubben",
       "beskrivning": "Kom och häng med oss på tisdagsklubben! Vi läser, ritar, berättar och pysslar. Deltagarna i klubben är med och bestämmer vad vi ska göra. Varje tisdag (utom på loven) för dig mellan 6-12 år. Du behöver inte anmäla dig, det är bara att dyka upp!",
@@ -7699,6 +7358,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-161",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-cujuuts7juj4b5fusi44q994",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-01-21",
+      "slutdatum": "2027-01-21",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_b8135812d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1350",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7950,6 +7640,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-iymqnceso3hyqwqk8i6q9pwf",
+      "titel": "Matteläxhjälp",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-01-25",
+      "slutdatum": "2027-01-25",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mattelaexhjaelp_3e840d5f8d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-127",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-jdtc2t4lhtnv5ptn0n9cmbtm",
       "titel": "Tisdagsklubben",
       "beskrivning": "Kom och häng med oss på tisdagsklubben! Vi läser, ritar, berättar och pysslar. Deltagarna i klubben är med och bestämmer vad vi ska göra. Varje tisdag (utom på loven) för dig mellan 6-12 år. Du behöver inte anmäla dig, det är bara att dyka upp!",
@@ -8071,6 +7792,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-162",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-h2av53gfkg1od47mbx7dwyje",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-01-28",
+      "slutdatum": "2027-01-28",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_b8135812d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1351",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -8353,6 +8105,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-whjj5avgtkf8gv9kt01c4fhm",
+      "titel": "Matteläxhjälp",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-02-01",
+      "slutdatum": "2027-02-01",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mattelaexhjaelp_3e840d5f8d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-128",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-fww8v0e33hmrndi6l9ictvjx",
       "titel": "Tisdagsklubben",
       "beskrivning": "Kom och häng med oss på tisdagsklubben! Vi läser, ritar, berättar och pysslar. Deltagarna i klubben är med och bestämmer vad vi ska göra. Varje tisdag (utom på loven) för dig mellan 6-12 år. Du behöver inte anmäla dig, det är bara att dyka upp!",
@@ -8443,6 +8226,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-163",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-qfrfwtkmx6p5b5sgpbyjr883",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-02-04",
+      "slutdatum": "2027-02-04",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_b8135812d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1352",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -8570,6 +8384,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ak2vtg626nh3213jhse3xnrr",
+      "titel": "Matteläxhjälp",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-02-08",
+      "slutdatum": "2027-02-08",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mattelaexhjaelp_3e840d5f8d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-129",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-cmyvyzo23wd9u6scnrssybv4",
       "titel": "Tisdagsklubben",
       "beskrivning": "Kom och häng med oss på tisdagsklubben! Vi läser, ritar, berättar och pysslar. Deltagarna i klubben är med och bestämmer vad vi ska göra. Varje tisdag (utom på loven) för dig mellan 6-12 år. Du behöver inte anmäla dig, det är bara att dyka upp!",
@@ -8660,6 +8505,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-164",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-y2c1hpryfo5xmlfu1qcozppx",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-02-11",
+      "slutdatum": "2027-02-11",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_b8135812d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1353",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -8818,6 +8694,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-lbnpaar4juntem7iu0qx69ji",
+      "titel": "Matteläxhjälp",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-02-15",
+      "slutdatum": "2027-02-15",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mattelaexhjaelp_3e840d5f8d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-130",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-i0cqfst8a6liizgvakzvlb69",
       "titel": "Tisdagsklubben",
       "beskrivning": "Kom och häng med oss på tisdagsklubben! Vi läser, ritar, berättar och pysslar. Deltagarna i klubben är med och bestämmer vad vi ska göra. Varje tisdag (utom på loven) för dig mellan 6-12 år. Du behöver inte anmäla dig, det är bara att dyka upp!",
@@ -8908,6 +8815,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-165",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-kplt4o57xmoglqygm9e6yjdh",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-02-18",
+      "slutdatum": "2027-02-18",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_b8135812d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1354",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9066,6 +9004,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-tochbzm8ift43oadts61mabk",
+      "titel": "Matteläxhjälp",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-02-22",
+      "slutdatum": "2027-02-22",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mattelaexhjaelp_3e840d5f8d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-131",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-c8aj5r1il3lynoj6l13j3u7b",
       "titel": "Tisdagsklubben",
       "beskrivning": "Kom och häng med oss på tisdagsklubben! Vi läser, ritar, berättar och pysslar. Deltagarna i klubben är med och bestämmer vad vi ska göra. Varje tisdag (utom på loven) för dig mellan 6-12 år. Du behöver inte anmäla dig, det är bara att dyka upp!",
@@ -9187,6 +9156,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-166",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-wue1ymv9vxp823wrhc3x67x6",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-02-25",
+      "slutdatum": "2027-02-25",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_b8135812d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1355",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9345,6 +9345,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ygst3y2asqh0hxghellpzqx9",
+      "titel": "Matteläxhjälp",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-03-01",
+      "slutdatum": "2027-03-01",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mattelaexhjaelp_3e840d5f8d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-132",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-xrtntli85evr6gcznffrv1js",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -9469,6 +9500,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-sn5enbsui4jwsq0dhg1nlzmk",
+      "titel": "Matteläxhjälp",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-03-08",
+      "slutdatum": "2027-03-08",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mattelaexhjaelp_3e840d5f8d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-133",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-z27u9ukg8b4i0oea38pm9vk5",
       "titel": "Tisdagsklubben",
       "beskrivning": "Kom och häng med oss på tisdagsklubben! Vi läser, ritar, berättar och pysslar. Deltagarna i klubben är med och bestämmer vad vi ska göra. Varje tisdag (utom på loven) för dig mellan 6-12 år. Du behöver inte anmäla dig, det är bara att dyka upp!",
@@ -9559,6 +9621,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-168",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-hmrn91bdwqtecziys9k2bvpc",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-03-11",
+      "slutdatum": "2027-03-11",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_b8135812d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1357",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9686,6 +9779,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-fowknq4u8ezxqsqwt02bw7qh",
+      "titel": "Matteläxhjälp",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-03-15",
+      "slutdatum": "2027-03-15",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mattelaexhjaelp_3e840d5f8d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-134",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-gs6d1lciddjhhauzcs6rpcc3",
       "titel": "Tisdagsklubben",
       "beskrivning": "Kom och häng med oss på tisdagsklubben! Vi läser, ritar, berättar och pysslar. Deltagarna i klubben är med och bestämmer vad vi ska göra. Varje tisdag (utom på loven) för dig mellan 6-12 år. Du behöver inte anmäla dig, det är bara att dyka upp!",
@@ -9779,6 +9903,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-d6t5917mjsdkes8vncbjh06u",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-03-18",
+      "slutdatum": "2027-03-18",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_b8135812d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1358",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-d0k7hwvg02k57m90slcmv6nq",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -9869,6 +10024,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Paskpyssel_a77aa6119b.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/mysiga-mandagar-for-barn-och-deras-vuxna-25",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-tq527v4198pa7ggb26okxqc7",
+      "titel": "Matteläxhjälp",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-03-22",
+      "slutdatum": "2027-03-22",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mattelaexhjaelp_3e840d5f8d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-135",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9996,6 +10182,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-qya9d3w5u84jnytf3su5i7ha",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-03-25",
+      "slutdatum": "2027-03-25",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_b8135812d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1359",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-xbylp24abkdz7erx6dtaa26d",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -10120,6 +10337,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-e1up6uxoade4dl3olh19adx4",
+      "titel": "Matteläxhjälp",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-04-05",
+      "slutdatum": "2027-04-05",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mattelaexhjaelp_3e840d5f8d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-137",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-e9wj35vt6wdzkc4c9hvdvpfz",
       "titel": "Tisdagsklubben",
       "beskrivning": "Kom och häng med oss på tisdagsklubben! Vi läser, ritar, berättar och pysslar. Deltagarna i klubben är med och bestämmer vad vi ska göra. Varje tisdag (utom på loven) för dig mellan 6-12 år. Du behöver inte anmäla dig, det är bara att dyka upp!",
@@ -10213,6 +10461,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-g1yd5s40xdbhb6vhu8flqxzj",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-04-08",
+      "slutdatum": "2027-04-08",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_b8135812d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1361",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-m5dns7rmvbi8q69fchxyveju",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -10303,6 +10582,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Paskpyssel_a77aa6119b.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/mysiga-mandagar-for-barn-och-deras-vuxna-28",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-kv9s7m17kiwsqedjik4mny3k",
+      "titel": "Matteläxhjälp",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-04-12",
+      "slutdatum": "2027-04-12",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mattelaexhjaelp_3e840d5f8d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-138",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -10430,6 +10740,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-i038fbvz72621am409czp0gr",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-04-15",
+      "slutdatum": "2027-04-15",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_b8135812d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1362",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-hzxjtej24xydz265lxvypscy",
       "titel": "Extraöppet för familjer med NPF",
       "beskrivning": "Hornstulls bibliotek har extra öppet bara \nför familjer med NPF - neuropsykiatriska funktionsvariationer. Till exempel Autimsspektrumtillstånd, ADHD, ADD, och liknande tankespektra. (dvs Att ta in flera skilda infallsvinklar i stället för att låsa sig vid en enda idé.) Välkomna mellan klockan 10.00 – 11.30 lördagen 23/1, 13/2, 6/3, 17/4 & 8/5.\n\nALLTID SAGOSTUND VID SCENEN KL. 10.15 (För den som vill)",
@@ -10523,6 +10864,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-qvgko7pzuihyoyvv2mdrl34p",
+      "titel": "Matteläxhjälp",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-04-19",
+      "slutdatum": "2027-04-19",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mattelaexhjaelp_3e840d5f8d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-139",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-n6yts1nhn9yvh8blfi9qseba",
       "titel": "Tisdagsklubben",
       "beskrivning": "Kom och häng med oss på tisdagsklubben! Vi läser, ritar, berättar och pysslar. Deltagarna i klubben är med och bestämmer vad vi ska göra. Varje tisdag (utom på loven) för dig mellan 6-12 år. Du behöver inte anmäla dig, det är bara att dyka upp!",
@@ -10613,6 +10985,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-174",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-v9uf3egk1rifn3e3bvswbyab",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-04-22",
+      "slutdatum": "2027-04-22",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_b8135812d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1363",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -10740,6 +11143,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-n7dtv8bsnnuzpq02hmr12mxn",
+      "titel": "Matteläxhjälp",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-04-26",
+      "slutdatum": "2027-04-26",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mattelaexhjaelp_3e840d5f8d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-140",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-qgug8q1i8f320wlx1i54v07x",
       "titel": "Tisdagsklubben",
       "beskrivning": "Kom och häng med oss på tisdagsklubben! Vi läser, ritar, berättar och pysslar. Deltagarna i klubben är med och bestämmer vad vi ska göra. Varje tisdag (utom på loven) för dig mellan 6-12 år. Du behöver inte anmäla dig, det är bara att dyka upp!",
@@ -10833,6 +11267,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-b2mp4uy2pixx8u8sa7mm4kn8",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-04-29",
+      "slutdatum": "2027-04-29",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_b8135812d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1364",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-r6f7wnwh66vgfy6012wpf8zc",
       "titel": "Mysiga måndagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 16-17 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Drop in. Välkomna in och pyssla!",
@@ -10861,6 +11326,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Paskpyssel_a77aa6119b.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/mysiga-mandagar-for-barn-och-deras-vuxna-31",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-gnj6tl3at266absxh9bn8eeq",
+      "titel": "Matteläxhjälp",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-05-03",
+      "slutdatum": "2027-05-03",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mattelaexhjaelp_3e840d5f8d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-141",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11019,6 +11515,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-njkz34d15culjqdvaoas2nzu",
+      "titel": "Matteläxhjälp",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-05-10",
+      "slutdatum": "2027-05-10",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mattelaexhjaelp_3e840d5f8d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-142",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-slcnphs421ek3ez30y97va8k",
       "titel": "Tisdagsklubben",
       "beskrivning": "Kom och häng med oss på tisdagsklubben! Vi läser, ritar, berättar och pysslar. Deltagarna i klubben är med och bestämmer vad vi ska göra. Varje tisdag (utom på loven) för dig mellan 6-12 år. Du behöver inte anmäla dig, det är bara att dyka upp!",
@@ -11143,6 +11670,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-caofhn4vcnu7z6ldh449qek0",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-05-13",
+      "slutdatum": "2027-05-13",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_b8135812d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1365",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-f078tyc5jlyk0bhi7eysid3w",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -11233,6 +11791,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Paskpyssel_a77aa6119b.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/mysiga-mandagar-for-barn-och-deras-vuxna-33",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-gz9hoh1evadvyh1u13ei94sn",
+      "titel": "Matteläxhjälp",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-05-17",
+      "slutdatum": "2027-05-17",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mattelaexhjaelp_3e840d5f8d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-143",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11329,6 +11918,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-jtfgjsbemoggcgnpysqslgd5",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-05-20",
+      "slutdatum": "2027-05-20",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_b8135812d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1366",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-qzgige5olexhmd9rlz70stpy",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -11422,6 +12042,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-bmlc9rpua8p62cfu139w21f1",
+      "titel": "Matteläxhjälp",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-05-24",
+      "slutdatum": "2027-05-24",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mattelaexhjaelp_3e840d5f8d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-144",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-o8fgp96newfq53ozcv93rsvp",
       "titel": "Tisdagsklubben",
       "beskrivning": "Kom och häng med oss på tisdagsklubben! Vi läser, ritar, berättar och pysslar. Deltagarna i klubben är med och bestämmer vad vi ska göra. Varje tisdag (utom på loven) för dig mellan 6-12 år. Du behöver inte anmäla dig, det är bara att dyka upp!",
@@ -11512,6 +12163,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-179",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-ixc8qtrr4p51rymls1fecbhe",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-05-27",
+      "slutdatum": "2027-05-27",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_b8135812d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1367",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11763,8 +12445,8 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
-      "id": "bib-ararw4stkj52b53i0dj46ilo",
-      "titel": "Torsdagsklubben",
+      "id": "bib-mggbk6xv703jhdk3lerqv4a9",
+      "titel": "Torsdagsklubben - Sommaravslutning",
       "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
       "arrangor": "Kista bibliotek",
       "plats": "Kista bibliotek",
@@ -11775,7 +12457,7 @@
       "slutdatum": "2027-06-10",
       "starttid": "15:30",
       "sluttid": "17:00",
-      "aterkommande": true,
+      "aterkommande": false,
       "kraverBokning": false,
       "alder": {
         "fran": 6,
@@ -11790,7 +12472,7 @@
       "kategori": "Skaparverkstad",
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-181",
+      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-sommaravslutning-1",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
