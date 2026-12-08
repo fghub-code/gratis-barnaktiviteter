@@ -1,9 +1,9 @@
 {
-  "uppdaterad": "2026-12-07T14:33:55.936Z",
-  "antal": 407,
+  "uppdaterad": "2026-12-08T15:06:25.119Z",
+  "antal": 391,
   "kallor": {
     "Stockholms stadsbibliotek": {
-      "antal": 407,
+      "antal": 391,
       "fel": null
     },
     "kultur.stockholm": {
@@ -13,378 +13,6 @@
   },
   "utan_koordinat": 0,
   "evenemang": [
-    {
-      "id": "bib-mqaivih9pu68tyi1lvmmgume",
-      "titel": "Adventsläsning och lucköppning",
-      "beskrivning": "Kom och lyssna på Glitterkalendern – en julsaga och öppna dagens kalenderlucka!",
-      "arrangor": "Farsta bibliotek",
-      "plats": "Farsta bibliotek",
-      "stadsdel": null,
-      "lat": 59.24254,
-      "lon": 18.09001,
-      "datum": "2026-12-07",
-      "slutdatum": "2026-12-07",
-      "starttid": "15:30",
-      "sluttid": "15:45",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Adventslaesning_Bild_till_webben_4fa8b83ed6.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/adventslasning-och-luckoppning-34",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-mdxhl83ks82qcfwffxlc5ay7",
-      "titel": "Sagostund arabiska",
-      "beskrivning": "Välkomna på sagostund på arabiska.\nBibliotekarie högläser arabiska bilderböcker. \n\nFrån 3 år.",
-      "arrangor": "Stadsbiblioteket Spelbomskan",
-      "plats": "Stadsbiblioteket Spelbomskan",
-      "stadsdel": null,
-      "lat": 59.34327,
-      "lon": 18.05349,
-      "datum": "2026-12-07",
-      "slutdatum": "2026-12-07",
-      "starttid": "15:30",
-      "sluttid": "16:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": null,
-        "kalla": "undre gräns i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Nyhetsbrev_webb_6_5fd06fde0d.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-arabiska-16",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-fgbgjs8xxo0o4c6b9bqum8v5",
-      "titel": "Öppen ateljé för 6-106-åringar",
-      "beskrivning": "Välkommen till Öppen Ateljé, en plats där du kan låta din kreativitet flöda! Här får du möjlighet att skapa och experimentera med tekniker och materialet som finns i ateljén. Kom som du är, inga förkunskaper behövs!",
-      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
-      "plats": "Kungsholmens bibliotek Internationella biblioteket",
-      "stadsdel": null,
-      "lat": 59.33288,
-      "lon": 18.03129,
-      "datum": "2026-12-07",
-      "slutdatum": "2026-12-07",
-      "starttid": "16:00",
-      "sluttid": "17:30",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_oeppen_atelje_20367a1076.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/oppen-atelje-for-6-106-aringar-29",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-htyf2buytup20u297ing1tf4",
-      "titel": "Mysiga måndagar för barn och deras vuxna",
-      "beskrivning": "Vi öppnar upp ateljén mellan kl. 16-17 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Drop in. Välkomna in och pyssla!",
-      "arrangor": "Hornstulls bibliotek",
-      "plats": "Hornstulls bibliotek",
-      "stadsdel": null,
-      "lat": 59.31598,
-      "lon": 18.03507,
-      "datum": "2026-12-07",
-      "slutdatum": "2026-12-07",
-      "starttid": "16:00",
-      "sluttid": "17:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 4,
-        "till": null,
-        "kalla": "undre gräns i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Skapar_Onsdag_cb875b050e.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/mysiga-mandagar-for-barn-och-deras-vuxna-14",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-v39j2lnblwpos61j8e9e1ert",
-      "titel": "Bok och Språk",
-      "beskrivning": "Sagostund för barn 3-6 år och deras vuxna. Fri entré. Ingen förbokning krävs.",
-      "arrangor": "Rum för barn, Kulturhuset",
-      "plats": "Rum för barn, Kulturhuset",
-      "stadsdel": null,
-      "lat": 59.33204,
-      "lon": 18.06507,
-      "datum": "2026-12-07",
-      "slutdatum": "2026-12-07",
-      "starttid": "16:00",
-      "sluttid": "16:20",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": 6,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bok_och_sprak_hoesten_23_bibliotekssidor_4839da42e6.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/bok-och-sprak-74",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-fn3245uw787kxv9jc6a6uz0y",
-      "titel": "Läxhjälp",
-      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Kom och träffa våra engagerade volontärer från Individuell Människohjälp som stöttar dig. Barn har förtur och ingen föranmälan behövs. Vi ses varje måndag i läsesalen på Tensta bibliotek.",
-      "arrangor": "Tensta bibliotek",
-      "plats": "Tensta bibliotek",
-      "stadsdel": null,
-      "lat": 59.39541,
-      "lon": 17.8978,
-      "datum": "2026-12-07",
-      "slutdatum": "2026-12-07",
-      "starttid": "16:00",
-      "sluttid": "18:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1243",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-qqotf7pj7bv2wfms7mv93yhh",
-      "titel": "Läxhjälp",
-      "beskrivning": "Behöver du hjälp med läxorna? Välkommen till vår läxhjälp i samarbete med Röda korset. För barn och ungdomar i första hand, samt för vuxna i mån av plats. Du behöver inte anmäla dig i förväg.",
-      "arrangor": "Bredängs bibliotek",
-      "plats": "Bredängs bibliotek",
-      "stadsdel": null,
-      "lat": 59.29464,
-      "lon": 17.934,
-      "datum": "2026-12-07",
-      "slutdatum": "2026-12-07",
-      "starttid": "16:00",
-      "sluttid": "18:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_kategori_laxhjalp_1_5188623be6.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1311",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-zs7170piwqi0qcjk21d9nsc1",
-      "titel": "Läxhjälp",
-      "beskrivning": "Behöver du hjälp med studierna? Då har du kommit rätt! Våra volontärer kan det mesta!\nVår läxhjälp är för dig som studerar på grundskolan, gymnasiet eller för dig som går en vuxenutbildning. \nKostnadsfritt.",
-      "arrangor": "Högdalens bibliotek",
-      "plats": "Högdalens bibliotek",
-      "stadsdel": null,
-      "lat": 59.26346,
-      "lon": 18.04257,
-      "datum": "2026-12-07",
-      "slutdatum": "2026-12-07",
-      "starttid": "16:00",
-      "sluttid": "18:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_d4c36ea5c0.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1341",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-xkzfey23skazbnguk7flmvd1",
-      "titel": "Läxhjälp på Skarpnäcks bibliotek",
-      "beskrivning": "Behöver du hjälp med läxorna eller skolarbetet? Varje måndag är våra erfarna volontärer här och kan hjälpa dig. Alla åldrar är välkomna till läxhjälpen. Du behöver inte anmäla dig i förväg. OBS! Från och med 14 september kommer läxhjälpen flyttas till Verkstaden i Skarpnäcks kulturhus, eftersom biblioteket stänger för renovering.",
-      "arrangor": "Skarpnäcks bibliotek",
-      "plats": "Skarpnäcks bibliotek",
-      "stadsdel": null,
-      "lat": 59.26778,
-      "lon": 18.12873,
-      "datum": "2026-12-07",
-      "slutdatum": "2026-12-07",
-      "starttid": "17:00",
-      "sluttid": "19:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laexhjaelp_5_f073e8edfd.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-pa-skarpnacks-bibliotek-95",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-zkum5rc8rvd05gfzww4404ok",
-      "titel": "Läxhjälp",
-      "beskrivning": "Välkommen på vår läxhjälp med engagerade volontärer från Röda Korset! Aktiviteten är för dig som studerar på grundskolan, gymnasiet, komvux och SFI. Ingen föranmälan behövs, det är bara att komma! OBS! Biblioteket stänger för allmänheten kl. 18.00 och har en timme extra öppet endast för deltagare på läxhjälpen.",
-      "arrangor": "Rinkeby bibliotek",
-      "plats": "Rinkeby bibliotek",
-      "stadsdel": null,
-      "lat": 59.38875,
-      "lon": 17.92707,
-      "datum": "2026-12-07",
-      "slutdatum": "2026-12-07",
-      "starttid": "17:00",
-      "sluttid": "18:45",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1278",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-ei41hlpkodofb3jtzc2p1qiw",
-      "titel": "Matteläxhjälp",
-      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. \n\nAlla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
-      "arrangor": "Kista bibliotek",
-      "plats": "Kista bibliotek",
-      "stadsdel": null,
-      "lat": 59.40217,
-      "lon": 17.94552,
-      "datum": "2026-12-07",
-      "slutdatum": "2026-12-07",
-      "starttid": "17:00",
-      "sluttid": "19:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mattelaexhjaelp_0819788a64.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-109",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-ss7bnt10nqndb25gxoblwjn1",
-      "titel": "Förmiddagsbesök för barn med problematisk skolfrånvaro",
-      "beskrivning": "För barn med så kallad problematisk skolfrånvaro i TioTrettons målgrupp vill vi erbjuda ett tryggt och kravlöst mellanrum som förhoppningsvis kan fungera som en bro mellan hemmet och skolan. Vid särskilda förmiddagstider är TioTretton öppet endast för dessa barn. Ingen anmälan krävs utan det är bara att komma förbi när man vill under dessa tillfällen.",
-      "arrangor": "TioTretton, Kulturhuset",
-      "plats": "TioTretton, Kulturhuset",
-      "stadsdel": null,
-      "lat": 59.33204,
-      "lon": 18.06507,
-      "datum": "2026-12-08",
-      "slutdatum": "2026-12-08",
-      "starttid": "11:00",
-      "sluttid": "13:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Övrigt",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Untitled_design_3_555cb96e64.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/formiddagsbesok-for-barn-med-problematisk-skolfranvaro-4",
-      "kalla": "Stockholms stadsbibliotek"
-    },
     {
       "id": "bib-cjexb4pjnzxbh6yq6ntz7z3w",
       "titel": "Tisdagspyssel",
@@ -414,37 +42,6 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Tisdagspyssel_35c8b824b5.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/tisdagspyssel-28",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-ycyxn5578qj13i3pd7js8pb6",
-      "titel": "Adventsläsning och lucköppning",
-      "beskrivning": "Kom och lyssna på Glitterkalendern – en julsaga och öppna dagens kalenderlucka!",
-      "arrangor": "Farsta bibliotek",
-      "plats": "Farsta bibliotek",
-      "stadsdel": null,
-      "lat": 59.24254,
-      "lon": 18.09001,
-      "datum": "2026-12-08",
-      "slutdatum": "2026-12-08",
-      "starttid": "15:30",
-      "sluttid": "15:45",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Adventslaesning_Bild_till_webben_4fa8b83ed6.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/adventslasning-och-luckoppning-35",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -3052,37 +2649,6 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
-      "id": "bib-v25bkvy1ewm0uteceybogypi",
-      "titel": "Läxhjälp",
-      "beskrivning": "Behöver du hjälp med studierna? Då har du kommit rätt! Våra volontärer kan det mesta!\nVår läxhjälp är för dig som studerar på grundskolan, gymnasiet eller för dig som går en vuxenutbildning. \nKostnadsfritt.",
-      "arrangor": "Högdalens bibliotek",
-      "plats": "Högdalens bibliotek",
-      "stadsdel": null,
-      "lat": 59.26346,
-      "lon": 18.04257,
-      "datum": "2026-12-14",
-      "slutdatum": "2026-12-14",
-      "starttid": "16:00",
-      "sluttid": "18:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_d4c36ea5c0.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1342",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
       "id": "bib-d85lj8qc43k8xzvma6mx13ar",
       "titel": "Läxhjälp på Skarpnäcks bibliotek",
       "beskrivning": "Behöver du hjälp med läxorna eller skolarbetet? Varje måndag är våra erfarna volontärer här och kan hjälpa dig. Alla åldrar är välkomna till läxhjälpen. Du behöver inte anmäla dig i förväg. OBS! Från och med 14 september kommer läxhjälpen flyttas till Verkstaden i Skarpnäcks kulturhus, eftersom biblioteket stänger för renovering.",
@@ -5222,37 +4788,6 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
-      "id": "bib-g0fq3iddro8wma742yexn7t1",
-      "titel": "Läxhjälp",
-      "beskrivning": "Behöver du hjälp med studierna? Då har du kommit rätt! Våra volontärer kan det mesta!\nVår läxhjälp är för dig som studerar på grundskolan, gymnasiet eller för dig som går en vuxenutbildning. \nKostnadsfritt.",
-      "arrangor": "Högdalens bibliotek",
-      "plats": "Högdalens bibliotek",
-      "stadsdel": null,
-      "lat": 59.26346,
-      "lon": 18.04257,
-      "datum": "2026-12-21",
-      "slutdatum": "2026-12-21",
-      "starttid": "16:00",
-      "sluttid": "18:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_d4c36ea5c0.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1343",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
       "id": "bib-zqn8vveuw7eiftb9r88p596x",
       "titel": "Julpyssla pepparkakshus",
       "beskrivning": "Välkommen in i värmen och julpyssla på Björkhagens bibliotek. Under några dagar före jul plockar vi fram vårt pysselbord, där du kan tillverka dina egna pepparkakshus i papper. Ta med hela familjen. Drop-in, ingen föranmälan.",
@@ -5656,37 +5191,6 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
-      "id": "bib-d2z17woi84wzounbo1f6wvbo",
-      "titel": "Läxhjälp",
-      "beskrivning": "Behöver du hjälp med studierna? Då har du kommit rätt! Våra volontärer kan det mesta!\nVår läxhjälp är för dig som studerar på grundskolan, gymnasiet eller för dig som går en vuxenutbildning. \nKostnadsfritt.",
-      "arrangor": "Högdalens bibliotek",
-      "plats": "Högdalens bibliotek",
-      "stadsdel": null,
-      "lat": 59.26346,
-      "lon": 18.04257,
-      "datum": "2026-12-28",
-      "slutdatum": "2026-12-28",
-      "starttid": "16:00",
-      "sluttid": "18:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_d4c36ea5c0.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1344",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
       "id": "bib-h89t49zmyvea5etzwr5dyqkl",
       "titel": "Nyårspoesi- och konstworkshop",
       "beskrivning": "Vad drömmer du om inför det nya året? Vi kombinerar ord och bild i en kreativ workshop för barn från 6 år och deras vuxna. Drop in!",
@@ -6059,37 +5563,6 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
-      "id": "bib-x8hwruw5d7n8vykh1aezx21b",
-      "titel": "Läxhjälp",
-      "beskrivning": "Behöver du hjälp med studierna? Då har du kommit rätt! Våra volontärer kan det mesta!\nVår läxhjälp är för dig som studerar på grundskolan, gymnasiet eller för dig som går en vuxenutbildning. \nKostnadsfritt.",
-      "arrangor": "Högdalens bibliotek",
-      "plats": "Högdalens bibliotek",
-      "stadsdel": null,
-      "lat": 59.26346,
-      "lon": 18.04257,
-      "datum": "2027-01-04",
-      "slutdatum": "2027-01-04",
-      "starttid": "16:00",
-      "sluttid": "18:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_d4c36ea5c0.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1345",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
       "id": "bib-yg23kyagdxijpojsprp27blf",
       "titel": "Böcker, bollar & pingisrace",
       "beskrivning": "Kickstarta det nya året med både fart och fantasi! Vi ställer fram pingisbordet i sagorummet för spontana matcher, trix och turneringar, varvat med spännande boktips för dig som vill hitta årets första läsäventyr. Ta med en kompis eller utmana någon på plats! Från 6 år. Drop in hela dagen i sagorummet.",
@@ -6400,37 +5873,6 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
-      "id": "bib-ocr7i3l2i7xfxrh8mlrz3qht",
-      "titel": "Läxhjälp",
-      "beskrivning": "Behöver du hjälp med studierna? Då har du kommit rätt! Våra volontärer kan det mesta!\nVår läxhjälp är för dig som studerar på grundskolan, gymnasiet eller för dig som går en vuxenutbildning. \nKostnadsfritt.",
-      "arrangor": "Högdalens bibliotek",
-      "plats": "Högdalens bibliotek",
-      "stadsdel": null,
-      "lat": 59.26346,
-      "lon": 18.04257,
-      "datum": "2027-01-11",
-      "slutdatum": "2027-01-11",
-      "starttid": "16:00",
-      "sluttid": "18:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_d4c36ea5c0.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1346",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
       "id": "bib-gw0cohdaix560iqzlf1wlefn",
       "titel": "Familjehelg",
       "beskrivning": "Varje lördag och söndag klockan 11 och 15 dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Det kan bli allt från sagostund, pyssel eller kanske ett spel. Ingen föranmälan behövs.",
@@ -6617,6 +6059,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-bzlypcwt76z1ngosw2rnz66c",
+      "titel": "Bokklubb för 7-9-åringar",
+      "beskrivning": "Gillar du böcker?\nGillar du fika? \nÄr du 7-9 år? Perfekt! Kom och var med på bokklubb! \n\nVi träffas på barnavdelningen måndagar klockan 15.30-16.30 följande datum: 18 januari, 22 februari, 22 mars, 26 april, 24 maj.\n\nTill träffen läser vi den bok vi gemensamt bestämt på föregående bokklubbsträff. Boken finns att låna på Tranströmerbibliotekets barnavdelning, fråga personalen. Läs själv eller med en förälder. Glöm inte att anmäla dig!\nPs. På träffen pratar du så mycket eller så lite du vill. Huvudsaken är att vi har kul tillsammans! Biblioteket bjuder på fika.",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2027-01-18",
+      "slutdatum": "2027-01-18",
+      "starttid": "15:30",
+      "sluttid": "16:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Bokklubb",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_lena_till_hemsidan_1_0438ee3e73.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/bokklubb-for-7-9-aringar-16",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-c9e52cgywd1mkruk9fyhxq8i",
       "titel": "Mysiga måndagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 16-17 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Drop in. Välkomna in och pyssla!",
@@ -6645,37 +6118,6 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Paskpyssel_a77aa6119b.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/mysiga-mandagar-for-barn-och-deras-vuxna-16",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-ypudxsbv52i1mm4yj7lgqyn3",
-      "titel": "Läxhjälp",
-      "beskrivning": "Behöver du hjälp med studierna? Då har du kommit rätt! Våra volontärer kan det mesta!\nVår läxhjälp är för dig som studerar på grundskolan, gymnasiet eller för dig som går en vuxenutbildning. \nKostnadsfritt.",
-      "arrangor": "Högdalens bibliotek",
-      "plats": "Högdalens bibliotek",
-      "stadsdel": null,
-      "lat": 59.26346,
-      "lon": 18.04257,
-      "datum": "2027-01-18",
-      "slutdatum": "2027-01-18",
-      "starttid": "16:00",
-      "sluttid": "18:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_d4c36ea5c0.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1347",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7079,37 +6521,6 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Paskpyssel_a77aa6119b.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/mysiga-mandagar-for-barn-och-deras-vuxna-17",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-bqrmr1gv7frxd0dj4is0zan8",
-      "titel": "Läxhjälp",
-      "beskrivning": "Behöver du hjälp med studierna? Då har du kommit rätt! Våra volontärer kan det mesta!\nVår läxhjälp är för dig som studerar på grundskolan, gymnasiet eller för dig som går en vuxenutbildning. \nKostnadsfritt.",
-      "arrangor": "Högdalens bibliotek",
-      "plats": "Högdalens bibliotek",
-      "stadsdel": null,
-      "lat": 59.26346,
-      "lon": 18.04257,
-      "datum": "2027-01-25",
-      "slutdatum": "2027-01-25",
-      "starttid": "16:00",
-      "sluttid": "18:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_d4c36ea5c0.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1348",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7575,37 +6986,6 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Paskpyssel_a77aa6119b.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/mysiga-mandagar-for-barn-och-deras-vuxna-18",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-w3tdetn5ykvm2qpt0t7msxex",
-      "titel": "Läxhjälp",
-      "beskrivning": "Behöver du hjälp med studierna? Då har du kommit rätt! Våra volontärer kan det mesta!\nVår läxhjälp är för dig som studerar på grundskolan, gymnasiet eller för dig som går en vuxenutbildning. \nKostnadsfritt.",
-      "arrangor": "Högdalens bibliotek",
-      "plats": "Högdalens bibliotek",
-      "stadsdel": null,
-      "lat": 59.26346,
-      "lon": 18.04257,
-      "datum": "2027-02-01",
-      "slutdatum": "2027-02-01",
-      "starttid": "16:00",
-      "sluttid": "18:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_d4c36ea5c0.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1349",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -8567,6 +7947,37 @@
       "underkategori": "Sagostund",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Webben_evenemang_Skaerholmens_bibliotek_barn_och_ungdom_2025_12_10_T155949_124_3529baf2fd.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mandaghang-aktiviteter-for-dig-mellan-7-9-ar-61",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-aaup4aicwq46clt4vzzo2236",
+      "titel": "Bokklubb för 7-9-åringar",
+      "beskrivning": "Gillar du böcker?\nGillar du fika? \nÄr du 7-9 år? Perfekt! Kom och var med på bokklubb! \n\nVi träffas på barnavdelningen måndagar klockan 15.30-16.30 följande datum: 18 januari, 22 februari, 22 mars, 26 april, 24 maj.\n\nTill träffen läser vi den bok vi gemensamt bestämt på föregående bokklubbsträff. Boken finns att låna på Tranströmerbibliotekets barnavdelning, fråga personalen. Läs själv eller med en förälder. Glöm inte att anmäla dig!\nPs. På träffen pratar du så mycket eller så lite du vill. Huvudsaken är att vi har kul tillsammans! Biblioteket bjuder på fika.",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2027-02-22",
+      "slutdatum": "2027-02-22",
+      "starttid": "15:30",
+      "sluttid": "16:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Bokklubb",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_lena_till_hemsidan_1_0438ee3e73.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/bokklubb-for-7-9-aringar-17",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9714,6 +9125,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-112",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-qvj7x9qhd2qfmnp2rriu7cjn",
+      "titel": "Bokklubb för 7-9-åringar",
+      "beskrivning": "Gillar du böcker?\nGillar du fika? \nÄr du 7-9 år? Perfekt! Kom och var med på bokklubb! \n\nVi träffas på barnavdelningen måndagar klockan 15.30-16.30 följande datum: 18 januari, 22 februari, 22 mars, 26 april, 24 maj.\n\nTill träffen läser vi den bok vi gemensamt bestämt på föregående bokklubbsträff. Boken finns att låna på Tranströmerbibliotekets barnavdelning, fråga personalen. Läs själv eller med en förälder. Glöm inte att anmäla dig!\nPs. På träffen pratar du så mycket eller så lite du vill. Huvudsaken är att vi har kul tillsammans! Biblioteket bjuder på fika.",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2027-03-22",
+      "slutdatum": "2027-03-22",
+      "starttid": "15:30",
+      "sluttid": "16:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Bokklubb",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_lena_till_hemsidan_1_0438ee3e73.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/bokklubb-for-7-9-aringar-18",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -10988,6 +10430,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-g5zzjtre12mumwj0syct2yob",
+      "titel": "Bokklubb för 7-9-åringar",
+      "beskrivning": "Gillar du böcker?\nGillar du fika? \nÄr du 7-9 år? Perfekt! Kom och var med på bokklubb! \n\nVi träffas på barnavdelningen måndagar klockan 15.30-16.30 följande datum: 18 januari, 22 februari, 22 mars, 26 april, 24 maj.\n\nTill träffen läser vi den bok vi gemensamt bestämt på föregående bokklubbsträff. Boken finns att låna på Tranströmerbibliotekets barnavdelning, fråga personalen. Läs själv eller med en förälder. Glöm inte att anmäla dig!\nPs. På träffen pratar du så mycket eller så lite du vill. Huvudsaken är att vi har kul tillsammans! Biblioteket bjuder på fika.",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2027-04-26",
+      "slutdatum": "2027-04-26",
+      "starttid": "15:30",
+      "sluttid": "16:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Bokklubb",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_lena_till_hemsidan_1_0438ee3e73.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/bokklubb-for-7-9-aringar-19",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-q1r7pu79b6ll8e5lb1th02nt",
       "titel": "Mysiga måndagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 16-17 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Drop in. Välkomna in och pyssla!",
@@ -12008,6 +11481,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-116",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-l1tvbpemo921vfstzc85f89q",
+      "titel": "Bokklubb för 7-9-åringar",
+      "beskrivning": "Gillar du böcker?\nGillar du fika? \nÄr du 7-9 år? Perfekt! Kom och var med på bokklubb! \n\nVi träffas på barnavdelningen måndagar klockan 15.30-16.30 följande datum: 18 januari, 22 februari, 22 mars, 26 april, 24 maj.\n\nTill träffen läser vi den bok vi gemensamt bestämt på föregående bokklubbsträff. Boken finns att låna på Tranströmerbibliotekets barnavdelning, fråga personalen. Läs själv eller med en förälder. Glöm inte att anmäla dig!\nPs. På träffen pratar du så mycket eller så lite du vill. Huvudsaken är att vi har kul tillsammans! Biblioteket bjuder på fika.",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2027-05-24",
+      "slutdatum": "2027-05-24",
+      "starttid": "15:30",
+      "sluttid": "16:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Bokklubb",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_lena_till_hemsidan_1_0438ee3e73.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/bokklubb-for-7-9-aringar-20",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
