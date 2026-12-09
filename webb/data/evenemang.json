@@ -1,9 +1,9 @@
 {
-  "uppdaterad": "2026-12-08T15:06:25.119Z",
-  "antal": 391,
+  "uppdaterad": "2026-12-09T17:34:10.272Z",
+  "antal": 431,
   "kallor": {
     "Stockholms stadsbibliotek": {
-      "antal": 391,
+      "antal": 431,
       "fel": null
     },
     "kultur.stockholm": {
@@ -13,533 +13,6 @@
   },
   "utan_koordinat": 0,
   "evenemang": [
-    {
-      "id": "bib-cjexb4pjnzxbh6yq6ntz7z3w",
-      "titel": "Tisdagspyssel",
-      "beskrivning": "Varje tisdag är det skaparverkstad för alla barn. Välkommen att prova olika sorters pyssel och var med och bestäm vad vi ska göra nästa gång!",
-      "arrangor": "Vällingby bibliotek",
-      "plats": "Vällingby bibliotek",
-      "stadsdel": null,
-      "lat": 59.36245,
-      "lon": 17.8705,
-      "datum": "2026-12-08",
-      "slutdatum": "2026-12-08",
-      "starttid": "15:00",
-      "sluttid": "16:30",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Tisdagspyssel_35c8b824b5.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/tisdagspyssel-28",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-xckgzzq8ox9gseaaihxrd0ws",
-      "titel": "Kom och gör din egen adventsstjärna!",
-      "beskrivning": "Nu är det snart jul igen!\nVälkommen till oss på en workshop där vi gör julstjärnor av papper och återbruksmaterial.\nDrop-in!",
-      "arrangor": "Blackebergs bibliotek",
-      "plats": "Blackebergs bibliotek",
-      "stadsdel": null,
-      "lat": 59.34777,
-      "lon": 17.88438,
-      "datum": "2026-12-08",
-      "slutdatum": "2026-12-08",
-      "starttid": "15:30",
-      "sluttid": "17:30",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_hemsidan_Quilling_4_c5624992f6.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/kom-och-gor-din-egen-adventsstjarna-1",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-a76avo58xueql6npikv6al2r",
-      "titel": "Läxhjälp på Hässelby villastads bibliotek",
-      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Går du på låg, mellan eller högstadiet, eller gymnasiet? Hos oss kan du få hjälp i alla ämnen för alla stadier, ta med dina läxor och kom och träffa våra duktiga volontärer!",
-      "arrangor": "Hässelby villastads bibliotek",
-      "plats": "Hässelby villastads bibliotek",
-      "stadsdel": null,
-      "lat": 59.37985,
-      "lon": 17.81748,
-      "datum": "2026-12-08",
-      "slutdatum": "2026-12-08",
-      "starttid": "16:00",
-      "sluttid": "18:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 7,
-        "till": null,
-        "kalla": "skolstadium i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1505d3c579.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-pa-hasselby-villastads-bibliotek-103",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-rynezfygg93wn1dfkvo6m4xe",
-      "titel": "Skapa din Nobelhjälte i lera",
-      "beskrivning": "Tycker du om att skapa med händerna? Kom till biblioteket och gör din Nobelhjälte i lera! Hjälten kan vara en människa eller en fantasivarelse som använder en idé, kunskap eller omtanke för att hjälpa andra och göra världen bättre. Låt dessa egenskaper din hjälte/hjältinna bär på synas i din lerfigur. Ingen föranmälan behövs men det finns begränsade antal platser. Första gruppen börjar 16.00 och den andra 17.00. Välkomna.",
-      "arrangor": "Tensta bibliotek",
-      "plats": "Tensta bibliotek",
-      "stadsdel": null,
-      "lat": 59.39541,
-      "lon": 17.8978,
-      "datum": "2026-12-08",
-      "slutdatum": "2026-12-08",
-      "starttid": "16:00",
-      "sluttid": "18:00",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Skapa_din_nobelhjaelte_i_lera_dbe4ac8f63.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/skapa-din-nobelhjalte-i-lera-1",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-ekwt8qw30dq24mift59i0604",
-      "titel": "Räknestuga med Mattecentrum",
-      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
-      "arrangor": "Farsta bibliotek",
-      "plats": "Farsta bibliotek",
-      "stadsdel": null,
-      "lat": 59.24254,
-      "lon": 18.09001,
-      "datum": "2026-12-08",
-      "slutdatum": "2026-12-08",
-      "starttid": "16:00",
-      "sluttid": "18:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-151",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-w9lzq45a32u90ts1xbes2eb7",
-      "titel": "Sagostund",
-      "beskrivning": "Kl 16.00 en Tisdag varje månad läser vi högt på Hagsätra bibliotek. Välkommen att tillsammans med ditt barn lyssna på en bok med bilder. Du behöver inte anmäla dig. Passar bra för dig som tycker om att lyssna på bilderböcker.",
-      "arrangor": "Hagsätra bibliotek",
-      "plats": "Hagsätra bibliotek",
-      "stadsdel": null,
-      "lat": 59.26191,
-      "lon": 18.01454,
-      "datum": "2026-12-08",
-      "slutdatum": "2026-12-08",
-      "starttid": "16:00",
-      "sluttid": "16:30",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_strapisagostundbild_55dfce87bd.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-362",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-xyvrs4mbr5fr8xwogbxq7q0y",
-      "titel": "Läxhjälp",
-      "beskrivning": "Välkommen på vår läxhjälp med engagerade volontärer från Röda Korset! Aktiviteten är för dig som studerar på grundskolan, gymnasiet, komvux och SFI. Ingen föranmälan behövs, det är bara att komma.",
-      "arrangor": "Vällingby bibliotek",
-      "plats": "Vällingby bibliotek",
-      "stadsdel": null,
-      "lat": 59.36245,
-      "lon": 17.8705,
-      "datum": "2026-12-08",
-      "slutdatum": "2026-12-08",
-      "starttid": "17:00",
-      "sluttid": "19:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_kategori_laxhjalp_1_5188623be6.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1294",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-sswi2gt4utqgxaqp76nqmaju",
-      "titel": "Babysång",
-      "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
-      "arrangor": "Hornstulls bibliotek",
-      "plats": "Hornstulls bibliotek",
-      "stadsdel": null,
-      "lat": 59.31598,
-      "lon": 18.03507,
-      "datum": "2026-12-09",
-      "slutdatum": "2026-12-09",
-      "starttid": "09:30",
-      "sluttid": "10:00",
-      "aterkommande": true,
-      "kraverBokning": true,
-      "alder": {
-        "fran": 0,
-        "till": 1,
-        "kalla": "månadsålder i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sångstund",
-      "underkategori": "Rim och ramsor",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babysang_490de91f58.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/babysang-167",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-ud2xr0udf8lmbn9oyze1ia3y",
-      "titel": "Bebis på bibblan",
-      "beskrivning": "Nybliven förälder i Sjöstaden? Kom på bebisträff på Luma bibliotek! Vi rimmar och ramsar, läser en dramatiserad bilderbok och pratar om barns språkutveckling. Dessutom får ni boktips som passar era bebisar. Träffen är ett trevligt tillfälle att lära känna biblioteket och möta andra småbarnsföräldrar. Ibland är en föräldragrupp inbjuden från BVC utöver er som kommer på drop-in. Passar dig med barn 0-12 månader.",
-      "arrangor": "Luma bibliotek",
-      "plats": "Luma bibliotek",
-      "stadsdel": null,
-      "lat": 59.30591,
-      "lon": 18.0969,
-      "datum": "2026-12-09",
-      "slutdatum": "2026-12-09",
-      "starttid": "10:30",
-      "sluttid": "11:30",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 0,
-        "till": 1,
-        "kalla": "månadsålder i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Rim och ramsor",
-      "underkategori": "Sagostund",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Nybliven_foeraelder_3972e8d8cd.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/bebis-pa-bibblan-28",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-gdmc8ekgpi82jxoumuz6zvk9",
-      "titel": "Bäbisbabbel",
-      "beskrivning": "Varmt välkomna till en rolig och mysig stund där vi sjunger, ramsar och läser pekböcker för bebisar mellan 0-1 år! Föranmälan inför varje tillfälle, bokningen avser en vuxen med barn.",
-      "arrangor": "Bagarmossens bibliotek",
-      "plats": "Bagarmossens bibliotek",
-      "stadsdel": null,
-      "lat": 59.27713,
-      "lon": 18.13286,
-      "datum": "2026-12-09",
-      "slutdatum": "2026-12-09",
-      "starttid": "11:00",
-      "sluttid": "11:30",
-      "aterkommande": false,
-      "kraverBokning": true,
-      "alder": {
-        "fran": 0,
-        "till": 1,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sångstund",
-      "underkategori": "Rim och ramsor",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_kategori_rim_och_ramsor2_b67dde564a.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/babisbabbel-75",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-eebluh2bydotc8ak4le77dna",
-      "titel": "Adventsläsning och lucköppning",
-      "beskrivning": "Kom och lyssna på Glitterkalendern – en julsaga och öppna dagens kalenderlucka!",
-      "arrangor": "Farsta bibliotek",
-      "plats": "Farsta bibliotek",
-      "stadsdel": null,
-      "lat": 59.24254,
-      "lon": 18.09001,
-      "datum": "2026-12-09",
-      "slutdatum": "2026-12-09",
-      "starttid": "15:30",
-      "sluttid": "15:45",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Adventslaesning_Bild_till_webben_4fa8b83ed6.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/adventslasning-och-luckoppning-36",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-qa54iwf7wicsl43m17vbjdoz",
-      "titel": "Barnråd– barnens egen röst i Skärholmen",
-      "beskrivning": "Vill du bestämma och är mellan 7-12 år?\nKom till Barnrådet på Skärholmens bibliotek och var med och skapa ditt drömbibliotek!\nDu får:\nPlanera och ibland leda aktiviteter – vad ska hända på biblioteket?\nTycka till om hur biblioteket ska se ut.\nTycka till om vilka böcker som kan köpas in.\nIngen anmälan. Drop in!",
-      "arrangor": "Skärholmens bibliotek",
-      "plats": "Skärholmens bibliotek",
-      "stadsdel": null,
-      "lat": 59.276,
-      "lon": 17.90601,
-      "datum": "2026-12-09",
-      "slutdatum": "2026-12-09",
-      "starttid": "15:30",
-      "sluttid": "16:30",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 7,
-        "till": 12,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Övrigt",
-      "underkategori": "Skaparverkstad",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webben_evenemang_Skaerholmens_bibliotek_barn_och_ungdom_2026_03_17_T181709_077_925ab4e7d9.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/barnrad-barnens-egen-rost-i-skarholmen-6",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-gmkuaihc10cry7vapkxb4mtd",
-      "titel": "Högläsning",
-      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
-      "arrangor": "Östermalms bibliotek, Fältöversten",
-      "plats": "Östermalms bibliotek, Fältöversten",
-      "stadsdel": null,
-      "lat": 59.34011,
-      "lon": 18.09168,
-      "datum": "2026-12-09",
-      "slutdatum": "2026-12-09",
-      "starttid": "16:00",
-      "sluttid": "16:15",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": 6,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-68",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-hzikraz3x93zipd3v8u116kc",
-      "titel": "Kreativa sagostunder på persiska",
-      "beskrivning": "Välkommen till kreativa sagostunder på persiska!\nUnder sagostunden läser vi en berättelse, pratar om den tillsammans och ibland leker eller dramatiserar vi sagan med barnen.",
-      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
-      "plats": "Kungsholmens bibliotek Internationella biblioteket",
-      "stadsdel": null,
-      "lat": 59.33288,
-      "lon": 18.03129,
-      "datum": "2026-12-09",
-      "slutdatum": "2026-12-09",
-      "starttid": "16:00",
-      "sluttid": "17:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": null,
-        "kalla": "undre gräns i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/kreativa-sagostunder-pa-persiska-12",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-pifm254nr1l9kbpa0czj8qng",
-      "titel": "Matteläxhjälp",
-      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!\nDrop-in!",
-      "arrangor": "Husby bibliotek",
-      "plats": "Husby bibliotek",
-      "stadsdel": null,
-      "lat": 59.40909,
-      "lon": 17.9262,
-      "datum": "2026-12-09",
-      "slutdatum": "2026-12-09",
-      "starttid": "16:00",
-      "sluttid": "18:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Mattecentrum_9e30122654.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-124",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-ii708intesvb4v742dusg3bk",
-      "titel": "Sagoläsning",
-      "beskrivning": "Välkommen till Rinkeby bibliotek och lyssna på saga! Vi läser bilderböcker som passar barn cirka 3-8 år, men givetvis är alla välkomna och vuxna får gärna lyssna tillsammans med sina barn!",
-      "arrangor": "Rinkeby bibliotek",
-      "plats": "Rinkeby bibliotek",
-      "stadsdel": null,
-      "lat": 59.38875,
-      "lon": 17.92707,
-      "datum": "2026-12-09",
-      "slutdatum": "2026-12-09",
-      "starttid": "16:00",
-      "sluttid": "16:30",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": 8,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_strapisagostundbild_55dfce87bd.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/sagolasning-15",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-i6ux0146i9ygnqjo0y42or59",
-      "titel": "Sagostund!",
-      "beskrivning": "Välkomna på sagostund!\nBibliotekarie högläser bilderböcker som passar barn från cirka 3 år.\n\nDrop in!",
-      "arrangor": "Stadsbiblioteket Spelbomskan",
-      "plats": "Stadsbiblioteket Spelbomskan",
-      "stadsdel": null,
-      "lat": 59.34327,
-      "lon": 18.05349,
-      "datum": "2026-12-09",
-      "slutdatum": "2026-12-09",
-      "starttid": "16:00",
-      "sluttid": "16:30",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": null,
-        "kalla": "undre gräns i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Nyhetsbrev_webb_76_ef0940f119.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-382",
-      "kalla": "Stockholms stadsbibliotek"
-    },
     {
       "id": "bib-h6glo8tqnj3x8eum26kd02x8",
       "titel": "Pekboksklubb",
@@ -2711,6 +2184,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-k8hc8qkmlhmodajtxwbl4vpp",
+      "titel": "Vintersalong 2026",
+      "beskrivning": "Välkommen till den första upplagan av Vintersalongen på Hässelby villastads bibliotek där vi för möta runt 30 olika konstnärer ifrån Hässelby Vällingbys Konstklubb som ställer ut verk på årets tema \"Ljuset i mörkret\". \n\nLördagen den 19/12 hålls det en vernissage där det bjuds på akustisk musik samt glögg och pepparkakor, varmt välkomna!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2026-12-15",
+      "slutdatum": "2027-01-04",
+      "starttid": "10:00",
+      "sluttid": "00:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Utställning",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_hvk_2_0245199dee.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/vintersalong-2026-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-vefommffmnhi8fvcdrztr8ze",
       "titel": "Nötknäpparen - en julsaga för alla sinnen!",
       "beskrivning": "Följ med på en magisk och sinnlig stund på biblioteket! Fritt tolkat efter E.T.A. Hoffmanns klassiska julsaga och till Pjotr Tjajkovskijs stämningsfulla musik. \n\nFör barn födda 2025, 1-2 år.",
@@ -3858,6 +3362,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-r4misb4vmdlkg8pa1jf006qk",
+      "titel": "Vinterpyssel i Aktivitetsrummet",
+      "beskrivning": "Aktivitetsrummet är öppet för pyssel hela dagen. Kom och skapa med olika material. \nFör familjer.\nDrop-in!",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2026-12-18",
+      "slutdatum": "2027-01-10",
+      "starttid": "00:00",
+      "sluttid": "00:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_julpyssel_hemsida_ca7066320a.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/vinterpyssel-i-aktivitetsrummet-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-kxrrjux1pffpacd8hmma7cr2",
+      "titel": "Tipspromenad med vintertema",
+      "beskrivning": "Testa dina kunskaper och få en bok!",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2026-12-18",
+      "slutdatum": "2027-01-10",
+      "starttid": "00:00",
+      "sluttid": "00:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 5,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Frågesport",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_vinter_OS_quiz_b55cadd6ae.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/tipspromenad-med-vintertema-2",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-zk3m0dtr5cp7pz52mdpsxzkc",
       "titel": "Tipsrunda",
       "beskrivning": "Varje dag under jullovet kan du komma till biblioteket och svara på frågor om populära barnböcker. Du kan även vara med i en gissningstävling!",
@@ -4137,37 +3703,6 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
-      "id": "bib-zpbmo6ebslun818e1k26sls2",
-      "titel": "Extraöppet för familjer med NPF",
-      "beskrivning": "Välkommen till oss på extraöppet för familjer med NPF, neuropsykiatriska funktionsnedsättningar såsom autismspektrumtillstånd, ADHD, ADD och liknande diagnoser. Bekanta er med biblioteket i lugn och ro, på era egna villkor. Det finns bibliotekarier på plats som kan hjälpa till med frågor om biblioteket, böcker och hur ni lånar. Det är bara att komma och gratis.",
-      "arrangor": "Stadsbiblioteket Spelbomskan",
-      "plats": "Stadsbiblioteket Spelbomskan",
-      "stadsdel": null,
-      "lat": 59.34327,
-      "lon": 18.05349,
-      "datum": "2026-12-19",
-      "slutdatum": "2026-12-19",
-      "starttid": "10:00",
-      "sluttid": "11:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Funktionsnedsättning",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_6b818c33_9b51_4ffc_abe0_e8fc49b6d774_52c60ef814.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-160",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
       "id": "bib-nq13k3lqyhw4vij0mu9gxvj1",
       "titel": "Extraöppet för familjer med NPF",
       "beskrivning": "Brommaplans bibliotek  har extraöppet för familjer med NPF (neuropsykiatriska funktionsnedsättningar) under utvalda lördagar på hösten och våren",
@@ -4196,6 +3731,37 @@
       "underkategori": "Övrigt",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_NPF_b97213dd8a.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-181",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-zpbmo6ebslun818e1k26sls2",
+      "titel": "Extraöppet för familjer med NPF",
+      "beskrivning": "Välkommen till oss på extraöppet för familjer med NPF, neuropsykiatriska funktionsnedsättningar såsom autismspektrumtillstånd, ADHD, ADD och liknande diagnoser. Bekanta er med biblioteket i lugn och ro, på era egna villkor. Det finns bibliotekarier på plats som kan hjälpa till med frågor om biblioteket, böcker och hur ni lånar. Det är bara att komma och gratis.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2026-12-19",
+      "slutdatum": "2026-12-19",
+      "starttid": "10:00",
+      "sluttid": "11:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_6b818c33_9b51_4ffc_abe0_e8fc49b6d774_52c60ef814.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-160",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -4943,6 +4509,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-h238c4intw2fxhbrjph2ujph",
+      "titel": "Vinterpyssel",
+      "beskrivning": "Välkomna till roligt vinterpyssel där ni får skapa färgglada smällkarameller.\n\nDrop in! För barn 6-12 år! Max 10 barn",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2026-12-22",
+      "slutdatum": "2026-12-22",
+      "starttid": "15:00",
+      "sluttid": "16:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Webbpuff_1200x630_12_8710b768fc.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/vinterpyssel-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-c17usqaboparb7oh4vdbvr6v",
       "titel": "Adventsläsning och lucköppning",
       "beskrivning": "Kom och lyssna på Glitterkalendern – en julsaga och öppna dagens kalenderlucka!",
@@ -5408,6 +5005,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-b9zczqzudte5gkj7hav6qpo9",
+      "titel": "Sagostund med TAKK",
+      "beskrivning": "Kom och delta på sagostund med TAKK.\nFrån 3 år. \nIngen föranmälan.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-01-02",
+      "slutdatum": "2027-01-02",
+      "starttid": "11:30",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": null,
+        "kalla": "undre gräns i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "TAKK",
+      "underkategori": "Sagostund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_TAKK_sagostund_hoesten_f4c608787a.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-med-takk-34",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-u877rvqy6fhlp4ujm8jju9el",
       "titel": "Öppen ateljé",
       "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker.  Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. \nSe nedan för info om insläpp.",
@@ -5749,6 +5377,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-qgjqurc54rl9zy6bgvfb4vd0",
+      "titel": "Poesibingo",
+      "beskrivning": "Välkomna till poesibingo! Lyssna efter ett specifikt ord i dikten och fyll i det på bingobrickan. Programmet passar för familjer och barn som kan läsa och skriva själva.\n\nFint pris för den som fyller hela brickan!\n\nDrop in! För barn 7-12 år",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2027-01-08",
+      "slutdatum": "2027-01-08",
+      "starttid": "15:00",
+      "sluttid": "17:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Poesi",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Luma_Poesibingo_60ca649ac2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/poesibingo-3",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-q259j9xghmjo783fw1w9kaa0",
+      "titel": "Extraöppet för familjer med NPF",
+      "beskrivning": "Välkommen till oss på extraöppet för familjer med NPF, neuropsykiatriska funktionsnedsättningar såsom autismspektrumtillstånd, ADHD, ADD och liknande diagnoser. Bekanta er med biblioteket i lugn och ro, på era egna villkor. Det finns bibliotekarier på plats som kan hjälpa till med frågor om biblioteket, böcker och hur ni lånar. Det är bara att komma och gratis.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-01-09",
+      "slutdatum": "2027-01-09",
+      "starttid": "10:00",
+      "sluttid": "11:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_6b818c33_9b51_4ffc_abe0_e8fc49b6d774_52c60ef814.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-212",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-mwjcy8p2cuatyxf8v1vaa7nv",
       "titel": "Familjehelg",
       "beskrivning": "Varje lördag och söndag klockan 11 och 15 dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Det kan bli allt från sagostund, pyssel eller kanske ett spel. Ingen föranmälan behövs.",
@@ -5777,6 +5467,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjehelg_bc2fdd6723.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-215",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-p2sf9cdorbrgbdgpemfcl1m2",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-01-09",
+      "slutdatum": "2027-01-09",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-91",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -5904,6 +5625,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-nnypupc94r76xkb6qfximisp",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-01-16",
+      "slutdatum": "2027-01-16",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-92",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-q56h5icyl0sqnpmh7uzplmnm",
       "titel": "Öppen ateljé",
       "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker.  Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. \nSe nedan för info om insläpp.",
@@ -6025,6 +5777,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjehelg_bc2fdd6723.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-218",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-r57edhozxq4gm9f476u9mco4",
+      "titel": "Sagolika söndagar",
+      "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
+      "arrangor": "Luma bibliotek",
+      "plats": "Luma bibliotek",
+      "stadsdel": null,
+      "lat": 59.30591,
+      "lon": 18.0969,
+      "datum": "2027-01-17",
+      "slutdatum": "2027-01-17",
+      "starttid": "11:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-46",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -6369,6 +6152,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-bgpccbw6m3mxz2crd1em81b2",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-01-23",
+      "slutdatum": "2027-01-23",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-93",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-btkha6mdd31qlx9id94bv9h0",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -6428,6 +6242,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjehelg_bc2fdd6723.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-220",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-e3ox1xbhwyus5l5weqmi1uce",
+      "titel": "Sagolika söndagar",
+      "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
+      "arrangor": "Luma bibliotek",
+      "plats": "Luma bibliotek",
+      "stadsdel": null,
+      "lat": 59.30591,
+      "lon": 18.0969,
+      "datum": "2027-01-24",
+      "slutdatum": "2027-01-24",
+      "starttid": "11:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-47",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -6803,6 +6648,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-qzqo9j34qahq51ry2bpswttk",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-01-30",
+      "slutdatum": "2027-01-30",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-94",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-bmsjx28op3ibmoitsfgw74mk",
       "titel": "Öppen ateljé",
       "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker.  Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. \nSe nedan för info om insläpp.",
@@ -6924,6 +6800,68 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjehelg_bc2fdd6723.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-222",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-kj7jig12325r1d5fyw079is8",
+      "titel": "Sagolika söndagar",
+      "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
+      "arrangor": "Luma bibliotek",
+      "plats": "Luma bibliotek",
+      "stadsdel": null,
+      "lat": 59.30591,
+      "lon": 18.0969,
+      "datum": "2027-01-31",
+      "slutdatum": "2027-01-31",
+      "starttid": "11:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-48",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-fo6m6d6n5za1te2wz6s0oo89",
+      "titel": "Bäbissnack på biblioteket",
+      "beskrivning": "Förälder till bäbis i Hässelby? Välkommen till Hässelby villastads bibliotek med din bäbis för att rimramsa och få boktips. Bibliotekarien pratar språkutveckling och tipsar om lämpliga böcker för de allra yngsta. Några ramsor och babytecken gör vi tillsammans. Framförallt hoppas vi på en mysig stund med tillgång till biblioteket utanför öppettiden. Ålder 8-12 månader Drop in!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-02-01",
+      "slutdatum": "2027-02-01",
+      "starttid": "10:00",
+      "sluttid": "10:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_bebis_d1a2707590.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babissnack-pa-biblioteket-1",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7175,6 +7113,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-mmi3sf491kjwhtn84xxtxd75",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-02-06",
+      "slutdatum": "2027-02-06",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-95",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ze417evpujp8i30p0ua8h1oo",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -7234,6 +7203,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-108",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-mfe5jvmtbnym31bfcnj4y2vq",
+      "titel": "Sagolika söndagar",
+      "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
+      "arrangor": "Luma bibliotek",
+      "plats": "Luma bibliotek",
+      "stadsdel": null,
+      "lat": 59.30591,
+      "lon": 18.0969,
+      "datum": "2027-02-07",
+      "slutdatum": "2027-02-07",
+      "starttid": "11:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-49",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7516,6 +7516,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-nrqislgd9m4eplu06az0yrya",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-02-13",
+      "slutdatum": "2027-02-13",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-96",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-vjfa3gl0vbmny74rqnhs364o",
       "titel": "Öppen ateljé",
       "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker.  Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. \nSe nedan för info om insläpp.",
@@ -7575,6 +7606,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Tisdagspyssel_e6fd3cbfc9.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lust-att-skapa-lordagar-for-barn-och-deras-vuxna-20",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-c6rcy41ckepdros9xgdv32w6",
+      "titel": "Sagolika söndagar",
+      "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
+      "arrangor": "Luma bibliotek",
+      "plats": "Luma bibliotek",
+      "stadsdel": null,
+      "lat": 59.30591,
+      "lon": 18.0969,
+      "datum": "2027-02-14",
+      "slutdatum": "2027-02-14",
+      "starttid": "11:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-50",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7857,6 +7919,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-zpcqk7pl4aqgdh0nnv3k5p1n",
+      "titel": "Extraöppet för familjer med NPF",
+      "beskrivning": "Välkommen till oss på extraöppet för familjer med NPF, neuropsykiatriska funktionsnedsättningar såsom autismspektrumtillstånd, ADHD, ADD och liknande diagnoser. Bekanta er med biblioteket i lugn och ro, på era egna villkor. Det finns bibliotekarier på plats som kan hjälpa till med frågor om biblioteket, böcker och hur ni lånar. Det är bara att komma och gratis.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-02-20",
+      "slutdatum": "2027-02-20",
+      "starttid": "10:00",
+      "sluttid": "11:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_6b818c33_9b51_4ffc_abe0_e8fc49b6d774_ae06eeb514.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-213",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-j4eurjyh9pctl2c1cjw3evs0",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-02-20",
+      "slutdatum": "2027-02-20",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-97",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-jbtmuo2xctsdyadd2ogf2yjf",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -7916,6 +8040,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-109",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-revqopq0crv644a59gcxzvtk",
+      "titel": "Sagolika söndagar",
+      "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
+      "arrangor": "Luma bibliotek",
+      "plats": "Luma bibliotek",
+      "stadsdel": null,
+      "lat": 59.30591,
+      "lon": 18.0969,
+      "datum": "2027-02-21",
+      "slutdatum": "2027-02-21",
+      "starttid": "11:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-51",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -8229,6 +8384,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-q20oi2xunu5altgoa2mpq6uq",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-02-27",
+      "slutdatum": "2027-02-27",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-98",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ogruikmrzcdm9a2a8dfoch6p",
       "titel": "Öppen ateljé",
       "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker.  Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. \nSe nedan för info om insläpp.",
@@ -8319,6 +8505,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-110",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-b7s2yzc2p8i8f7e6h40qjcbe",
+      "titel": "Sagolika söndagar",
+      "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
+      "arrangor": "Luma bibliotek",
+      "plats": "Luma bibliotek",
+      "stadsdel": null,
+      "lat": 59.30591,
+      "lon": 18.0969,
+      "datum": "2027-02-28",
+      "slutdatum": "2027-02-28",
+      "starttid": "11:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-52",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -8508,6 +8725,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-fsatktom8is038kwhi895sko",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-03-06",
+      "slutdatum": "2027-03-06",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-99",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-uitnut4cfz2vu58abuy9kxkh",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -8536,6 +8784,68 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Tisdagspyssel_e6fd3cbfc9.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lust-att-skapa-lordagar-for-barn-och-deras-vuxna-23",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-yv69ve6ybvdtcme7ty9uh7vq",
+      "titel": "Sagolika söndagar",
+      "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
+      "arrangor": "Luma bibliotek",
+      "plats": "Luma bibliotek",
+      "stadsdel": null,
+      "lat": 59.30591,
+      "lon": 18.0969,
+      "datum": "2027-03-07",
+      "slutdatum": "2027-03-07",
+      "starttid": "11:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-53",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-ylq2hgovbmddu1veb25wa676",
+      "titel": "Bäbissnack på biblioteket",
+      "beskrivning": "Förälder till bäbis i Hässelby? Välkommen till Hässelby villastads bibliotek med din bäbis för att rimramsa och få boktips. Bibliotekarien pratar språkutveckling och tipsar om lämpliga böcker för de allra yngsta. Några ramsor och babytecken gör vi tillsammans. Framförallt hoppas vi på en mysig stund med tillgång till biblioteket utanför öppettiden. Ålder 8-12 månader Drop in!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-03-08",
+      "slutdatum": "2027-03-08",
+      "starttid": "10:00",
+      "sluttid": "10:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_bebis_d1a2707590.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babissnack-pa-biblioteket-2",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -8756,6 +9066,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-rxly0skancu5qcdtk8h2s8vb",
+      "titel": "Extraöppet för familjer med NPF",
+      "beskrivning": "Välkommen till oss på extraöppet för familjer med NPF, neuropsykiatriska funktionsnedsättningar såsom autismspektrumtillstånd, ADHD, ADD och liknande diagnoser. Bekanta er med biblioteket i lugn och ro, på era egna villkor. Det finns bibliotekarier på plats som kan hjälpa till med frågor om biblioteket, böcker och hur ni lånar. Det är bara att komma och gratis.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-03-13",
+      "slutdatum": "2027-03-13",
+      "starttid": "10:00",
+      "sluttid": "11:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_6b818c33_9b51_4ffc_abe0_e8fc49b6d774_ae06eeb514.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-214",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-uupplidzi6udp1b1xfqyvzvn",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-03-13",
+      "slutdatum": "2027-03-13",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-100",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-pzag4lrx2howciinysd57igo",
       "titel": "Öppen ateljé",
       "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker.  Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. \nSe nedan för info om insläpp.",
@@ -8846,6 +9218,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-111",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-rbub51xr54jz8fgc7wjhp4nh",
+      "titel": "Sagolika söndagar",
+      "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
+      "arrangor": "Luma bibliotek",
+      "plats": "Luma bibliotek",
+      "stadsdel": null,
+      "lat": 59.30591,
+      "lon": 18.0969,
+      "datum": "2027-03-14",
+      "slutdatum": "2027-03-14",
+      "starttid": "11:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-54",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9066,6 +9469,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-tl7o1fi33862uy7vc4k2h0lr",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-03-20",
+      "slutdatum": "2027-03-20",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-101",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-d0k7hwvg02k57m90slcmv6nq",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -9125,6 +9559,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-112",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-atwvcnl6ls5g39knsqyuj842",
+      "titel": "Sagolika söndagar",
+      "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
+      "arrangor": "Luma bibliotek",
+      "plats": "Luma bibliotek",
+      "stadsdel": null,
+      "lat": 59.30591,
+      "lon": 18.0969,
+      "datum": "2027-03-21",
+      "slutdatum": "2027-03-21",
+      "starttid": "11:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-55",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9407,6 +9872,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-q3zrifnnwh1q8lx1xvkn82ud",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-03-27",
+      "slutdatum": "2027-03-27",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-102",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-xbylp24abkdz7erx6dtaa26d",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -9435,6 +9931,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Tisdagspyssel_e6fd3cbfc9.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lust-att-skapa-lordagar-for-barn-och-deras-vuxna-26",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-dydagw0ehgaf1kka8xj5f0q5",
+      "titel": "Sagolika söndagar",
+      "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
+      "arrangor": "Luma bibliotek",
+      "plats": "Luma bibliotek",
+      "stadsdel": null,
+      "lat": 59.30591,
+      "lon": 18.0969,
+      "datum": "2027-03-28",
+      "slutdatum": "2027-03-28",
+      "starttid": "11:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-56",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9500,6 +10027,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-lut8np371hh0iuxp09tqdj7v",
+      "titel": "Extraöppet för familjer med NPF",
+      "beskrivning": "Välkommen till oss på extraöppet för familjer med NPF, neuropsykiatriska funktionsnedsättningar såsom autismspektrumtillstånd, ADHD, ADD och liknande diagnoser. Bekanta er med biblioteket i lugn och ro, på era egna villkor. Det finns bibliotekarier på plats som kan hjälpa till med frågor om biblioteket, böcker och hur ni lånar. Det är bara att komma och gratis.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-04-03",
+      "slutdatum": "2027-04-03",
+      "starttid": "10:00",
+      "sluttid": "11:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_6b818c33_9b51_4ffc_abe0_e8fc49b6d774_ae06eeb514.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-215",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-lrck5nqq66lg6hhh7mcfjgck",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-04-03",
+      "slutdatum": "2027-04-03",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-103",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-vhjd0juoej5usplu3pusundt",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -9528,6 +10117,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Tisdagspyssel_e6fd3cbfc9.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lust-att-skapa-lordagar-for-barn-och-deras-vuxna-27",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-noe99m34y0ehx4vepfz6f6yw",
+      "titel": "Sagolika söndagar",
+      "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
+      "arrangor": "Luma bibliotek",
+      "plats": "Luma bibliotek",
+      "stadsdel": null,
+      "lat": 59.30591,
+      "lon": 18.0969,
+      "datum": "2027-04-04",
+      "slutdatum": "2027-04-04",
+      "starttid": "11:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-57",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9748,6 +10368,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-nzrv0lp13hlqdaic7nt0467w",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-04-10",
+      "slutdatum": "2027-04-10",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-104",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-m5dns7rmvbi8q69fchxyveju",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -9807,6 +10458,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-113",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-ystw1lrwq36ucauhxz2oudti",
+      "titel": "Sagolika söndagar",
+      "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
+      "arrangor": "Luma bibliotek",
+      "plats": "Luma bibliotek",
+      "stadsdel": null,
+      "lat": 59.30591,
+      "lon": 18.0969,
+      "datum": "2027-04-11",
+      "slutdatum": "2027-04-11",
+      "starttid": "11:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-58",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -10089,6 +10771,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-h8xtkukgitpkz6tutxs9sh9e",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-04-17",
+      "slutdatum": "2027-04-17",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-105",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-y1g0f749l1tq628es7p4n20f",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -10117,6 +10830,68 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Tisdagspyssel_e6fd3cbfc9.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lust-att-skapa-lordagar-for-barn-och-deras-vuxna-29",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-dhrixf2pqhezhbm6ugytnnre",
+      "titel": "Sagolika söndagar",
+      "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
+      "arrangor": "Luma bibliotek",
+      "plats": "Luma bibliotek",
+      "stadsdel": null,
+      "lat": 59.30591,
+      "lon": 18.0969,
+      "datum": "2027-04-18",
+      "slutdatum": "2027-04-18",
+      "starttid": "11:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-59",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-d0ukwe75ibx4o5kgzh5t2itn",
+      "titel": "Bäbissnack på biblioteket",
+      "beskrivning": "Förälder till bäbis i Hässelby? Välkommen till Hässelby villastads bibliotek med din bäbis för att rimramsa och få boktips. Bibliotekarien pratar språkutveckling och tipsar om lämpliga böcker för de allra yngsta. Några ramsor och babytecken gör vi tillsammans. Framförallt hoppas vi på en mysig stund med tillgång till biblioteket utanför öppettiden. Ålder 8-12 månader Drop in!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-04-19",
+      "slutdatum": "2027-04-19",
+      "starttid": "10:00",
+      "sluttid": "10:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_bebis_d1a2707590.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babissnack-pa-biblioteket-3",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -10368,6 +11143,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-bprfzowrymdcgfldql237c9c",
+      "titel": "Extraöppet för familjer med NPF",
+      "beskrivning": "Välkommen till oss på extraöppet för familjer med NPF, neuropsykiatriska funktionsnedsättningar såsom autismspektrumtillstånd, ADHD, ADD och liknande diagnoser. Bekanta er med biblioteket i lugn och ro, på era egna villkor. Det finns bibliotekarier på plats som kan hjälpa till med frågor om biblioteket, böcker och hur ni lånar. Det är bara att komma och gratis.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-04-24",
+      "slutdatum": "2027-04-24",
+      "starttid": "10:00",
+      "sluttid": "11:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_6b818c33_9b51_4ffc_abe0_e8fc49b6d774_ae06eeb514.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-216",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-klgdnpayucdmpyj686q77ims",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-04-24",
+      "slutdatum": "2027-04-24",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-106",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ta3ocfwa4i8komjwwzrhfqxq",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -10427,6 +11264,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-114",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-sx7gc9rgtefhxuglc90qh0su",
+      "titel": "Sagolika söndagar",
+      "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
+      "arrangor": "Luma bibliotek",
+      "plats": "Luma bibliotek",
+      "stadsdel": null,
+      "lat": 59.30591,
+      "lon": 18.0969,
+      "datum": "2027-04-25",
+      "slutdatum": "2027-04-25",
+      "starttid": "11:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-60",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -10678,6 +11546,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-xxyi46zbfvuefyd19b2ry258",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-05-01",
+      "slutdatum": "2027-05-01",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-107",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-w37av35e71614y7buybcy6ox",
+      "titel": "Sagolika söndagar",
+      "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
+      "arrangor": "Luma bibliotek",
+      "plats": "Luma bibliotek",
+      "stadsdel": null,
+      "lat": 59.30591,
+      "lon": 18.0969,
+      "datum": "2027-05-02",
+      "slutdatum": "2027-05-02",
+      "starttid": "11:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-61",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-r6f7wnwh66vgfy6012wpf8zc",
       "titel": "Mysiga måndagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 16-17 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Drop in. Välkomna in och pyssla!",
@@ -10864,6 +11794,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-hof87iza2wnq0jedpmw7ok7j",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-05-08",
+      "slutdatum": "2027-05-08",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-108",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-mxbwohd488p1o7p0dl4vwind",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -10892,6 +11853,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Tisdagspyssel_e6fd3cbfc9.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lust-att-skapa-lordagar-for-barn-och-deras-vuxna-32",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-kybhg811yvjlxg2qm4447zd9",
+      "titel": "Sagolika söndagar",
+      "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
+      "arrangor": "Luma bibliotek",
+      "plats": "Luma bibliotek",
+      "stadsdel": null,
+      "lat": 59.30591,
+      "lon": 18.0969,
+      "datum": "2027-05-09",
+      "slutdatum": "2027-05-09",
+      "starttid": "11:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-62",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11143,6 +12135,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-kdbwoek4i7jpz0vm8p8dv21x",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-05-15",
+      "slutdatum": "2027-05-15",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-109",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-f078tyc5jlyk0bhi7eysid3w",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -11202,6 +12225,68 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-115",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-rh7wyaj0hajvtvr9i88z0nmy",
+      "titel": "Sagolika söndagar",
+      "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
+      "arrangor": "Luma bibliotek",
+      "plats": "Luma bibliotek",
+      "stadsdel": null,
+      "lat": 59.30591,
+      "lon": 18.0969,
+      "datum": "2027-05-16",
+      "slutdatum": "2027-05-16",
+      "starttid": "11:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-63",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-ii4e3neqkzkxxhellu5bymkb",
+      "titel": "Bäbissnack på biblioteket",
+      "beskrivning": "Förälder till bäbis i Hässelby? Välkommen till Hässelby villastads bibliotek med din bäbis för att rimramsa och få boktips. Bibliotekarien pratar språkutveckling och tipsar om lämpliga böcker för de allra yngsta. Några ramsor och babytecken gör vi tillsammans. Framförallt hoppas vi på en mysig stund med tillgång till biblioteket utanför öppettiden. Ålder 8-12 månader Drop in!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-05-17",
+      "slutdatum": "2027-05-17",
+      "starttid": "10:00",
+      "sluttid": "10:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_bebis_d1a2707590.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babissnack-pa-biblioteket-4",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11419,6 +12504,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_b8135812d9.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1366",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-ynqxmyebioklebrz1snhumrw",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-05-22",
+      "slutdatum": "2027-05-22",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-110",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11732,6 +12848,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-nsatn5nfhgb5n942xk50cajc",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-05-29",
+      "slutdatum": "2027-05-29",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-111",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-rir42lgeo7n6vem2fdcamw2e",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -11918,6 +13065,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-z3bgug8ibnvfsm7qq4vkd64y",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-06-05",
+      "slutdatum": "2027-06-05",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-112",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ngpjwv9sg3hdj0y28b5mmg3g",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -12073,6 +13251,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ybzteqds5ud93eqjxlqsft25",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-06-12",
+      "slutdatum": "2027-06-12",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-113",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-a4a0grvjnc9vtwwgw26v8d03",
       "titel": "Lördagsklubben",
       "beskrivning": "Lördagsklubben på Husby bibliotek fortsätter! Ett antal lördagar under våren ses vi och gör olika skapande aktiviteter ihop så som målar, pysslar, skriver, skapar smycken, spelar spel och får tips på nya böcker. Du får väldigt gärna komma med egna förslag och idéer på vad vi kan hitta på tillsammans! För dig som är 4-12 år och medföljande familj. Ingen föranmälan behövs, hoppas att vi ses!",
@@ -12101,6 +13310,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-118",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-vp3l12d3yvhmtix2rku65nk8",
+      "titel": "Familjelördag",
+      "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-06-19",
+      "slutdatum": "2027-06-19",
+      "starttid": "11:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 13,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-114",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
