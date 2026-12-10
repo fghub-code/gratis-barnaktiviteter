@@ -1,9 +1,9 @@
 {
-  "uppdaterad": "2026-12-09T17:34:10.272Z",
-  "antal": 431,
+  "uppdaterad": "2026-12-10T19:08:45.933Z",
+  "antal": 500,
   "kallor": {
     "Stockholms stadsbibliotek": {
-      "antal": 431,
+      "antal": 500,
       "fel": null
     },
     "kultur.stockholm": {
@@ -13,502 +13,6 @@
   },
   "utan_koordinat": 0,
   "evenemang": [
-    {
-      "id": "bib-h6glo8tqnj3x8eum26kd02x8",
-      "titel": "Pekboksklubb",
-      "beskrivning": "Välkommen till pekboksklubben, en rolig stund på biblioteket för de allra yngsta. Vi utforskar språket genom att sjunga, ramsa och läsa pekbok tillsammans. Kul för både stor och liten. 4-12 månader.\n\nJämna torsdagar kl. 13-13:30",
-      "arrangor": "Örby bibliotek",
-      "plats": "Örby bibliotek",
-      "stadsdel": null,
-      "lat": 59.27519,
-      "lon": 18.02762,
-      "datum": "2026-12-10",
-      "slutdatum": "2026-12-10",
-      "starttid": "13:00",
-      "sluttid": "13:30",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 0,
-        "till": 1,
-        "kalla": "månadsålder i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Rim och ramsor",
-      "underkategori": "Sagostund",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_bebis_6669c2f436.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/pekboksklubb-47",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-o9b6bdjd8b3pqr6dyjiag5c8",
-      "titel": "Barnboksklubb på öppna förskolan tema flerspråkighet",
-      "beskrivning": "Välkommen på bibliotekets barnboksklubb på öppna förskolan familjens hus! Adress: Idholmsvägen 79A. Temat för hösten är språk och flerspråkighet. \nVi har valt ut böcker till träffarna som också finns översatta till olika språk. Högläsningen är på svenska. Böckerna kommer ni också kunna låna hem efter aktiviteterna är slut. Vi kommer också sjunga, rim-och ramsa, pyssla, dramatisera och pyssla tillsammans under terminen. Vi använder tecken som stöd (TAKK) under aktiviteterna. I slutet av terminen får alla deltagare en bokgåva. \nDrop in! Ingen föranmälan behövs. Allt är gratis.",
-      "arrangor": "Skärholmens bibliotek",
-      "plats": "Öppna förskolan familjens hus.  Adress: Idholmsvägen 79A",
-      "stadsdel": null,
-      "lat": 59.276,
-      "lon": 17.90601,
-      "datum": "2026-12-10",
-      "slutdatum": "2026-12-10",
-      "starttid": "14:00",
-      "sluttid": "15:00",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 0,
-        "till": 6,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webben_evenemang_Skaerholmens_bibliotek_barn_och_ungdom_2026_09_11_T185848_227_841ee5ebd6.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/barnboksklubb-pa-oppna-forskolan-tema-flersprak-2",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-bsfgpgxhnpgsp4ug24y1ltpl",
-      "titel": "Legimusregistrering",
-      "beskrivning": "Om du har en funktionsnedsättning som gör det svårt för dig att läsa tryckt text kan du ha rätt till Legimus; ett digitalt bibliotek med talböcker och e-textböcker. Nedanför bokar du tid för att få introduktion och underteckna avtal. Ha med dig giltig legitimation och telefon, surfplatta eller dator. Du kan även komma på drop in, men för att vara säker på att vi har tid och möjlighet att hjälpa dig så erbjuds dessa tider. Är du vårdnadshavare till ett barn som har rätt till Legimus är det bra om båda två kommer. Barnet behöver en giltig e-postadress för att kunna få ett inlogg.",
-      "arrangor": "Stadsbiblioteket Spelbomskan",
-      "plats": "Stadsbiblioteket Spelbomskan",
-      "stadsdel": null,
-      "lat": 59.34327,
-      "lon": 18.05349,
-      "datum": "2026-12-10",
-      "slutdatum": "2026-12-10",
-      "starttid": "14:00",
-      "sluttid": "14:30",
-      "aterkommande": true,
-      "kraverBokning": true,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Funktionsnedsättning",
-      "underkategori": "Övrigt",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/legimusinskrivning-242",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-y3iivfunz50e06gxmvee0btx",
-      "titel": "Julsångsaga",
-      "beskrivning": "Program för barn 0-2 år och deras vuxna. Fri entré men förbokning krävs.\nVi läser, sjunger och låter vi en julig pekbok tillsammans. Avslutas med juliga boktips.",
-      "arrangor": "Rum för barn, Kulturhuset",
-      "plats": "Rum för barn, Kulturhuset",
-      "stadsdel": null,
-      "lat": 59.33204,
-      "lon": 18.06507,
-      "datum": "2026-12-10",
-      "slutdatum": "2026-12-10",
-      "starttid": "14:30",
-      "sluttid": "14:45",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 0,
-        "till": 2,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sångstund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_julsangsaga_1200x630_bibliotekssidor_c8ba115e28.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/sangsaga-32",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-t4e85rv6runw1hdjuzoh55bp",
-      "titel": "Legimusregistrering",
-      "beskrivning": "Om du har en funktionsnedsättning som gör det svårt för dig att läsa tryckt text kan du ha rätt till Legimus; ett digitalt bibliotek med talböcker och e-textböcker. Nedanför bokar du tid för att få introduktion och underteckna avtal. Ha med dig giltig legitimation och telefon, surfplatta eller dator. Du kan även komma på drop in, men för att vara säker på att vi har tid och möjlighet att hjälpa dig så erbjuds dessa tider. Är du vårdnadshavare till ett barn som har rätt till Legimus är det bra om båda två kommer. Barnet behöver en giltig e-postadress för att kunna få ett inlogg.",
-      "arrangor": "Stadsbiblioteket Spelbomskan",
-      "plats": "Stadsbiblioteket Spelbomskan",
-      "stadsdel": null,
-      "lat": 59.34327,
-      "lon": 18.05349,
-      "datum": "2026-12-10",
-      "slutdatum": "2026-12-10",
-      "starttid": "14:30",
-      "sluttid": "15:00",
-      "aterkommande": true,
-      "kraverBokning": true,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Funktionsnedsättning",
-      "underkategori": "Övrigt",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/legimusinskrivning-260",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-ea1e9361g9209xwlk5lby4jc",
-      "titel": "Adventsläsning och lucköppning",
-      "beskrivning": "Kom och lyssna på Glitterkalendern – en julsaga och öppna dagens kalenderlucka!",
-      "arrangor": "Farsta bibliotek",
-      "plats": "Farsta bibliotek",
-      "stadsdel": null,
-      "lat": 59.24254,
-      "lon": 18.09001,
-      "datum": "2026-12-10",
-      "slutdatum": "2026-12-10",
-      "starttid": "15:30",
-      "sluttid": "15:45",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Adventslaesning_Bild_till_webben_4fa8b83ed6.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/adventslasning-och-luckoppning-37",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-tx9m8kltzn80wch8e3jly4el",
-      "titel": "Kreativ torsdag på Östberga bibliotek",
-      "beskrivning": "En skapandeverkstad för dig som är mellan 7 och 13 år gammal. Varje torsdag! Ingen föranmälan krävs.",
-      "arrangor": "Östberga bibliotek",
-      "plats": "Östberga bibliotek",
-      "stadsdel": null,
-      "lat": 59.28896,
-      "lon": 18.03338,
-      "datum": "2026-12-10",
-      "slutdatum": "2026-12-10",
-      "starttid": "15:30",
-      "sluttid": "17:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 7,
-        "till": 13,
-        "kalla": "mellan x och y i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_1_8e92524472.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-torsdag-pa-ostberga-bibliotek-123",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-w95j4ijpujedx0eue6swvitk",
-      "titel": "Efterhäng med Rassel Prassel",
-      "beskrivning": "Konsert, poesi och teater. Med finurlig och sinnrik musik tar vi oss in i Hanna Lundströms fantastiska värld av ord och poesi. Vi rör oss i vardagen: ”Stora bekymmer! Tandkrämen rymmer!” Vi rör oss i skogen: ”Samla på pinnar/ samla på barr/ samla på ljudet av stövlarnas knarr”.\nRassel Prassel Poesi är den finlandssvenska författaren Hanna Lundströms kritikerrosade diktsamling från 2019. Det är en mötesplats för stora och små och den perfekta introduktionen till poesins underbara värld.\nDrop in. Välkomna!",
-      "arrangor": "Tranströmerbiblioteket",
-      "plats": "Tranströmerbiblioteket",
-      "stadsdel": null,
-      "lat": 59.31458,
-      "lon": 18.07293,
-      "datum": "2026-12-10",
-      "slutdatum": "2026-12-10",
-      "starttid": "15:30",
-      "sluttid": "17:00",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Musik",
-      "underkategori": "Teater",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_62_64b31ebc3b.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/efterhang-med-rassel-prassel-2",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-o6hn837353x3cuh01ddvqujj",
-      "titel": "Läxhjälp",
-      "beskrivning": "Vill du ha hjälp med dina läxor? \nKom och få hjälp av volontärer från Röda\nKorset. \nDu kan få hjälp med alla ämnen upp till\ngymnasienivå.",
-      "arrangor": "Stadsbiblioteket Spelbomskan",
-      "plats": "Stadsbiblioteket Spelbomskan",
-      "stadsdel": null,
-      "lat": 59.34327,
-      "lon": 18.05349,
-      "datum": "2026-12-10",
-      "slutdatum": "2026-12-10",
-      "starttid": "15:30",
-      "sluttid": "17:30",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_d4c36ea5c0.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1259",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-ewgziquqraxtoqt847ppqmej",
-      "titel": "Torsdagsklubben",
-      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
-      "arrangor": "Kista bibliotek",
-      "plats": "Kista bibliotek",
-      "stadsdel": null,
-      "lat": 59.40217,
-      "lon": 17.94552,
-      "datum": "2026-12-10",
-      "slutdatum": "2026-12-10",
-      "starttid": "15:30",
-      "sluttid": "17:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 6,
-        "till": 12,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_aa7105d938.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-158",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-se97f7jkh1f0n9qpjms2igpt",
-      "titel": "Högläsning",
-      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna!",
-      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
-      "plats": "Kungsholmens bibliotek Internationella biblioteket",
-      "stadsdel": null,
-      "lat": 59.33288,
-      "lon": 18.03129,
-      "datum": "2026-12-10",
-      "slutdatum": "2026-12-10",
-      "starttid": "16:00",
-      "sluttid": "16:15",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": 6,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-84",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-mdk63uo2spcxkzgpxtaq3m0k",
-      "titel": "Kreativ torsdag",
-      "beskrivning": "Välkommen att skapa och pyssla tillsammans på biblioteket. Vi ses vid stora bordet vid fönstret! Ingen föranmälan, men kom gärna i tid! \nBibblan bjuder på fika :-)",
-      "arrangor": "Enskede bibliotek",
-      "plats": "Enskede bibliotek",
-      "stadsdel": null,
-      "lat": 59.28539,
-      "lon": 18.09432,
-      "datum": "2026-12-10",
-      "slutdatum": "2026-12-10",
-      "starttid": "16:00",
-      "sluttid": "17:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_kreativtorsdag_webben_0d52c7d1a4.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-torsdag-72",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-t6vc4mz6a0hhvot2juiyg2os",
-      "titel": "Adventssagostunder",
-      "beskrivning": "Varje torsdag innan jul har vi en mysig sagostund på biblioteket mellan hämtning och läggning. Passar barn från cirka 3 år. Drop in.",
-      "arrangor": "Kista bibliotek",
-      "plats": "Kista bibliotek",
-      "stadsdel": null,
-      "lat": 59.40217,
-      "lon": 17.94552,
-      "datum": "2026-12-10",
-      "slutdatum": "2026-12-10",
-      "starttid": "16:30",
-      "sluttid": "17:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": null,
-        "kalla": "undre gräns i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_0_5_bilder_till_webben_9_d5ebccd4ef.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/advent-sagostunder-2",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-krbct5rhho4s2k8w1shmvtiq",
-      "titel": "En Bok Hur Som Helst",
-      "beskrivning": "Barnens biblioteksklubb där barn 5–9 år gör egna böcker hur som helst. Vi inspireras av olika typer av böcker och gör egna. Kanske blir boken en julklapp till någon i din familj eller en vän? Om du önskar kan vi göra en kopia av din bok och ställa den i bibliotekshyllan så att andra barn kan läsa den.",
-      "arrangor": "Rum för barn, Kulturhuset",
-      "plats": "Rum för barn, Kulturhuset",
-      "stadsdel": null,
-      "lat": 59.33204,
-      "lon": 18.06507,
-      "datum": "2026-12-10",
-      "slutdatum": "2026-12-10",
-      "starttid": "16:30",
-      "sluttid": "17:30",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 5,
-        "till": 9,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_bibliotekssidor_3f8dfa37ce.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/en-bok-hur-som-helst-2",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-vlrzgqi6vbxd75np1e1a93fw",
-      "titel": "Läxhjälp",
-      "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
-      "arrangor": "Kista bibliotek",
-      "plats": "Kista bibliotek",
-      "stadsdel": null,
-      "lat": 59.40217,
-      "lon": 17.94552,
-      "datum": "2026-12-10",
-      "slutdatum": "2026-12-10",
-      "starttid": "17:00",
-      "sluttid": "19:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_d4c36ea5c0.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1229",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-q2dio6waaviy39f0xxrrteuc",
-      "titel": "Läxhjälp med Mattecentrum",
-      "beskrivning": "Vill du ha hjälp med matten? Kom och får gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Mattecentrum är en ideel förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett vilken ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!",
-      "arrangor": "Vällingby bibliotek",
-      "plats": "Vällingby bibliotek",
-      "stadsdel": null,
-      "lat": 59.36245,
-      "lon": 17.8705,
-      "datum": "2026-12-10",
-      "slutdatum": "2026-12-10",
-      "starttid": "17:00",
-      "sluttid": "19:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Matte_laexhjaelp_5586d7c147.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-med-mattecentrum-74",
-      "kalla": "Stockholms stadsbibliotek"
-    },
     {
       "id": "bib-xyyfwhjvs91tmfwsew6g5v0n",
       "titel": "Radio Trattofon",
@@ -3672,6 +3176,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-vtdcnqh5dpy843uu6yyqe4dl",
+      "titel": "Tipspromenad och figurjakt med vintertema!",
+      "beskrivning": "Kom till barnavdelningen och gå tipsrunda och figurjakt med vintertema. Du har chansen att vinna fina priser!",
+      "arrangor": "Kista bibliotek",
+      "plats": "Kista bibliotek",
+      "stadsdel": null,
+      "lat": 59.40217,
+      "lon": 17.94552,
+      "datum": "2026-12-19",
+      "slutdatum": "2027-01-10",
+      "starttid": "00:00",
+      "sluttid": "00:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Frågesport",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuffar_1_8a2afbed71.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/tipspromenad-och-figurjakt-med-vintertema-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-wp3o9ccfqvb3jsovshyt7qzc",
       "titel": "Helgpyssel",
       "beskrivning": "Fredagar och lördagar är bibliotekets aktivitetsrum öppet för pyssel. Alla åldrar är välkomna men yngre barn behöver ha sällskap av en vuxen.",
@@ -5563,6 +5098,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-idj41jfnp4qt9lcnjivk3jie",
+      "titel": "Babymingel",
+      "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-01-11",
+      "slutdatum": "2027-01-11",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babymingel-9",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-mx5grum9yq4bcbx9odlrkm7q",
       "titel": "Måndaghäng- aktiviteter för dig mellan 7-9 år",
       "beskrivning": "Är du 7-9 år ?  Vad gillar du att göra?\nVi har aktiviteter på Skärholmens bibliotek varje måndag kl.14-15.30. Var med och bestäm vad vi ska göra. Du kan till exempel Delta i en bokklubb, skapa, träffa och hänga med kompisar, testa VR, spela brädspel och rollspel, delta i teaterlekar och frågesporter. Drop in.  Välkommen!",
@@ -5591,6 +5157,99 @@
       "underkategori": "Sagostund",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Webben_evenemang_Skaerholmens_bibliotek_barn_och_ungdom_2025_12_10_T155949_124_3529baf2fd.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mandaghang-aktiviteter-for-dig-mellan-7-9-ar-55",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-fmzfqguvor9hn6lt8y4umxbn",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-01-12",
+      "slutdatum": "2027-01-12",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-30",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-ht5dnko1wr5epbzwu6pyfq9u",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-01-13",
+      "slutdatum": "2027-01-13",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-90",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-u3xwe7zc8k96oywpz6jnf552",
+      "titel": "Legimusregistering",
+      "beskrivning": "Om du har en funktionsnedsättning som gör det svårt för dig att läsa tryckt text kan du ha rätt till Legimus; ett digitalt bibliotek med talböcker och e-textböcker. Nedanför bokar du tid för att få introduktion och underteckna avtal. Ha med dig giltig legitimation och telefon, surfplatta eller dator. Du kan även komma på drop in, men för att vara säker på att vi har tid och möjlighet att hjälpa dig så erbjuds dessa tider. Är du vårdnadshavare till ett barn som har rätt till Legimus är det bra om båda två kommer. Barnet behöver en giltig e-postadress för att kunna få ett inlogg.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-01-14",
+      "slutdatum": "2027-01-14",
+      "starttid": "14:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/legimusregistering-1",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -5811,6 +5470,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-f0jwpuev7r2y453i26bbvhru",
+      "titel": "Babybabbel",
+      "beskrivning": "Varmt välkommen till Babybabbel! Vi läser, ramsar och sjunger med de yngsta. Babytecken används som språkstimulans.\nFör barn mellan 5–18 mån och deras vuxna. Efteråt finns det tid för mingel och fika. Bokningen öppnar tre veckor innan varje tillfälle. 1 plats = 1 bebis.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-01-18",
+      "slutdatum": "2027-01-18",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Bokklubb",
+      "underkategori": "Rim och ramsor",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babybabbel_Varen_27_ad7c69cd97.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybabbel-58",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-gxxm6hxx80dafx1gqzj5lzw2",
       "titel": "Måndaghäng- aktiviteter för dig mellan 7-9 år",
       "beskrivning": "Är du 7-9 år ?  Vad gillar du att göra?\nVi har aktiviteter på Skärholmens bibliotek varje måndag kl.14-15.30. Var med och bestäm vad vi ska göra. Du kan till exempel Delta i en bokklubb, skapa, träffa och hänga med kompisar, testa VR, spela brädspel och rollspel, delta i teaterlekar och frågesporter. Drop in.  Välkommen!",
@@ -5966,6 +5656,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-e5pr79ap40lninai143sf46x",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-01-19",
+      "slutdatum": "2027-01-19",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-31",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-vpfe96wonpzlmydmxtqwfogl",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -5997,6 +5718,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-v5m96emcqnwance9zgqdv4l6",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-01-20",
+      "slutdatum": "2027-01-20",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-91",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-uny19m9p5vy2bd215z2x9hbl",
       "titel": "Matteläxhjälp",
       "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!\nDrop-in!",
@@ -6025,6 +5777,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Mattecentrum_9e30122654.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-145",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-k0ovv9yalt3dnfemg7hsunb2",
+      "titel": "Legimusregistering",
+      "beskrivning": "Om du har en funktionsnedsättning som gör det svårt för dig att läsa tryckt text kan du ha rätt till Legimus; ett digitalt bibliotek med talböcker och e-textböcker. Nedanför bokar du tid för att få introduktion och underteckna avtal. Ha med dig giltig legitimation och telefon, surfplatta eller dator. Du kan även komma på drop in, men för att vara säker på att vi har tid och möjlighet att hjälpa dig så erbjuds dessa tider. Är du vårdnadshavare till ett barn som har rätt till Legimus är det bra om båda två kommer. Barnet behöver en giltig e-postadress för att kunna få ett inlogg.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-01-21",
+      "slutdatum": "2027-01-21",
+      "starttid": "14:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/legimusregistering-2",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -6307,6 +6090,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-jayru4pd5rk0d4fbek3ferfb",
+      "titel": "Babymingel",
+      "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-01-25",
+      "slutdatum": "2027-01-25",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babymingel-10",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ayrsx2n0dng8fa08cykfbbqu",
       "titel": "Måndaghäng- aktiviteter för dig mellan 7-9 år",
       "beskrivning": "Är du 7-9 år ?  Vad gillar du att göra?\nVi har aktiviteter på Skärholmens bibliotek varje måndag kl.14-15.30. Var med och bestäm vad vi ska göra. Du kan till exempel Delta i en bokklubb, skapa, träffa och hänga med kompisar, testa VR, spela brädspel och rollspel, delta i teaterlekar och frågesporter. Drop in.  Välkommen!",
@@ -6431,6 +6245,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-a106mo09eg2kl3qwgkepzkdr",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-01-26",
+      "slutdatum": "2027-01-26",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-32",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ihm5wwmtk8go3pwsuwzh39xt",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -6493,6 +6338,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-x0lyv7bny5znmuhysa3pibk4",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-01-27",
+      "slutdatum": "2027-01-27",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-92",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-q1o477ncxji1nn9evhpa5ews",
       "titel": "Matteläxhjälp",
       "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!\nDrop-in!",
@@ -6521,6 +6397,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Mattecentrum_9e30122654.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-146",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-gt9t7wicedlnz6q4sdo0xh2n",
+      "titel": "Legimusregistering",
+      "beskrivning": "Om du har en funktionsnedsättning som gör det svårt för dig att läsa tryckt text kan du ha rätt till Legimus; ett digitalt bibliotek med talböcker och e-textböcker. Nedanför bokar du tid för att få introduktion och underteckna avtal. Ha med dig giltig legitimation och telefon, surfplatta eller dator. Du kan även komma på drop in, men för att vara säker på att vi har tid och möjlighet att hjälpa dig så erbjuds dessa tider. Är du vårdnadshavare till ett barn som har rätt till Legimus är det bra om båda två kommer. Barnet behöver en giltig e-postadress för att kunna få ett inlogg.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-01-28",
+      "slutdatum": "2027-01-28",
+      "starttid": "14:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/legimusregistering-3",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -6865,6 +6772,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-j61y89j4onsolryzmu7cyu3l",
+      "titel": "Babybabbel",
+      "beskrivning": "Varmt välkommen till Babybabbel! Vi läser, ramsar och sjunger med de yngsta. Babytecken används som språkstimulans.\nFör barn mellan 5–18 mån och deras vuxna. Efteråt finns det tid för mingel och fika. Bokningen öppnar tre veckor innan varje tillfälle. 1 plats = 1 bebis.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-02-01",
+      "slutdatum": "2027-02-01",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Bokklubb",
+      "underkategori": "Rim och ramsor",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babybabbel_Varen_27_ad7c69cd97.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybabbel-59",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-znsxyvdwbfjttt2lol79lqje",
       "titel": "Måndaghäng- aktiviteter för dig mellan 7-9 år",
       "beskrivning": "Är du 7-9 år ?  Vad gillar du att göra?\nVi har aktiviteter på Skärholmens bibliotek varje måndag kl.14-15.30. Var med och bestäm vad vi ska göra. Du kan till exempel Delta i en bokklubb, skapa, träffa och hänga med kompisar, testa VR, spela brädspel och rollspel, delta i teaterlekar och frågesporter. Drop in.  Välkommen!",
@@ -6989,6 +6927,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ja6r6xp4466bot8cum7xpbfk",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-02-02",
+      "slutdatum": "2027-02-02",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-33",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-a8p1szm91psihe1pv2ga5axp",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -7020,6 +6989,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-z2b8wruv9hn3f7j76dnmazdy",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-02-03",
+      "slutdatum": "2027-02-03",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-93",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-aljuk7a77iekyytvx2ikp7uk",
       "titel": "Matteläxhjälp",
       "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!\nDrop-in!",
@@ -7048,6 +7048,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Mattecentrum_9e30122654.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-147",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-tvsrj57gk87id7neoxg43dhl",
+      "titel": "Legimusregistering",
+      "beskrivning": "Om du har en funktionsnedsättning som gör det svårt för dig att läsa tryckt text kan du ha rätt till Legimus; ett digitalt bibliotek med talböcker och e-textböcker. Nedanför bokar du tid för att få introduktion och underteckna avtal. Ha med dig giltig legitimation och telefon, surfplatta eller dator. Du kan även komma på drop in, men för att vara säker på att vi har tid och möjlighet att hjälpa dig så erbjuds dessa tider. Är du vårdnadshavare till ett barn som har rätt till Legimus är det bra om båda två kommer. Barnet behöver en giltig e-postadress för att kunna få ett inlogg.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-02-04",
+      "slutdatum": "2027-02-04",
+      "starttid": "14:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/legimusregistering-4",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7237,6 +7268,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-bc732h2x3lah5x2y0bapvgy8",
+      "titel": "Babymingel",
+      "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-02-08",
+      "slutdatum": "2027-02-08",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babymingel-11",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-btam2cf348b32ppluwme7mk9",
       "titel": "Måndaghäng- aktiviteter för dig mellan 7-9 år",
       "beskrivning": "Är du 7-9 år ?  Vad gillar du att göra?\nVi har aktiviteter på Skärholmens bibliotek varje måndag kl.14-15.30. Var med och bestäm vad vi ska göra. Du kan till exempel Delta i en bokklubb, skapa, träffa och hänga med kompisar, testa VR, spela brädspel och rollspel, delta i teaterlekar och frågesporter. Drop in.  Välkommen!",
@@ -7361,6 +7423,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-fd3mzx45ul5fd48vx0qoynjs",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-02-09",
+      "slutdatum": "2027-02-09",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-34",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ita5yyy5jfnluamlhs4gi1z3",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -7392,6 +7485,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-jfsbfilyyka14o46pbyiom3f",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-02-10",
+      "slutdatum": "2027-02-10",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-94",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-vbf13augomdreo6o7ifq8oze",
       "titel": "Matteläxhjälp",
       "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!\nDrop-in!",
@@ -7420,6 +7544,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Mattecentrum_9e30122654.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-148",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-uiktuxuebh5ef77onzhcf9ca",
+      "titel": "Legimusregistering",
+      "beskrivning": "Om du har en funktionsnedsättning som gör det svårt för dig att läsa tryckt text kan du ha rätt till Legimus; ett digitalt bibliotek med talböcker och e-textböcker. Nedanför bokar du tid för att få introduktion och underteckna avtal. Ha med dig giltig legitimation och telefon, surfplatta eller dator. Du kan även komma på drop in, men för att vara säker på att vi har tid och möjlighet att hjälpa dig så erbjuds dessa tider. Är du vårdnadshavare till ett barn som har rätt till Legimus är det bra om båda två kommer. Barnet behöver en giltig e-postadress för att kunna få ett inlogg.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-02-11",
+      "slutdatum": "2027-02-11",
+      "starttid": "14:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/legimusregistering-5",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7640,6 +7795,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-svu6011whmbam2q191etfg7n",
+      "titel": "Babybabbel",
+      "beskrivning": "Varmt välkommen till Babybabbel! Vi läser, ramsar och sjunger med de yngsta. Babytecken används som språkstimulans.\nFör barn mellan 5–18 mån och deras vuxna. Efteråt finns det tid för mingel och fika. Bokningen öppnar tre veckor innan varje tillfälle. 1 plats = 1 bebis.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-02-15",
+      "slutdatum": "2027-02-15",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Bokklubb",
+      "underkategori": "Rim och ramsor",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babybabbel_Varen_27_ad7c69cd97.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybabbel-60",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-elfl7a51f4tmitnlw1wk7x1s",
       "titel": "Måndaghäng- aktiviteter för dig mellan 7-9 år",
       "beskrivning": "Är du 7-9 år ?  Vad gillar du att göra?\nVi har aktiviteter på Skärholmens bibliotek varje måndag kl.14-15.30. Var med och bestäm vad vi ska göra. Du kan till exempel Delta i en bokklubb, skapa, träffa och hänga med kompisar, testa VR, spela brädspel och rollspel, delta i teaterlekar och frågesporter. Drop in.  Välkommen!",
@@ -7764,6 +7950,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-e774ckrks7m0w6t7hzx7ekxu",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-02-16",
+      "slutdatum": "2027-02-16",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-35",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-sp3ouunpj9qn4a1pncp3jjuk",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -7795,6 +8012,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-kkqvexn8ecbs3cpp1pa1ttzh",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-02-17",
+      "slutdatum": "2027-02-17",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-95",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-fafc12i30m8ghfuldukrevod",
       "titel": "Matteläxhjälp",
       "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!\nDrop-in!",
@@ -7823,6 +8071,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Mattecentrum_9e30122654.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-149",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-pmmntgn7a42j473ajrqaueaa",
+      "titel": "Legimusregistering",
+      "beskrivning": "Om du har en funktionsnedsättning som gör det svårt för dig att läsa tryckt text kan du ha rätt till Legimus; ett digitalt bibliotek med talböcker och e-textböcker. Nedanför bokar du tid för att få introduktion och underteckna avtal. Ha med dig giltig legitimation och telefon, surfplatta eller dator. Du kan även komma på drop in, men för att vara säker på att vi har tid och möjlighet att hjälpa dig så erbjuds dessa tider. Är du vårdnadshavare till ett barn som har rätt till Legimus är det bra om båda två kommer. Barnet behöver en giltig e-postadress för att kunna få ett inlogg.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-02-18",
+      "slutdatum": "2027-02-18",
+      "starttid": "14:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/legimusregistering-6",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -8074,6 +8353,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-zxgyo76pd1e7ehkyfqz9x4zj",
+      "titel": "Babymingel",
+      "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-02-22",
+      "slutdatum": "2027-02-22",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babymingel-12",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-a0bjgluqzc58g4py3dp2jdeu",
       "titel": "Måndaghäng- aktiviteter för dig mellan 7-9 år",
       "beskrivning": "Är du 7-9 år ?  Vad gillar du att göra?\nVi har aktiviteter på Skärholmens bibliotek varje måndag kl.14-15.30. Var med och bestäm vad vi ska göra. Du kan till exempel Delta i en bokklubb, skapa, träffa och hänga med kompisar, testa VR, spela brädspel och rollspel, delta i teaterlekar och frågesporter. Drop in.  Välkommen!",
@@ -8229,6 +8539,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-pk8l7dghqf59g5a98d2mo1vr",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-02-23",
+      "slutdatum": "2027-02-23",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-36",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-rnzxux53ssfe6u7q6btqzuh4",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -8291,6 +8632,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-kk47qemzwels779ojtt8j0dd",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-02-24",
+      "slutdatum": "2027-02-24",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-96",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-e4ufimrjxa6gzb9yea495t5i",
       "titel": "Matteläxhjälp",
       "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!\nDrop-in!",
@@ -8319,6 +8691,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Mattecentrum_9e30122654.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-150",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-oea9funjvxtcbnmvcuvmn6l0",
+      "titel": "Legimusregistering",
+      "beskrivning": "Om du har en funktionsnedsättning som gör det svårt för dig att läsa tryckt text kan du ha rätt till Legimus; ett digitalt bibliotek med talböcker och e-textböcker. Nedanför bokar du tid för att få introduktion och underteckna avtal. Ha med dig giltig legitimation och telefon, surfplatta eller dator. Du kan även komma på drop in, men för att vara säker på att vi har tid och möjlighet att hjälpa dig så erbjuds dessa tider. Är du vårdnadshavare till ett barn som har rätt till Legimus är det bra om båda två kommer. Barnet behöver en giltig e-postadress för att kunna få ett inlogg.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-02-25",
+      "slutdatum": "2027-02-25",
+      "starttid": "14:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/legimusregistering-7",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -8539,6 +8942,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-tgno5vqr4u6x4vy8gkvfz8sm",
+      "titel": "Babybabbel",
+      "beskrivning": "Varmt välkommen till Babybabbel! Vi läser, ramsar och sjunger med de yngsta. Babytecken används som språkstimulans.\nFör barn mellan 5–18 mån och deras vuxna. Efteråt finns det tid för mingel och fika. Bokningen öppnar tre veckor innan varje tillfälle. 1 plats = 1 bebis.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-03-01",
+      "slutdatum": "2027-03-01",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Bokklubb",
+      "underkategori": "Rim och ramsor",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babybabbel_Varen_27_ad7c69cd97.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybabbel-61",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-s8qym9ww92miiqhtlygfkk9u",
       "titel": "Måndaghäng- aktiviteter för dig mellan 7-9 år",
       "beskrivning": "Är du 7-9 år ?  Vad gillar du att göra?\nVi har aktiviteter på Skärholmens bibliotek varje måndag kl.14-15.30. Var med och bestäm vad vi ska göra. Du kan till exempel Delta i en bokklubb, skapa, träffa och hänga med kompisar, testa VR, spela brädspel och rollspel, delta i teaterlekar och frågesporter. Drop in.  Välkommen!",
@@ -8632,6 +9066,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-sc3xexzd030zqm501xs2r35j",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-03-02",
+      "slutdatum": "2027-03-02",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-37",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-xrtntli85evr6gcznffrv1js",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -8663,6 +9128,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-lotw77qgt0iik775nxmy0jer",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-03-03",
+      "slutdatum": "2027-03-03",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-97",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ewmib4jauy70f9ppcsahi2ys",
       "titel": "Matteläxhjälp",
       "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!\nDrop-in!",
@@ -8691,6 +9187,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Mattecentrum_9e30122654.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-151",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-zwcxmjdopdldnxeisuvek2jb",
+      "titel": "Legimusregistering",
+      "beskrivning": "Om du har en funktionsnedsättning som gör det svårt för dig att läsa tryckt text kan du ha rätt till Legimus; ett digitalt bibliotek med talböcker och e-textböcker. Nedanför bokar du tid för att få introduktion och underteckna avtal. Ha med dig giltig legitimation och telefon, surfplatta eller dator. Du kan även komma på drop in, men för att vara säker på att vi har tid och möjlighet att hjälpa dig så erbjuds dessa tider. Är du vårdnadshavare till ett barn som har rätt till Legimus är det bra om båda två kommer. Barnet behöver en giltig e-postadress för att kunna få ett inlogg.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-03-04",
+      "slutdatum": "2027-03-04",
+      "starttid": "14:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/legimusregistering-8",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -8849,6 +9376,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-y31uh7a9g0atfs0ie9uxnwij",
+      "titel": "Babymingel",
+      "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-03-08",
+      "slutdatum": "2027-03-08",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babymingel-13",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-pymctrwcohmtlualiu3v4v1h",
       "titel": "Mysiga måndagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 16-17 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Drop in. Välkomna in och pyssla!",
@@ -8942,6 +9500,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-qls56uoxe0n1m11mpsaxyc86",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-03-09",
+      "slutdatum": "2027-03-09",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-38",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-d4rk1j1yig8wwuj8kx8sv0kx",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -8973,6 +9562,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-fgnh8irud76temv8v4imvk87",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-03-10",
+      "slutdatum": "2027-03-10",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-98",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-b0ru9zxhdclbls29trax3oya",
       "titel": "Matteläxhjälp",
       "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!\nDrop-in!",
@@ -9001,6 +9621,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Mattecentrum_9e30122654.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-152",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-v7kzsgblaz4745mgy7mr22mp",
+      "titel": "Legimusregistering",
+      "beskrivning": "Om du har en funktionsnedsättning som gör det svårt för dig att läsa tryckt text kan du ha rätt till Legimus; ett digitalt bibliotek med talböcker och e-textböcker. Nedanför bokar du tid för att få introduktion och underteckna avtal. Ha med dig giltig legitimation och telefon, surfplatta eller dator. Du kan även komma på drop in, men för att vara säker på att vi har tid och möjlighet att hjälpa dig så erbjuds dessa tider. Är du vårdnadshavare till ett barn som har rätt till Legimus är det bra om båda två kommer. Barnet behöver en giltig e-postadress för att kunna få ett inlogg.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-03-11",
+      "slutdatum": "2027-03-11",
+      "starttid": "14:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/legimusregistering-9",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9252,6 +9903,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-guqaml0umuo3fjlxntj9nwi0",
+      "titel": "Babybabbel",
+      "beskrivning": "Varmt välkommen till Babybabbel! Vi läser, ramsar och sjunger med de yngsta. Babytecken används som språkstimulans.\nFör barn mellan 5–18 mån och deras vuxna. Efteråt finns det tid för mingel och fika. Bokningen öppnar tre veckor innan varje tillfälle. 1 plats = 1 bebis.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-03-15",
+      "slutdatum": "2027-03-15",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Bokklubb",
+      "underkategori": "Rim och ramsor",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babybabbel_Varen_27_ad7c69cd97.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybabbel-62",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-rzt6vufem52qa48x2kitej3e",
       "titel": "Mysiga måndagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 16-17 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Drop in. Välkomna in och pyssla!",
@@ -9345,6 +10027,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-fqsgn40rvgfebzuxxlw4sjim",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-03-16",
+      "slutdatum": "2027-03-16",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-39",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-hupc43qzynx23xo8747se3ob",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -9376,6 +10089,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-egveqfsq3256i706nysk7ql6",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-03-17",
+      "slutdatum": "2027-03-17",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-99",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-uxwjnxv61h0eit6x7canclmq",
       "titel": "Matteläxhjälp",
       "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!\nDrop-in!",
@@ -9404,6 +10148,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Mattecentrum_9e30122654.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-153",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-jloivbqtj59uakknvj0nns4c",
+      "titel": "Legimusregistering",
+      "beskrivning": "Om du har en funktionsnedsättning som gör det svårt för dig att läsa tryckt text kan du ha rätt till Legimus; ett digitalt bibliotek med talböcker och e-textböcker. Nedanför bokar du tid för att få introduktion och underteckna avtal. Ha med dig giltig legitimation och telefon, surfplatta eller dator. Du kan även komma på drop in, men för att vara säker på att vi har tid och möjlighet att hjälpa dig så erbjuds dessa tider. Är du vårdnadshavare till ett barn som har rätt till Legimus är det bra om båda två kommer. Barnet behöver en giltig e-postadress för att kunna få ett inlogg.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-03-18",
+      "slutdatum": "2027-03-18",
+      "starttid": "14:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/legimusregistering-10",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9593,6 +10368,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-r4c66ivhdcq9c3nsbaei8qrn",
+      "titel": "Babymingel",
+      "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-03-22",
+      "slutdatum": "2027-03-22",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babymingel-14",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-qvj7x9qhd2qfmnp2rriu7cjn",
       "titel": "Bokklubb för 7-9-åringar",
       "beskrivning": "Gillar du böcker?\nGillar du fika? \nÄr du 7-9 år? Perfekt! Kom och var med på bokklubb! \n\nVi träffas på barnavdelningen måndagar klockan 15.30-16.30 följande datum: 18 januari, 22 februari, 22 mars, 26 april, 24 maj.\n\nTill träffen läser vi den bok vi gemensamt bestämt på föregående bokklubbsträff. Boken finns att låna på Tranströmerbibliotekets barnavdelning, fråga personalen. Läs själv eller med en förälder. Glöm inte att anmäla dig!\nPs. På träffen pratar du så mycket eller så lite du vill. Huvudsaken är att vi har kul tillsammans! Biblioteket bjuder på fika.",
@@ -9717,6 +10523,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-d8nbl3qxyphotdneo90wut8m",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-03-23",
+      "slutdatum": "2027-03-23",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-40",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-lsp5ev6zdpn3to21bn2tld8v",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -9779,6 +10616,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-pd9wmuk976s9m40cunu0fc2z",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-03-24",
+      "slutdatum": "2027-03-24",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-100",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-wnrmmfggemfmafsy30afm9eb",
       "titel": "Matteläxhjälp",
       "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!\nDrop-in!",
@@ -9807,6 +10675,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Mattecentrum_9e30122654.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-154",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-w4uhzhhz24o3qop9qbp4qbpq",
+      "titel": "Legimusregistering",
+      "beskrivning": "Om du har en funktionsnedsättning som gör det svårt för dig att läsa tryckt text kan du ha rätt till Legimus; ett digitalt bibliotek med talböcker och e-textböcker. Nedanför bokar du tid för att få introduktion och underteckna avtal. Ha med dig giltig legitimation och telefon, surfplatta eller dator. Du kan även komma på drop in, men för att vara säker på att vi har tid och möjlighet att hjälpa dig så erbjuds dessa tider. Är du vårdnadshavare till ett barn som har rätt till Legimus är det bra om båda två kommer. Barnet behöver en giltig e-postadress för att kunna få ett inlogg.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-03-25",
+      "slutdatum": "2027-03-25",
+      "starttid": "14:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/legimusregistering-11",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9965,6 +10864,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-lv3vg6mutml0197l43u3mz91",
+      "titel": "Babybabbel",
+      "beskrivning": "Varmt välkommen till Babybabbel! Vi läser, ramsar och sjunger med de yngsta. Babytecken används som språkstimulans.\nFör barn mellan 5–18 mån och deras vuxna. Efteråt finns det tid för mingel och fika. Bokningen öppnar tre veckor innan varje tillfälle. 1 plats = 1 bebis.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-03-29",
+      "slutdatum": "2027-03-29",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Bokklubb",
+      "underkategori": "Rim och ramsor",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babybabbel_Varen_27_ad7c69cd97.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybabbel-63",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-oe0ojo1idbbktw3m598djcc9",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-03-30",
+      "slutdatum": "2027-03-30",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-41",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-w3a5s0fs6uwgvp3jcyaiy4ws",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -9996,6 +10957,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-bcc4e4do5tz4dbmh74v4wr1j",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-03-31",
+      "slutdatum": "2027-03-31",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-101",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-tnkpwgjo890ac6oa2doxyn6w",
       "titel": "Matteläxhjälp",
       "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!\nDrop-in!",
@@ -10024,6 +11016,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Mattecentrum_9e30122654.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-155",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-wm4wk4djbyr6cnq2ji2n2qsd",
+      "titel": "Legimusregistering",
+      "beskrivning": "Om du har en funktionsnedsättning som gör det svårt för dig att läsa tryckt text kan du ha rätt till Legimus; ett digitalt bibliotek med talböcker och e-textböcker. Nedanför bokar du tid för att få introduktion och underteckna avtal. Ha med dig giltig legitimation och telefon, surfplatta eller dator. Du kan även komma på drop in, men för att vara säker på att vi har tid och möjlighet att hjälpa dig så erbjuds dessa tider. Är du vårdnadshavare till ett barn som har rätt till Legimus är det bra om båda två kommer. Barnet behöver en giltig e-postadress för att kunna få ett inlogg.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-04-01",
+      "slutdatum": "2027-04-01",
+      "starttid": "14:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/legimusregistering-12",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -10151,6 +11174,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-fb9r45kgbcmaoujjbpg2gshn",
+      "titel": "Babymingel",
+      "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-04-05",
+      "slutdatum": "2027-04-05",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babymingel-15",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-kuavwcha2q9gy4uoxnux0840",
       "titel": "Mysiga måndagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 16-17 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Drop in. Välkomna in och pyssla!",
@@ -10244,6 +11298,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-uuukoi4zu2x7d2g0ulzzlro7",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-04-06",
+      "slutdatum": "2027-04-06",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-42",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-is7xnt1q1m534u7lv8a7y7zi",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -10275,6 +11360,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-i47uz0u493u5r78o0bymfcim",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-04-07",
+      "slutdatum": "2027-04-07",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-102",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-epmhql5zhsww3uw9awi8wpqu",
       "titel": "Matteläxhjälp",
       "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!\nDrop-in!",
@@ -10303,6 +11419,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Mattecentrum_9e30122654.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-156",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-jd2pb8bhffdlaf6f7j2bf357",
+      "titel": "Legimusregistering",
+      "beskrivning": "Om du har en funktionsnedsättning som gör det svårt för dig att läsa tryckt text kan du ha rätt till Legimus; ett digitalt bibliotek med talböcker och e-textböcker. Nedanför bokar du tid för att få introduktion och underteckna avtal. Ha med dig giltig legitimation och telefon, surfplatta eller dator. Du kan även komma på drop in, men för att vara säker på att vi har tid och möjlighet att hjälpa dig så erbjuds dessa tider. Är du vårdnadshavare till ett barn som har rätt till Legimus är det bra om båda två kommer. Barnet behöver en giltig e-postadress för att kunna få ett inlogg.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-04-08",
+      "slutdatum": "2027-04-08",
+      "starttid": "14:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/legimusregistering-13",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -10492,6 +11639,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ww85brnj5mf3xiykpjmippmh",
+      "titel": "Babybabbel",
+      "beskrivning": "Varmt välkommen till Babybabbel! Vi läser, ramsar och sjunger med de yngsta. Babytecken används som språkstimulans.\nFör barn mellan 5–18 mån och deras vuxna. Efteråt finns det tid för mingel och fika. Bokningen öppnar tre veckor innan varje tillfälle. 1 plats = 1 bebis.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-04-12",
+      "slutdatum": "2027-04-12",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Bokklubb",
+      "underkategori": "Rim och ramsor",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babybabbel_Varen_27_ad7c69cd97.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybabbel-64",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-r791srglhnostpv3boba6rt6",
       "titel": "Mysiga måndagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 16-17 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Drop in. Välkomna in och pyssla!",
@@ -10585,6 +11763,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-dqava7sukml38ezu9u5nc0b3",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-04-13",
+      "slutdatum": "2027-04-13",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-43",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-xtiow0tqv6773ln1aofc1398",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -10647,6 +11856,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-w9h7hu6pufbbv3oo5lz7wihv",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-04-14",
+      "slutdatum": "2027-04-14",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-103",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-mkaqpwzdqxcsoecnabvvrq4t",
       "titel": "Matteläxhjälp",
       "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!\nDrop-in!",
@@ -10675,6 +11915,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Mattecentrum_9e30122654.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-157",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-onuyuasxaix989jqj2cmsfv1",
+      "titel": "Legimusregistering",
+      "beskrivning": "Om du har en funktionsnedsättning som gör det svårt för dig att läsa tryckt text kan du ha rätt till Legimus; ett digitalt bibliotek med talböcker och e-textböcker. Nedanför bokar du tid för att få introduktion och underteckna avtal. Ha med dig giltig legitimation och telefon, surfplatta eller dator. Du kan även komma på drop in, men för att vara säker på att vi har tid och möjlighet att hjälpa dig så erbjuds dessa tider. Är du vårdnadshavare till ett barn som har rätt till Legimus är det bra om båda två kommer. Barnet behöver en giltig e-postadress för att kunna få ett inlogg.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-04-15",
+      "slutdatum": "2027-04-15",
+      "starttid": "14:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/legimusregistering-14",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -10895,6 +12166,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-sckkg9inye0jniert1tyh8zx",
+      "titel": "Babymingel",
+      "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-04-19",
+      "slutdatum": "2027-04-19",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babymingel-16",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-cjgobgevnbrybuhncx9wp0ss",
       "titel": "Mysiga måndagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 16-17 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Drop in. Välkomna in och pyssla!",
@@ -10988,6 +12290,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-q37r93cnqg8hjofgq0p25xel",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-04-20",
+      "slutdatum": "2027-04-20",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-44",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ayggcvvmoplp0p6p014i60db",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -11019,6 +12352,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-b2dbk3he2yogj2yvdzpngjur",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-04-21",
+      "slutdatum": "2027-04-21",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-104",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-gj1zj5dz3cyurjyxjo7ikscp",
       "titel": "Matteläxhjälp",
       "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!\nDrop-in!",
@@ -11047,6 +12411,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Mattecentrum_9e30122654.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-158",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-r3008d5jo8yv27eydv5cg6yn",
+      "titel": "Legimusregistering",
+      "beskrivning": "Om du har en funktionsnedsättning som gör det svårt för dig att läsa tryckt text kan du ha rätt till Legimus; ett digitalt bibliotek med talböcker och e-textböcker. Nedanför bokar du tid för att få introduktion och underteckna avtal. Ha med dig giltig legitimation och telefon, surfplatta eller dator. Du kan även komma på drop in, men för att vara säker på att vi har tid och möjlighet att hjälpa dig så erbjuds dessa tider. Är du vårdnadshavare till ett barn som har rätt till Legimus är det bra om båda två kommer. Barnet behöver en giltig e-postadress för att kunna få ett inlogg.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-04-22",
+      "slutdatum": "2027-04-22",
+      "starttid": "14:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/legimusregistering-15",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11298,6 +12693,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-frkzgfrq5ff94r0t40n2kjo9",
+      "titel": "Babybabbel",
+      "beskrivning": "Varmt välkommen till Babybabbel! Vi läser, ramsar och sjunger med de yngsta. Babytecken används som språkstimulans.\nFör barn mellan 5–18 mån och deras vuxna. Efteråt finns det tid för mingel och fika. Bokningen öppnar tre veckor innan varje tillfälle. 1 plats = 1 bebis.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-04-26",
+      "slutdatum": "2027-04-26",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Bokklubb",
+      "underkategori": "Rim och ramsor",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babybabbel_Varen_27_ad7c69cd97.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybabbel-65",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-g5zzjtre12mumwj0syct2yob",
       "titel": "Bokklubb för 7-9-åringar",
       "beskrivning": "Gillar du böcker?\nGillar du fika? \nÄr du 7-9 år? Perfekt! Kom och var med på bokklubb! \n\nVi träffas på barnavdelningen måndagar klockan 15.30-16.30 följande datum: 18 januari, 22 februari, 22 mars, 26 april, 24 maj.\n\nTill träffen läser vi den bok vi gemensamt bestämt på föregående bokklubbsträff. Boken finns att låna på Tranströmerbibliotekets barnavdelning, fråga personalen. Läs själv eller med en förälder. Glöm inte att anmäla dig!\nPs. På träffen pratar du så mycket eller så lite du vill. Huvudsaken är att vi har kul tillsammans! Biblioteket bjuder på fika.",
@@ -11422,6 +12848,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-s6vxquf82eas30qo3dumpccr",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-04-27",
+      "slutdatum": "2027-04-27",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-45",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-bnmcn3ukxju8leo9rmt31vjk",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -11453,6 +12910,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-yegaer2ha15vb4bk81t3plxo",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-04-28",
+      "slutdatum": "2027-04-28",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-105",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-twq7ircwfdsc4pgug2gcvmtf",
       "titel": "Matteläxhjälp",
       "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!\nDrop-in!",
@@ -11481,6 +12969,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Mattecentrum_9e30122654.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-159",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-r2cwjywu0t0fc9flk4c9iw0p",
+      "titel": "Legimusregistering",
+      "beskrivning": "Om du har en funktionsnedsättning som gör det svårt för dig att läsa tryckt text kan du ha rätt till Legimus; ett digitalt bibliotek med talböcker och e-textböcker. Nedanför bokar du tid för att få introduktion och underteckna avtal. Ha med dig giltig legitimation och telefon, surfplatta eller dator. Du kan även komma på drop in, men för att vara säker på att vi har tid och möjlighet att hjälpa dig så erbjuds dessa tider. Är du vårdnadshavare till ett barn som har rätt till Legimus är det bra om båda två kommer. Barnet behöver en giltig e-postadress för att kunna få ett inlogg.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-04-29",
+      "slutdatum": "2027-04-29",
+      "starttid": "14:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/legimusregistering-16",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11608,6 +13127,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-dgmck0pdtayjh2bzejkqppsr",
+      "titel": "Babymingel",
+      "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-05-03",
+      "slutdatum": "2027-05-03",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babymingel-17",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-r6f7wnwh66vgfy6012wpf8zc",
       "titel": "Mysiga måndagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 16-17 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Drop in. Välkomna in och pyssla!",
@@ -11701,6 +13251,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-matgoafgsqnobzo3vb5tf1c3",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-05-04",
+      "slutdatum": "2027-05-04",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-46",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-g6w1jj10s9jwywiywsoisia3",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -11729,6 +13310,37 @@
       "underkategori": "Rim och ramsor",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babysang_490de91f58.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/babysang-204",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-tioqpxtroeww16sunk1ckf1n",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-05-05",
+      "slutdatum": "2027-05-05",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-106",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11887,6 +13499,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ihosbmoktzr91yv2qg3m9yep",
+      "titel": "Babybabbel",
+      "beskrivning": "Varmt välkommen till Babybabbel! Vi läser, ramsar och sjunger med de yngsta. Babytecken används som språkstimulans.\nFör barn mellan 5–18 mån och deras vuxna. Efteråt finns det tid för mingel och fika. Bokningen öppnar tre veckor innan varje tillfälle. 1 plats = 1 bebis.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-05-10",
+      "slutdatum": "2027-05-10",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Bokklubb",
+      "underkategori": "Rim och ramsor",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babybabbel_Varen_27_ad7c69cd97.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybabbel-66",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-squ5lg315hzr0xbpzuvims77",
       "titel": "Mysiga måndagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 16-17 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Drop in. Välkomna in och pyssla!",
@@ -11980,6 +13623,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-j8vu2h35cx2hpndnj7oa548i",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-05-11",
+      "slutdatum": "2027-05-11",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-47",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-im4semfoy4tfk27vo3oie3yk",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -12042,6 +13716,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-h043f25fn67tye6r6pw5mqzd",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-05-12",
+      "slutdatum": "2027-05-12",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-107",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-dlard1i5abtwpo67fh36ffth",
       "titel": "Matteläxhjälp",
       "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa dina barn? Alla är välkomna!\nDrop-in!",
@@ -12070,6 +13775,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Mattecentrum_9e30122654.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-161",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-heiqqqdykh24vfii9nt4ph3z",
+      "titel": "Legimusregistering",
+      "beskrivning": "Om du har en funktionsnedsättning som gör det svårt för dig att läsa tryckt text kan du ha rätt till Legimus; ett digitalt bibliotek med talböcker och e-textböcker. Nedanför bokar du tid för att få introduktion och underteckna avtal. Ha med dig giltig legitimation och telefon, surfplatta eller dator. Du kan även komma på drop in, men för att vara säker på att vi har tid och möjlighet att hjälpa dig så erbjuds dessa tider. Är du vårdnadshavare till ett barn som har rätt till Legimus är det bra om båda två kommer. Barnet behöver en giltig e-postadress för att kunna få ett inlogg.",
+      "arrangor": "Stadsbiblioteket Spelbomskan",
+      "plats": "Stadsbiblioteket Spelbomskan",
+      "stadsdel": null,
+      "lat": 59.34327,
+      "lon": 18.05349,
+      "datum": "2027-05-13",
+      "slutdatum": "2027-05-13",
+      "starttid": "14:00",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Funktionsnedsättning",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/legimusregistering-17",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -12290,6 +14026,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-kj7va17gy1dhrdgpaueztvya",
+      "titel": "Babymingel",
+      "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-05-17",
+      "slutdatum": "2027-05-17",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babymingel-18",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-j4pzffrgc2zsgaoivrzgjxwo",
       "titel": "Mysiga måndagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 16-17 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Drop in. Välkomna in och pyssla!",
@@ -12383,6 +14150,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ph7o58p5r0dmo7jbdby0blyv",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-05-18",
+      "slutdatum": "2027-05-18",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-48",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-zit89t7lslhtw0h2jjmj4i18",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -12411,6 +14209,37 @@
       "underkategori": "Rim och ramsor",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babysang_490de91f58.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/babysang-206",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-cs3xvg1f03wzew98helflj79",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-05-19",
+      "slutdatum": "2027-05-19",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-108",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -12600,6 +14429,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-vxtt7t8ct8cbnzodk384ugoh",
+      "titel": "Babybabbel",
+      "beskrivning": "Varmt välkommen till Babybabbel! Vi läser, ramsar och sjunger med de yngsta. Babytecken används som språkstimulans.\nFör barn mellan 5–18 mån och deras vuxna. Efteråt finns det tid för mingel och fika. Bokningen öppnar tre veckor innan varje tillfälle. 1 plats = 1 bebis.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-05-24",
+      "slutdatum": "2027-05-24",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Bokklubb",
+      "underkategori": "Rim och ramsor",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babybabbel_Varen_27_ad7c69cd97.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybabbel-67",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-l1tvbpemo921vfstzc85f89q",
       "titel": "Bokklubb för 7-9-åringar",
       "beskrivning": "Gillar du böcker?\nGillar du fika? \nÄr du 7-9 år? Perfekt! Kom och var med på bokklubb! \n\nVi träffas på barnavdelningen måndagar klockan 15.30-16.30 följande datum: 18 januari, 22 februari, 22 mars, 26 april, 24 maj.\n\nTill träffen läser vi den bok vi gemensamt bestämt på föregående bokklubbsträff. Boken finns att låna på Tranströmerbibliotekets barnavdelning, fråga personalen. Läs själv eller med en förälder. Glöm inte att anmäla dig!\nPs. På träffen pratar du så mycket eller så lite du vill. Huvudsaken är att vi har kul tillsammans! Biblioteket bjuder på fika.",
@@ -12724,6 +14584,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-jwsuktujs55pym3nkk111y00",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-05-25",
+      "slutdatum": "2027-05-25",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-49",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-cp9oxzhz4x13ggwr94v8z5h7",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -12752,6 +14643,37 @@
       "underkategori": "Rim och ramsor",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babysang_490de91f58.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/babysang-207",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-knewfrv5djymr4vcykxuuqgr",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-05-26",
+      "slutdatum": "2027-05-26",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-109",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -12910,6 +14832,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ozecztt8kxccn4bf3jembygg",
+      "titel": "Babymingel",
+      "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-05-31",
+      "slutdatum": "2027-05-31",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babymingel-19",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-v00au8ui9tph6ywra3yed3wy",
       "titel": "Mysiga måndagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 16-17 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Drop in. Välkomna in och pyssla!",
@@ -12969,6 +14922,68 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_verkstad_fa7fb6b433.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/tisdagsklubben-239",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-kzxku6vl4textte5thiyslcf",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-06-01",
+      "slutdatum": "2027-06-01",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-50",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-w02rsxw3rbts8yqqx35pg3yk",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-06-02",
+      "slutdatum": "2027-06-02",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-110",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -13158,6 +15173,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ug7c2iiq5jj7i0pmi1zul7pp",
+      "titel": "Babybabbel",
+      "beskrivning": "Varmt välkommen till Babybabbel! Vi läser, ramsar och sjunger med de yngsta. Babytecken används som språkstimulans.\nFör barn mellan 5–18 mån och deras vuxna. Efteråt finns det tid för mingel och fika. Bokningen öppnar tre veckor innan varje tillfälle. 1 plats = 1 bebis.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-06-07",
+      "slutdatum": "2027-06-07",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Bokklubb",
+      "underkategori": "Rim och ramsor",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babybabbel_Varen_27_ad7c69cd97.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybabbel-68",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-tw8440e9pj21rw3k0dqf2s84",
       "titel": "Tisdagsklubben",
       "beskrivning": "Kom och häng med oss på tisdagsklubben! Vi läser, ritar, berättar och pysslar. Deltagarna i klubben är med och bestämmer vad vi ska göra. Varje tisdag (utom på loven) för dig mellan 6-12 år. Du behöver inte anmäla dig, det är bara att dyka upp!",
@@ -13186,6 +15232,68 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_verkstad_fa7fb6b433.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/tisdagsklubben-240",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-ap60nrj88ggp0k9qu0wl0zad",
+      "titel": "Kreativ eftermiddag!",
+      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För barnfamiljer. Vi ses varje vecka i ateljén med start 12/1. Drop-in!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-06-08",
+      "slutdatum": "2027-06-08",
+      "starttid": "16:00",
+      "sluttid": "16:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-51",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-eaacybyh769marjz3uane82m",
+      "titel": "Högläsning",
+      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-06-09",
+      "slutdatum": "2027-06-09",
+      "starttid": "16:00",
+      "sluttid": "16:15",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 3,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-111",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -13310,6 +15418,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-118",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-xqb2q233198d8jh4yik618ct",
+      "titel": "Babymingel",
+      "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-06-14",
+      "slutdatum": "2027-06-14",
+      "starttid": "13:00",
+      "sluttid": "13:45",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Övrigt",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babymingel-20",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
