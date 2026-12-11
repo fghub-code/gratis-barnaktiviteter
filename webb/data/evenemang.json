@@ -1,9 +1,9 @@
 {
-  "uppdaterad": "2026-12-10T19:08:45.933Z",
-  "antal": 500,
+  "uppdaterad": "2026-12-11T20:23:02.666Z",
+  "antal": 523,
   "kallor": {
     "Stockholms stadsbibliotek": {
-      "antal": 500,
+      "antal": 523,
       "fel": null
     },
     "kultur.stockholm": {
@@ -11,628 +11,8 @@
       "fel": "fetch failed"
     }
   },
-  "utan_koordinat": 0,
+  "utan_koordinat": 2,
   "evenemang": [
-    {
-      "id": "bib-xyyfwhjvs91tmfwsew6g5v0n",
-      "titel": "Radio Trattofon",
-      "beskrivning": "Cirkus Trattofon rattar in en halsbrytande humorföreställning på sin tecknade radio. Men radion själv är inte med på noterna. Ett enkelt shownummer urartar i tekniskt haveri, kanal efter kanal ställs in med oväntade vändningar. De två figurerna får snubbla sig fram i en värld av dans, akrobatik, ljudeffekter och tecknad rekvisita. Fysisk komedi för hela familjen! Föreställningen innehåller publikinteraktion och efteråt får barnen vara med och dansa. Föreställningen är utan tal och kan förstås av alla. Antalet barnvagnsplatser är begränsat, undvik gärna att ta med barnvagn om möjligt.",
-      "arrangor": "Farsta bibliotek",
-      "plats": "Farsta bibliotek",
-      "stadsdel": null,
-      "lat": 59.24254,
-      "lon": 18.09001,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "09:30",
-      "sluttid": "10:00",
-      "aterkommande": false,
-      "kraverBokning": true,
-      "alder": {
-        "fran": 3,
-        "till": 6,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Teater",
-      "underkategori": "Övrigt",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Trattofon_a2357694c4.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/trattofon-1",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-qj8c0n0e944mknnho6u061i8",
-      "titel": "Babybabbel",
-      "beskrivning": "Välkommen till Bibblerians babybokcirkel för bebisar och deras vuxna.",
-      "arrangor": "Hässelby gårds bibliotek",
-      "plats": "Hässelby gårds bibliotek",
-      "stadsdel": null,
-      "lat": 59.36763,
-      "lon": 17.84372,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "10:00",
-      "sluttid": "10:30",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 0,
-        "till": 1,
-        "kalla": "månadsålder i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Bokcirkel",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_hemsidan_babybabbel_392482455b.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/babybabbel-57",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-etc4yejwdb2joquzqzb01abt",
-      "titel": "Hösthäng på öppna förskolan kulan",
-      "beskrivning": "Välkommen på aktiviteter med Skärholmens bibliotek på öppna förskolan kulan i höst. \nAdress: Frösätrabacken 50. \nVi läser böcker, rim och ramsar och sjunger tillsammans.\nNi kommer också få veta mer om småbarns språkutveckling, få boktips och lära er några tecken som stöd (TAKK). Drop-in.",
-      "arrangor": "Skärholmens bibliotek",
-      "plats": "Frösätrabacken 50.",
-      "stadsdel": null,
-      "lat": 59.276,
-      "lon": 17.90601,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "10:00",
-      "sluttid": "11:00",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 0,
-        "till": 5,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": "Rim och ramsor",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webben_evenemang_Skaerholmens_bibliotek_barn_och_ungdom_2026_09_04_T183301_315_6400b5178e.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/hosthang-pa-oppna-forskolan-kulan-2",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-o7v4554twyguw9mnsh44d86j",
-      "titel": "Pekboksklubb på Stadsbiblioteket Spelbomskan",
-      "beskrivning": "Välkommen med ditt barn 0-3 år! Tillsammans upptäcker vi böckernas värld!\nKom och ha kul med oss. På Pekboksklubben leker vi fram språkutvecklingen genom att läsa enkla, roliga\nsmåbarnsböcker. Vi ramsar och sjunger tillsammans. \nKl. 10.00-11.00.\nDrop in.",
-      "arrangor": "Stadsbiblioteket Spelbomskan",
-      "plats": "Stadsbiblioteket Spelbomskan",
-      "stadsdel": null,
-      "lat": 59.34327,
-      "lon": 18.05349,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "10:00",
-      "sluttid": "11:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 0,
-        "till": 3,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": "Bokpresentation",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_pekboksklubb_33a44104c4.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/pekboksklubb-pa-stadsbiblioteket-spelbomskan-55",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-baonaxz7zjpxhtfxl9qtbeyj",
-      "titel": "Babysång",
-      "beskrivning": "Vi sjunger och ramsar tillsammans.\nVälkomna!",
-      "arrangor": "Vällingby bibliotek",
-      "plats": "Vällingby bibliotek",
-      "stadsdel": null,
-      "lat": 59.36245,
-      "lon": 17.8705,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "10:30",
-      "sluttid": "11:00",
-      "aterkommande": true,
-      "kraverBokning": true,
-      "alder": {
-        "fran": 0,
-        "till": 1,
-        "kalla": "månadsålder i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sångstund",
-      "underkategori": "Rim och ramsor",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babysang_hemsida_hoesten_2026_c1055661c7.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/babysang-188",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-mh71hqndk4mv2l86z34wspwh",
-      "titel": "Radio Trattofon",
-      "beskrivning": "Cirkus Trattofon rattar in en halsbrytande humorföreställning på sin tecknade radio. Men radion själv är inte med på noterna. Ett enkelt shownummer urartar i tekniskt haveri, kanal efter kanal ställs in med oväntade vändningar. De två figurerna får snubbla sig fram i en värld av dans, akrobatik, ljudeffekter och tecknad rekvisita. Fysisk komedi för hela familjen! Föreställningen innehåller publikinteraktion och efteråt får barnen vara med och dansa. Föreställningen är utan tal och kan förstås av alla. Antalet barnvagnsparkeringar är begränsat, undvik gärna att ta med barnvagn om möjligt.",
-      "arrangor": "Farsta bibliotek",
-      "plats": "Farsta bibliotek",
-      "stadsdel": null,
-      "lat": 59.24254,
-      "lon": 18.09001,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "10:45",
-      "sluttid": "11:15",
-      "aterkommande": false,
-      "kraverBokning": true,
-      "alder": {
-        "fran": 3,
-        "till": 6,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Teater",
-      "underkategori": "Övrigt",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Trattofon_a2357694c4.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/trattofon-2",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-iuddg4waix8lh9dspnddh43n",
-      "titel": "Sångstund för 0-2 år",
-      "beskrivning": "Sångstund för 0-2 år! Vi sjunger och ramsar ihop med små barn och deras föräldrar eller andra stora. En bibliotekarie leder sång, ramsa och tipsar om några småbarnsböcker att läsa hemma. Vi avslutar med såpbubblor. Ingen föranmälan. Varmt välkomna!",
-      "arrangor": "Högdalens bibliotek",
-      "plats": "Högdalens bibliotek",
-      "stadsdel": null,
-      "lat": 59.26346,
-      "lon": 18.04257,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "11:00",
-      "sluttid": "11:45",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 0,
-        "till": 2,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sångstund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Sang_och_saga_0_2_ar_42414bdb97.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/sangstund-for-0-2-ar-5",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-adt8jigmva1acj5mc63avmth",
-      "titel": "Bibliotekariernas luciatåg",
-      "beskrivning": "Välkommen till bibliotekariens luciatåg på Hornstulls bibliotek. Förutom sång så bjuder vi även på julmust och pepparkakor för alla åldrar. Drop in.",
-      "arrangor": "Hornstulls bibliotek",
-      "plats": "Hornstulls bibliotek",
-      "stadsdel": null,
-      "lat": 59.31598,
-      "lon": 18.03507,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "14:00",
-      "sluttid": "14:30",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Musik",
-      "underkategori": "Sångstund",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_lucia_2023_0e96611875.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/bibliotekariernas-luciatag-2",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-h758e49mn0sy2kcjihj5yg03",
-      "titel": "Läs för Bruno!",
-      "beskrivning": "Vill du ha en fyrbent kompis som sällskap när du läser? Nu har du chansen! Läshunden Bruno besöker Kungsholmens bibliotek Internationella biblioteket tillsammans med sin ägare. Ett barn får läsa högt eller berätta om en bok i cirka 10 minuter, sedan finns det möjlighet att klappa eller umgås med Bruno i cirka 5 minuter. Lässtunden sker i bibliotekets ateljé. Bokningen till lässtunden ska göras av en vuxen som har möjlighet att närvara under lässtunden. För barn 6-12 år.",
-      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
-      "plats": "Kungsholmens bibliotek Internationella biblioteket",
-      "stadsdel": null,
-      "lat": 59.33288,
-      "lon": 18.03129,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "14:00",
-      "sluttid": "14:20",
-      "aterkommande": false,
-      "kraverBokning": true,
-      "alder": {
-        "fran": 6,
-        "till": 12,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Övrigt",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Omslagsbild_foer_laeshund_Bruno_8ca1bb80e6.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/las-for-bruno-7",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-j7o028gk2czi86vo5qw9xlkm",
-      "titel": "Läs för Bruno!",
-      "beskrivning": "Vill du ha en fyrbent kompis som sällskap när du läser? Nu har du chansen! Läshunden Bruno besöker Kungsholmens bibliotek Internationella biblioteket tillsammans med sin ägare. Ett barn får läsa högt eller berätta om en bok i cirka 10 minuter, sedan finns det möjlighet att klappa eller umgås med Bruno i cirka 5 minuter. Lässtunden sker i bibliotekets ateljé. Bokningen till lässtunden ska göras av en vuxen som har möjlighet att närvara under lässtunden. För barn 6-12 år.",
-      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
-      "plats": "Kungsholmens bibliotek Internationella biblioteket",
-      "stadsdel": null,
-      "lat": 59.33288,
-      "lon": 18.03129,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "14:30",
-      "sluttid": "14:50",
-      "aterkommande": false,
-      "kraverBokning": true,
-      "alder": {
-        "fran": 6,
-        "till": 12,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Övrigt",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Omslagsbild_foer_laeshund_Bruno_8ca1bb80e6.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/las-for-bruno-8",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-gh57o7kxqfzctaf71apopzwr",
-      "titel": "Bokhäng på fredag",
-      "beskrivning": "Kom och läs en stund!\nKom och ge boktips eller få boktips! \n\nVi bokhänger, läser och fikar tillsammans.\n\nIngen anmälan behövs, drop in.",
-      "arrangor": "Sköndals bibliotek",
-      "plats": "Sköndals bibliotek",
-      "stadsdel": null,
-      "lat": 59.25566,
-      "lon": 18.11468,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "15:00",
-      "sluttid": "16:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 7,
-        "till": 12,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Bokklubb",
-      "underkategori": "Bokpresentation",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bokhaeng_pa_fredag_hemsidan_d4d2e1d8de.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/bokhang-pa-fredag-2",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-jkn5ewjuvzgnzdo0apyvbgky",
-      "titel": "Fredagsmys",
-      "beskrivning": "Fredagsmys på biblioteket för dig som går på lågstadiet. Kom och lyssna på en bok, fika och pyssla lite!",
-      "arrangor": "Rinkeby bibliotek",
-      "plats": "Rinkeby bibliotek",
-      "stadsdel": null,
-      "lat": 59.38875,
-      "lon": 17.92707,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "15:00",
-      "sluttid": "16:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 7,
-        "till": 9,
-        "kalla": "skolstadium i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Bokklubb",
-      "underkategori": "Skaparverkstad",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjefredagar_1_818ecce31c.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/fredagsmys-20",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-slobn8g2asglc2y9o3qgvfxv",
-      "titel": "Helgpyssel",
-      "beskrivning": "Fredagar och lördagar är bibliotekets aktivitetsrum\nöppet för pyssel. \nAlla åldrar är välkomna men yngre barn behöver ha sällskap av en vuxen.",
-      "arrangor": "Stadsbiblioteket Spelbomskan",
-      "plats": "Stadsbiblioteket Spelbomskan",
-      "stadsdel": null,
-      "lat": 59.34327,
-      "lon": 18.05349,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "15:00",
-      "sluttid": "17:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_pyssel_d0d2294e63.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/helgpyssel-60",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-a40dy1mirl6kf81ty8xm2j4c",
-      "titel": "Läs för Bruno!",
-      "beskrivning": "Vill du ha en fyrbent kompis som sällskap när du läser? Nu har du chansen! Läshunden Bruno besöker Kungsholmens bibliotek Internationella biblioteket tillsammans med sin ägare. Ett barn får läsa högt eller berätta om en bok i cirka 10 minuter, sedan finns det möjlighet att klappa eller umgås med Bruno i cirka 5 minuter. Lässtunden sker i bibliotekets ateljé. Bokningen till lässtunden ska göras av en vuxen som har möjlighet att närvara under lässtunden. För barn 6-12 år.",
-      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
-      "plats": "Kungsholmens bibliotek Internationella biblioteket",
-      "stadsdel": null,
-      "lat": 59.33288,
-      "lon": 18.03129,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "15:20",
-      "sluttid": "15:40",
-      "aterkommande": false,
-      "kraverBokning": true,
-      "alder": {
-        "fran": 6,
-        "till": 12,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Övrigt",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Omslagsbild_foer_laeshund_Bruno_8ca1bb80e6.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/las-for-bruno-9",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-q6x5thj2rtaxeq308htzulyu",
-      "titel": "Adventsläsning och lucköppning",
-      "beskrivning": "Kom och lyssna på Glitterkalendern – en julsaga och öppna dagens kalenderlucka!",
-      "arrangor": "Farsta bibliotek",
-      "plats": "Farsta bibliotek",
-      "stadsdel": null,
-      "lat": 59.24254,
-      "lon": 18.09001,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "15:30",
-      "sluttid": "15:45",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Adventslaesning_Bild_till_webben_4fa8b83ed6.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/adventslasning-och-luckoppning-38",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-qexxw7g2yqdmee8siuj5rst0",
-      "titel": "Familjehäng på Skärholmens bibliotek",
-      "beskrivning": "Välkommen på familjehäng på Skärholmens bibliotek!På utvalda fredagar bjuder vi på olika aktiviteter med högläsning, skapande, spel och häng.\nPassar barn i alla åldrar tillsammans med sina vuxna.\nDrop in!",
-      "arrangor": "Skärholmens bibliotek",
-      "plats": "Skärholmens bibliotek",
-      "stadsdel": null,
-      "lat": 59.276,
-      "lon": 17.90601,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "15:30",
-      "sluttid": "16:30",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": "Skaparverkstad",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webben_evenemang_Skaerholmens_bibliotek_barn_och_ungdom_2026_08_27_T155446_643_f66a12532f.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/familjehang-pa-skarholmens-bibliotek-6",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-ct9umhw5f62bwy21g04j6cib",
-      "titel": "Läs för Bruno!",
-      "beskrivning": "Vill du ha en fyrbent kompis som sällskap när du läser? Nu har du chansen! Läshunden Bruno besöker Kungsholmens bibliotek Internationella biblioteket tillsammans med sin ägare. Ett barn får läsa högt eller berätta om en bok i cirka 10 minuter, sedan finns det möjlighet att klappa eller umgås med Bruno i cirka 5 minuter. Lässtunden sker i bibliotekets ateljé. Bokningen till lässtunden ska göras av en vuxen som har möjlighet att närvara under lässtunden. För barn 6-12 år.",
-      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
-      "plats": "Kungsholmens bibliotek Internationella biblioteket",
-      "stadsdel": null,
-      "lat": 59.33288,
-      "lon": 18.03129,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "15:50",
-      "sluttid": "16:10",
-      "aterkommande": false,
-      "kraverBokning": true,
-      "alder": {
-        "fran": 6,
-        "till": 12,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Övrigt",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Omslagsbild_foer_laeshund_Bruno_8ca1bb80e6.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/las-for-bruno-10",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-el7d3uacvd4189xiyyx6clqs",
-      "titel": "Familjefredag",
-      "beskrivning": "Varje vecka bjuder vi in till Familjefredag med aktiviteter för familjer med barn 0-5 år. Vi erbjuder en varierad mix av sagostunder, filmvisning, boktips och annat roligt, med ett nytt tema varje vecka. Välkomna!",
-      "arrangor": "Tensta bibliotek",
-      "plats": "Tensta bibliotek",
-      "stadsdel": null,
-      "lat": 59.39541,
-      "lon": 17.8978,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "16:00",
-      "sluttid": "16:45",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 0,
-        "till": 5,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": "Teater",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_56_5dbcf17bec.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/familjefredag-32",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-vgyc3gy1zautels6dc7jlstf",
-      "titel": "Fredagsmys för familjer",
-      "beskrivning": "Välkommen på en mysig sagostund! Sagostunden passar barn i åldern 2-6 år men yngre och äldre syskon är också välkomna!",
-      "arrangor": "Norra Djurgårdsstadens bibliotek",
-      "plats": "Norra Djurgårdsstadens bibliotek",
-      "stadsdel": null,
-      "lat": 59.35956,
-      "lon": 18.09508,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "16:00",
-      "sluttid": "16:30",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 2,
-        "till": 6,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Nds_Mandagsmys_3_6_ar_76cf61aeab.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/fredagsmys-for-familjer-7",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-xznr9j6w95hdnivnaa89d8ld",
-      "titel": "Vinterhäng efter förskolan",
-      "beskrivning": "Kom, mys och lyssna på musik efter förskolan! Fika finns att köpa i cafét. 16.30 börjar en vintrig barnkonsert. Elever och pedagoger från Kulturskolan spelar vintriga visor på piano! För barn från 2 år och uppåt.",
-      "arrangor": "Farsta bibliotek",
-      "plats": "Farsta bibliotek",
-      "stadsdel": null,
-      "lat": 59.24254,
-      "lon": 18.09001,
-      "datum": "2026-12-11",
-      "slutdatum": "2026-12-11",
-      "starttid": "16:30",
-      "sluttid": "16:45",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 2,
-        "till": null,
-        "kalla": "undre gräns i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Musik",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Vinterhaeng_Hemsidebilder_2026_17_89da43b362.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/vinterhang-efter-forskolan-4",
-      "kalla": "Stockholms stadsbibliotek"
-    },
     {
       "id": "bib-al1xexq575b87udt4k669i6b",
       "titel": "Helgpyssel",
@@ -1409,6 +789,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-wzhawhppipo6ky9hpr6nfufd",
+      "titel": "Julpyssel för barn 7-12 år",
+      "beskrivning": "Vi skapar girlanger i granna färger och strutar att hänga i granen.",
+      "arrangor": "Alviks bibliotek",
+      "plats": "Alviks bibliotek",
+      "stadsdel": null,
+      "lat": null,
+      "lon": null,
+      "datum": "2026-12-14",
+      "slutdatum": "2026-12-14",
+      "starttid": "15:00",
+      "sluttid": "18:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_girlang_3_jpg3_b2d99e29dc.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/julpyssel-for-barn-7-12-ar-2",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-zqgtzfdmqr7ykpy5icpc66nw",
       "titel": "Bokklubb för 7-9-åringar",
       "beskrivning": "Gillar du böcker?\nGillar du fika? \nÄr du 7-9 år? Perfekt! Kom och var med på bokklubb! \n\nVi träffas på barnavdelningen måndag 14 december klockan 15.30-16.30.\n\nTexten uppdateras med vad vi läser till träffen när deltagarna har valt på träffen innan. Boken finns att låna på Tranströmerbibliotekets barnavdelning. Läs själv eller med en förälder. Glöm inte att anmäla dig!\nPs. På träffen pratar du så mycket eller så lite du vill. Huvudsaken är att vi har kul tillsammans! Biblioteket bjuder på fika.",
@@ -2150,6 +1561,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_bebis_a06b0ed87e.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/rimma-ramsa-lasa-9",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-bgiy9aisohritc387byfresm",
+      "titel": "Julpyssel för barn 7-12 år",
+      "beskrivning": "Vi skapar girlanger i granna färger och strutar att hänga i granen.",
+      "arrangor": "Alviks bibliotek",
+      "plats": "Alviks bibliotek",
+      "stadsdel": null,
+      "lat": null,
+      "lon": null,
+      "datum": "2026-12-16",
+      "slutdatum": "2026-12-16",
+      "starttid": "13:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_girlang_3_jpg3_b2d99e29dc.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/julpyssel-for-barn-7-12-ar-3",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -3734,6 +3176,99 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-vb1c5y0iocomql5zh36zjra7",
+      "titel": "Högläsning!",
+      "beskrivning": "Varje dag under jullovet klockan 13 läser vi en vintrig saga!",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2026-12-21",
+      "slutdatum": "2027-01-09",
+      "starttid": "00:00",
+      "sluttid": "00:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Jullov_Bredaeng_6_b3b96ce5f4.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-112",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-bkw53pxn6q16wxmyuqwvjhn1",
+      "titel": "Vinterfrågesport!",
+      "beskrivning": "Hur mycket kan du om vintern, jul och nyår? Testa dina kunskaper i vår frågesport och få chans att vinna en liten gåva! Frågesporten pågår under hela jullovet.",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2026-12-21",
+      "slutdatum": "2027-01-10",
+      "starttid": "00:00",
+      "sluttid": "00:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Frågesport",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Jullov_Bredaeng_3_de412062ad.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/vinterfragesport-2",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-iduf3qs4w3v949hceaynlfhb",
+      "titel": "Vinterjakt!",
+      "beskrivning": "Kan du hitta alla vinterbilder som finns gömda i biblioteket? Delta i bibliotekets vinterjakt och få chans att vinna en liten gåva! Tävlingen pågår under hela jullovet.",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2026-12-21",
+      "slutdatum": "2027-01-10",
+      "starttid": "00:00",
+      "sluttid": "00:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Frågesport",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Jullov_Bredaeng_2_a7d910e6a4.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/vinterjakt-2",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-l80rwwibk7gnmalw07ty595a",
       "titel": "Julpyssla pepparkakshus",
       "beskrivning": "Välkommen in i värmen och julpyssla på Björkhagens bibliotek. Under några dagar före jul plockar vi fram vårt pysselbord, där du kan tillverka dina egna pepparkakshus i papper. Ta med hela familjen. Drop-in, ingen föranmälan.",
@@ -3796,6 +3331,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-lqslfisy8g2319j9u6vr5r1y",
+      "titel": "Levande sagor på Biblioteket Play",
+      "beskrivning": "Välkomna att se och lyssna till Levande sagor, upplästa av våra bibliotekarier inom Stockholms stadsbibliotek, på vår stora bildskärm i ateljéen. Berättelsen får liv genom rörliga illustrationer och stämningsfull uppläsning. Biblioteket Play finns på plats och presenterar sagorna och pysslar! Biblioteket bjuder på snacks. Passar barn mellan ca 3-7 år.",
+      "arrangor": "Gubbängens bibliotek",
+      "plats": "Gubbängens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26232,
+      "lon": 18.08416,
+      "datum": "2026-12-21",
+      "slutdatum": "2026-12-21",
+      "starttid": "14:00",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 3,
+        "till": 7,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Biblioteket Play",
+      "underkategori": "Sagostund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Levande_sagor_0d164a8b9d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/levande-sagor-pa-biblioteket-play-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-gu70m15h6l1e5i7mpjcjn3gy",
       "titel": "Vinterverkstad: återbruk & glitter!",
       "beskrivning": "Varmt välkommen in i vår kreativa ateljé där vi ger gammalt material nytt liv. Tillsammans utforskar vi vinterns magi med hjälp av återbruk och glitter. Bara fantasin sätter dina gränser. Från 6 år. Drop in. Ta gärna med en tom glasburk med lock och en minifigur!",
@@ -3855,6 +3421,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbkalender_ideer_15_ccd606a5d2.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/vinterverkstad-skapa-julpapper-julkort-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-mhqf8ab18lynu67v49ea3mbl",
+      "titel": "Skapa pärlplattor",
+      "beskrivning": "Kom och pyssla pärlplattor under jullovet! Kanske blir det en snöflinga, tomte, ett paket eller något helt annat. Drop-in, för barn i alla åldrar.",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2026-12-21",
+      "slutdatum": "2026-12-21",
+      "starttid": "14:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Jullov_1_026edf9832.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/parlplattor-2",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -3979,6 +3576,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_kategori_sangstund_0def6e199f.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sangstund-med-babblarna-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-x6058k50oc5ea5liwrq5nvsj",
+      "titel": "Dekorera pepparkakor i kartong",
+      "beskrivning": "Vi målar och dekorerar pepparkakor gjorda av kartong! Drop-in, för barn i alla åldrar.",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2026-12-22",
+      "slutdatum": "2026-12-22",
+      "starttid": "14:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Jullov_Bredaeng_7_08a6a66ac8.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/dekorera-pappers-pepparkakor-1",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -4168,6 +3796,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-jzk8f7zav6rmxcx6rjzqgzyo",
+      "titel": "Fläta pappershjärtan",
+      "beskrivning": "Vi pysslar flätade pappershjärtan i olika färger! Drop-in, för barn i alla åldrar.",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2026-12-23",
+      "slutdatum": "2026-12-23",
+      "starttid": "14:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Jullov_c5e2558742.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/flata-pappershjartan-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-auj55119y2ljzd405ww2jh9p",
       "titel": "Adventsläsning och lucköppning",
       "beskrivning": "Kom och lyssna på Glitterkalendern – en julsaga och öppna dagens kalenderlucka!",
@@ -4261,6 +3920,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-q53espw7m05evr3ecftp6akf",
+      "titel": "Nyårspyssel i ateljén",
+      "beskrivning": "Kom och fira in det nya året med biblioteket! Vi gör nyårshattar och girlanger i ateljén. Allt material finns på plats. Passar alla barn. Drop-in.",
+      "arrangor": "Gubbängens bibliotek",
+      "plats": "Gubbängens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26232,
+      "lon": 18.08416,
+      "datum": "2026-12-28",
+      "slutdatum": "2026-12-28",
+      "starttid": "14:00",
+      "sluttid": "16:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Jul_och_nyarspyssel_f47cf9f53e.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/nyarspyssel-i-ateljen-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-ae6rcvpifszt6sngwy639nca",
+      "titel": "Skapa pärlplattor",
+      "beskrivning": "Kom och pyssla pärlplattor under jullovet! Kanske blir det en snöflinga, tomte, ett paket eller något helt annat. Drop-in, för barn i alla åldrar.",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2026-12-28",
+      "slutdatum": "2026-12-28",
+      "starttid": "14:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Jullov_1_026edf9832.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/parlplattor-3",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-uupn6zrxhevdpimevfhtbbi4",
       "titel": "Vinterverkstad: Önsketräd!",
       "beskrivning": "Vad hoppas du på inför det nya året? Kom och hjälp oss att få bibliotekets önsketräd att blomma! I ateljén skapar vi vackra kort och dekorationer där du får skriva eller rita dina drömmar, önskningar och mål inför 2027, och hänger sedan upp dem i trädet tillsammans med andra. För alla barn och unga. Drop-in.",
@@ -4320,6 +4041,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Husby_Nyarspyssel_och_paerlor_894d0c68f3.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/onskefonstret-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-k3uhyt4hfe4voi5b1n0gvsc3",
+      "titel": "Dekorera pepparkakor i kartong",
+      "beskrivning": "Vi målar och dekorerar pepparkakor gjorda av kartong! Drop-in, för barn i alla åldrar.",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2026-12-29",
+      "slutdatum": "2026-12-29",
+      "starttid": "14:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Jullov_Bredaeng_7_08a6a66ac8.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/dekorera-pappers-pepparkakor-2",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -4413,6 +4165,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Husby_Nyarspyssel_och_paerlor_894d0c68f3.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/onskefonstret-2",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-hc487stj9s9pe8dz93gezlps",
+      "titel": "Fläta pappershjärtan",
+      "beskrivning": "Vi pysslar flätade pappershjärtan i olika färger! Drop-in, för barn i alla åldrar.",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2026-12-30",
+      "slutdatum": "2026-12-30",
+      "starttid": "14:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Jullov_c5e2558742.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/flata-pappershjartan-2",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -4726,6 +4509,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-lf65du5s302f9ltq4edt5owd",
+      "titel": "Skapa pärlplattor",
+      "beskrivning": "Kom och pyssla pärlplattor under jullovet! Kanske blir det en snöflinga, tomte, ett paket eller något helt annat. Drop-in, för barn i alla åldrar.",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-01-04",
+      "slutdatum": "2027-01-04",
+      "starttid": "14:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Jullov_1_026edf9832.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/parlplattor-4",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-yg23kyagdxijpojsprp27blf",
       "titel": "Böcker, bollar & pingisrace",
       "beskrivning": "Kickstarta det nya året med både fart och fantasi! Vi ställer fram pingisbordet i sagorummet för spontana matcher, trix och turneringar, varvat med spännande boktips för dig som vill hitta årets första läsäventyr. Ta med en kompis eller utmana någon på plats! Från 6 år. Drop in hela dagen i sagorummet.",
@@ -4785,6 +4599,37 @@
       "underkategori": "Funktionsnedsättning",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Skapandematerial_30668797f6.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/taktil-workshop-las-skapa-kann-3",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-omx6pwl1fb3qellf5bc8keue",
+      "titel": "Dekorera pepparkakor i kartong",
+      "beskrivning": "Vi målar och dekorerar pepparkakor gjorda av kartong! Drop-in, för barn i alla åldrar.",
+      "arrangor": "Bredängs bibliotek",
+      "plats": "Bredängs bibliotek",
+      "stadsdel": null,
+      "lat": 59.29464,
+      "lon": 17.934,
+      "datum": "2027-01-05",
+      "slutdatum": "2027-01-05",
+      "starttid": "14:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Jullov_Bredaeng_7_08a6a66ac8.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/dekorera-pappers-pepparkakor-3",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -5253,6 +5098,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ws4smalnx12z82hefefuarq5",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-01-14",
+      "slutdatum": "2027-01-14",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-gw0cohdaix560iqzlf1wlefn",
       "titel": "Familjehelg",
       "beskrivning": "Varje lördag och söndag klockan 11 och 15 dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Det kan bli allt från sagostund, pyssel eller kanske ett spel. Ingen föranmälan behövs.",
@@ -5467,6 +5343,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-46",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-lbhiiccutm3rbaz3yl0uixox",
+      "titel": "Mandarin för barn",
+      "beskrivning": "Kreativa sagostunder på mandarin i bilderböckernas magiska och färgglada värld! Genom kalligrafi och hantverk tar vi med oss världen från böckerna till verkligheten. Obs! Vänder sig till dig som redan kan lite mandarin. 让我们一起走进色彩斑斓的绘本世界，聆听有趣的故事，一起做手工，体验惊喜连连的冒险之旅，把故事带到现实中吧！",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-01-17",
+      "slutdatum": "2027-01-17",
+      "starttid": "13:30",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 2,
+        "till": 7,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Webben_Oe_ST_HT_2025_a57813829a.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mandarin-for-barn-53",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -5839,6 +5746,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-161",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-s81lalagclciu02xcmf5sh5l",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-01-21",
+      "slutdatum": "2027-01-21",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-2",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -6307,6 +6245,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-tne016xn9teu6pkkxe81xhkl",
+      "titel": "Mama Village: Creative Time for Moms & Babies",
+      "beskrivning": "New to motherhood, new to Stockholm, or simply looking for company on a weekday? Join Mama Village for a gentle hour of creativity and conversation. We set out simple materials (paper, colored pencils, watercolors and stickers), and you make whatever you like. A postcard, a doodle or a small collage all work, and so does just chatting while your hands are busy. Nothing needs to be finished, and nobody is judging. It is a way to relax, meet other moms and enjoy a creative moment.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-01-27",
+      "slutdatum": "2027-01-27",
+      "starttid": "10:30",
+      "sluttid": "12:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 12,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Namnloes_design_4_f6bac3650e.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mama-village-creative-time-for-moms-babies-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-sw5o9g7uex92uodmaw2rrkp2",
       "titel": "Babyträffar på bibblan",
       "beskrivning": "Babyträffar för dig 0-2 år med medföljande vuxen. \nScrolla ner för att se vårens datum.",
@@ -6459,6 +6428,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-162",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-mknzi9s5viso8z0ycgxrxp7v",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-01-28",
+      "slutdatum": "2027-01-28",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-3",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7113,6 +7113,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-zyykk7vixkpi9mf12fu9usji",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-02-04",
+      "slutdatum": "2027-02-04",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-4",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-qfrfwtkmx6p5b5sgpbyjr883",
       "titel": "Läxhjälp",
       "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
@@ -7265,6 +7296,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-49",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-jtzp831hg76ru8ctnmuj3kz3",
+      "titel": "Mandarin för barn",
+      "beskrivning": "Kreativa sagostunder på mandarin i bilderböckernas magiska och färgglada värld! Genom kalligrafi och hantverk tar vi med oss världen från böckerna till verkligheten. Obs! Vänder sig till dig som redan kan lite mandarin. 让我们一起走进色彩斑斓的绘本世界，聆听有趣的故事，一起做手工，体验惊喜连连的冒险之旅，把故事带到现实中吧！",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-02-07",
+      "slutdatum": "2027-02-07",
+      "starttid": "13:30",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 2,
+        "till": 7,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Webben_Oe_ST_HT_2025_a57813829a.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mandarin-for-barn-54",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7485,6 +7547,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-mqxqei94bqjnazbsfq3xcrij",
+      "titel": "Mama Village: Creative Time for Moms & Babies",
+      "beskrivning": "New to motherhood, new to Stockholm, or simply looking for company on a weekday? Join Mama Village for a gentle hour of creativity and conversation. We set out simple materials (paper, colored pencils, watercolors and stickers), and you make whatever you like. A postcard, a doodle or a small collage all work, and so does just chatting while your hands are busy. Nothing needs to be finished, and nobody is judging. It is a way to relax, meet other moms and enjoy a creative moment.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-02-10",
+      "slutdatum": "2027-02-10",
+      "starttid": "10:30",
+      "sluttid": "12:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 12,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Namnloes_design_4_f6bac3650e.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mama-village-creative-time-for-moms-babies-2",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-jfsbfilyyka14o46pbyiom3f",
       "titel": "Högläsning",
       "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
@@ -7606,6 +7699,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-164",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-hwkm49opl4hs1nztzv4uu7mk",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-02-11",
+      "slutdatum": "2027-02-11",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-5",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -8136,6 +8260,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-y1esaue5aki8xlavrv5b2ga8",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-02-18",
+      "slutdatum": "2027-02-18",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-6",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-kplt4o57xmoglqygm9e6yjdh",
       "titel": "Läxhjälp",
       "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
@@ -8350,6 +8505,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-51",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-m2ffjx9d9nqpmlced8w7yw5o",
+      "titel": "Mandarin för barn",
+      "beskrivning": "Kreativa sagostunder på mandarin i bilderböckernas magiska och färgglada värld! Genom kalligrafi och hantverk tar vi med oss världen från böckerna till verkligheten. Obs! Vänder sig till dig som redan kan lite mandarin. 让我们一起走进色彩斑斓的绘本世界，聆听有趣的故事，一起做手工，体验惊喜连连的冒险之旅，把故事带到现实中吧！",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-02-21",
+      "slutdatum": "2027-02-21",
+      "starttid": "13:30",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 2,
+        "till": 7,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Webben_Oe_ST_HT_2025_a57813829a.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mandarin-for-barn-55",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -8601,6 +8787,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ykiib73ieqqlihfmpytutfxm",
+      "titel": "Mama Village: Creative Time for Moms & Babies",
+      "beskrivning": "New to motherhood, new to Stockholm, or simply looking for company on a weekday? Join Mama Village for a gentle hour of creativity and conversation. We set out simple materials (paper, colored pencils, watercolors and stickers), and you make whatever you like. A postcard, a doodle or a small collage all work, and so does just chatting while your hands are busy. Nothing needs to be finished, and nobody is judging. It is a way to relax, meet other moms and enjoy a creative moment.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-02-24",
+      "slutdatum": "2027-02-24",
+      "starttid": "10:30",
+      "sluttid": "12:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 12,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Namnloes_design_4_f6bac3650e.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/mama-village-creative-time-for-moms-babies-3",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-tsbpwrnii4bw4noye3tc0y70",
       "titel": "Babyträffar på bibblan",
       "beskrivning": "Babyträffar för dig 0-2 år med medföljande vuxen. \nScrolla ner för att se vårens datum.",
@@ -8753,6 +8970,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-166",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-vnbr9no86y3pffxt1t9iuemx",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-02-25",
+      "slutdatum": "2027-02-25",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-7",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9221,6 +9469,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-sdl7pxr2gmv8gcnvd3sbmn36",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-03-04",
+      "slutdatum": "2027-03-04",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-8",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-vqfjptvvo6q27njvgixaei7z",
       "titel": "Extraöppet för familjer med NPF",
       "beskrivning": "Hornstulls bibliotek har extra öppet bara \nför familjer med NPF - neuropsykiatriska funktionsvariationer. Till exempel Autimsspektrumtillstånd, ADHD, ADD, och liknande tankespektra. (dvs Att ta in flera skilda infallsvinklar i stället för att låsa sig vid en enda idé.) Välkomna mellan klockan 10.00 – 11.30 lördagen 23/1, 13/2, 6/3, 17/4 & 8/5.\n\nALLTID SAGOSTUND VID SCENEN KL. 10.15 (För den som vill)",
@@ -9683,6 +9962,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-168",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-dfr3bxlmsk7i1uw6yixwx03z",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-03-11",
+      "slutdatum": "2027-03-11",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-9",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -10213,6 +10523,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-gb9xnpzcoapksromqk30zoxa",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-03-18",
+      "slutdatum": "2027-03-18",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-10",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-d6t5917mjsdkes8vncbjh06u",
       "titel": "Läxhjälp",
       "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
@@ -10740,6 +11081,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-p8akdn9fi5eozwrpbrqn8mgs",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-03-25",
+      "slutdatum": "2027-03-25",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-11",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-qya9d3w5u84jnytf3su5i7ha",
       "titel": "Läxhjälp",
       "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
@@ -11047,6 +11419,37 @@
       "underkategori": "Övrigt",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Hornstull_Legimus_1cd2a920d9.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/legimusregistering-12",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-gffzgkcq59esdf3bhdrjrohi",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-04-01",
+      "slutdatum": "2027-04-01",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-12",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11481,6 +11884,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-172",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-svbspqbbkxdxpgn9bla5qh8r",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-04-08",
+      "slutdatum": "2027-04-08",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-13",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11980,6 +12414,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-rc3v08otsgy1hkpws2gba3ex",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-04-15",
+      "slutdatum": "2027-04-15",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-14",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-i038fbvz72621am409czp0gr",
       "titel": "Läxhjälp",
       "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
@@ -12473,6 +12938,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-174",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-m7vyj0zflc6qj81grzhhbj5t",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-04-22",
+      "slutdatum": "2027-04-22",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-15",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -13034,6 +13530,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-uynburim1yuxd0m1p1udlqzn",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-04-29",
+      "slutdatum": "2027-04-29",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-16",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-b2mp4uy2pixx8u8sa7mm4kn8",
       "titel": "Läxhjälp",
       "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
@@ -13372,6 +13899,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Mattecentrum_9e30122654.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mattelaxhjalp-160",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-tbq938ra2a95lqxt74260l3t",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-05-06",
+      "slutdatum": "2027-05-06",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-17",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -13840,6 +14398,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-iid25fl4cu207x2s2d962i5h",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-05-13",
+      "slutdatum": "2027-05-13",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-18",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-caofhn4vcnu7z6ldh449qek0",
       "titel": "Läxhjälp",
       "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
@@ -14305,6 +14894,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-k4ys6zzacls28v93mtztxrtk",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-05-20",
+      "slutdatum": "2027-05-20",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-19",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-jtfgjsbemoggcgnpysqslgd5",
       "titel": "Läxhjälp",
       "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
@@ -14739,6 +15359,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-v7jarore6y3vd7q19du7tcyo",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-05-27",
+      "slutdatum": "2027-05-27",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-20",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ixc8qtrr4p51rymls1fecbhe",
       "titel": "Läxhjälp",
       "beskrivning": "Vill du ha hjälp med dina läxor? Kom och få hjälp av volontärer från Röda korset! Du kan få hjälp med alla ämnen upp till gymnasienivå. Alla är välkomna oavsett ålder eller vilken skola man går i.",
@@ -15049,6 +15700,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ymlolc7e4g4alxndclotw9fy",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-06-03",
+      "slutdatum": "2027-06-03",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-21",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ljymf2u9ju5nuphid2fag24b",
       "titel": "Extraöppet för familjer med NPF",
       "beskrivning": "Brommaplans bibliotek  har extraöppet för familjer med NPF (neuropsykiatriska funktionsnedsättningar) under utvalda lördagar på hösten och våren",
@@ -15356,6 +16038,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Bild_till_webben_600x1200_cbf7689c15.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-sommaravslutning-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-viagyosk58lb54knakw61hy8",
+      "titel": "After School 7-9 år",
+      "beskrivning": "Varje torsdag kl. 16 hela vårterminen med start 14 januari. Vi skapar i ateljén eller spelar brädspel och pratar böcker. Vi bjuder också på fika. Drop-in i ateljén för dig som är mellan 7-9 år! Välkommen!",
+      "arrangor": "Östermalms bibliotek, Fältöversten",
+      "plats": "Östermalms bibliotek, Fältöversten",
+      "stadsdel": null,
+      "lat": 59.34011,
+      "lon": 18.09168,
+      "datum": "2027-06-10",
+      "slutdatum": "2027-06-10",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": 9,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Brädspel",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_7_9_ar_28f80137b3.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-school-7-9-ar-22",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
