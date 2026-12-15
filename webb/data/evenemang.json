@@ -1,9 +1,9 @@
 {
-  "uppdaterad": "2026-12-14T20:19:25.997Z",
-  "antal": 542,
+  "uppdaterad": "2026-12-15T23:59:18.549Z",
+  "antal": 618,
   "kallor": {
     "Stockholms stadsbibliotek": {
-      "antal": 481,
+      "antal": 558,
       "fel": null
     },
     "kultur.stockholm": {
@@ -11,7 +11,7 @@
       "fel": null
     }
   },
-  "utan_koordinat": 2,
+  "utan_koordinat": 3,
   "evenemang": [
     {
       "id": "bib-k8hc8qkmlhmodajtxwbl4vpp",
@@ -42,316 +42,6 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_hvk_2_0245199dee.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/vintersalong-2026-1",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-vefommffmnhi8fvcdrztr8ze",
-      "titel": "Nötknäpparen - en julsaga för alla sinnen!",
-      "beskrivning": "Följ med på en magisk och sinnlig stund på biblioteket! Fritt tolkat efter E.T.A. Hoffmanns klassiska julsaga och till Pjotr Tjajkovskijs stämningsfulla musik. \n\nFör barn födda 2025, 1-2 år.",
-      "arrangor": "Vällingby bibliotek",
-      "plats": "Vällingby bibliotek",
-      "stadsdel": null,
-      "lat": 59.36245,
-      "lon": 17.8705,
-      "datum": "2026-12-15",
-      "slutdatum": "2026-12-15",
-      "starttid": "13:00",
-      "sluttid": "13:30",
-      "aterkommande": true,
-      "kraverBokning": true,
-      "alder": {
-        "fran": 1,
-        "till": 2,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Teater",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Noetknaepparen_1_2_webb_24becfc58a.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/notknapparen-en-julsaga-for-alla-sinnen-3",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-bgik2a1rry6cgjascnd9t5xa",
-      "titel": "Tisdagspyssel",
-      "beskrivning": "Varje tisdag är det skaparverkstad för alla barn. Välkommen att prova olika sorters pyssel och var med och bestäm vad vi ska göra nästa gång!",
-      "arrangor": "Vällingby bibliotek",
-      "plats": "Vällingby bibliotek",
-      "stadsdel": null,
-      "lat": 59.36245,
-      "lon": 17.8705,
-      "datum": "2026-12-15",
-      "slutdatum": "2026-12-15",
-      "starttid": "15:00",
-      "sluttid": "16:30",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Tisdagspyssel_35c8b824b5.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/tisdagspyssel-29",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-xto6wu6aqlds31o8hub1it13",
-      "titel": "Adventsläsning och lucköppning",
-      "beskrivning": "Kom och lyssna på Glitterkalendern – en julsaga och öppna dagens kalenderlucka!",
-      "arrangor": "Farsta bibliotek",
-      "plats": "Farsta bibliotek",
-      "stadsdel": null,
-      "lat": 59.24254,
-      "lon": 18.09001,
-      "datum": "2026-12-15",
-      "slutdatum": "2026-12-15",
-      "starttid": "15:30",
-      "sluttid": "15:45",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Adventslaesning_Bild_till_webben_4fa8b83ed6.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/adventslasning-och-luckoppning-42",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-n2yp80p0j9qaryu9xjyoiw8k",
-      "titel": "Syjunta på bibblan",
-      "beskrivning": "Välkommen till syjunta på Hagsätra bibliotek!\n\nTa med ditt eget handarbete och träffa andra som gillar att sy, sticka, virka, brodera eller pyssla med textil. Vi handarbetar tillsammans, inspirerar varandra, delar tips och umgås i en kreativ och avslappnad miljö.\n\nAlla åldrar och nivåer är välkomna – både nybörjare och vana handarbetare. Ta med eget material. Vi ordnar handarbetsböcker för inspiration och idéer.\n\nDrop-in, ingen föranmälan krävs.\n\nVarmt välkommen!",
-      "arrangor": "Hagsätra bibliotek",
-      "plats": "Hagsätra bibliotek",
-      "stadsdel": null,
-      "lat": 59.26191,
-      "lon": 18.01454,
-      "datum": "2026-12-15",
-      "slutdatum": "2026-12-15",
-      "starttid": "15:30",
-      "sluttid": "16:30",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_syjunta_HT_26_fab782f051.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/syjunta-pa-bibblan-7",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-vs1qdykppmhkj7xujuob3sx0",
-      "titel": "Författarträff: Emi Guner",
-      "beskrivning": "Den här terminen har vi i Bästa Biblioteksklubben läst Emi Guners fantastiska bokserie Allas vän. Nu har vi den stora glädjen att välkomna Emi till oss för ett spännande författarsamtal!\nVi kommer att dyka ner i hennes böcker och prata extra mycket om den underbara karaktären Paula Persson Peroni. Det blir en alldeles särskild stund eftersom det är klubbens egna barn som ställer frågorna!\nAlla är varmt välkomna – både stora och små läsare, oavsett om du är med i BBK eller inte! Varmt välkomna!",
-      "arrangor": "Rinkeby bibliotek",
-      "plats": "Rinkeby bibliotek",
-      "stadsdel": null,
-      "lat": 59.38875,
-      "lon": 17.92707,
-      "datum": "2026-12-15",
-      "slutdatum": "2026-12-15",
-      "starttid": "15:30",
-      "sluttid": "16:30",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Författarträff",
-      "underkategori": "Bokklubb",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Emi_Guner_Rinkeby_05ad7f6a86.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/forfattartraff-emi-guner-1",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-x97c2zfoqcdowp5b45zduhge",
-      "titel": "Kreativ timme för 3-6 år",
-      "beskrivning": "Vi bygger, skapar och utforskar i bibliotekets ateljé och filmrum. Ingen föranmälan.\n\nPlatsantalet är begränsat till 10 barn.",
-      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
-      "plats": "Kungsholmens bibliotek Internationella biblioteket",
-      "stadsdel": null,
-      "lat": 59.33288,
-      "lon": 18.03129,
-      "datum": "2026-12-15",
-      "slutdatum": "2026-12-15",
-      "starttid": "16:00",
-      "sluttid": "17:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": 6,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Kreativa_timmen_7241c048fb.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-timme-for-3-6-ar-19",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-r87jz9cxzfr9okg2b3b6lg00",
-      "titel": "Läxhjälp på Hässelby villastads bibliotek",
-      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Går du på låg, mellan eller högstadiet, eller gymnasiet? Hos oss kan du få hjälp i alla ämnen för alla stadier, ta med dina läxor och kom och träffa våra duktiga volontärer!",
-      "arrangor": "Hässelby villastads bibliotek",
-      "plats": "Hässelby villastads bibliotek",
-      "stadsdel": null,
-      "lat": 59.37985,
-      "lon": 17.81748,
-      "datum": "2026-12-15",
-      "slutdatum": "2026-12-15",
-      "starttid": "16:00",
-      "sluttid": "18:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 7,
-        "till": null,
-        "kalla": "skolstadium i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1505d3c579.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-pa-hasselby-villastads-bibliotek-104",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-w213fyvn56nmdxaj77rs4ymj",
-      "titel": "Kreativ eftermiddag!",
-      "beskrivning": "Varmt välkommen till Kreativ eftermiddag där vi utforskar olika uttryckssätt med inspiration från bilderböcker och konst. I ateljén utforskar vi olika material och tekniker! Varierande innehåll från vecka till vecka. För åldern 3-6 år. Vi ses varannan vecka i ateljén med start 8/9. Drop-in!",
-      "arrangor": "Östermalms bibliotek, Fältöversten",
-      "plats": "Östermalms bibliotek, Fältöversten",
-      "stadsdel": null,
-      "lat": 59.34011,
-      "lon": 18.09168,
-      "datum": "2026-12-15",
-      "slutdatum": "2026-12-15",
-      "starttid": "16:00",
-      "sluttid": "16:45",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": 6,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": "Sagostund",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-29",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-g77u2jysonviflog9dy8ig15",
-      "titel": "Räknestuga med Mattecentrum",
-      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
-      "arrangor": "Farsta bibliotek",
-      "plats": "Farsta bibliotek",
-      "stadsdel": null,
-      "lat": 59.24254,
-      "lon": 18.09001,
-      "datum": "2026-12-15",
-      "slutdatum": "2026-12-15",
-      "starttid": "16:00",
-      "sluttid": "18:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-152",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-dbikhit02uxmbj00euxyxjkw",
-      "titel": "Läxhjälp",
-      "beskrivning": "Välkommen på vår läxhjälp med engagerade volontärer från Röda Korset! Aktiviteten är för dig som studerar på grundskolan, gymnasiet, komvux och SFI. Ingen föranmälan behövs, det är bara att komma.",
-      "arrangor": "Vällingby bibliotek",
-      "plats": "Vällingby bibliotek",
-      "stadsdel": null,
-      "lat": 59.36245,
-      "lon": 17.8705,
-      "datum": "2026-12-15",
-      "slutdatum": "2026-12-15",
-      "starttid": "17:00",
-      "sluttid": "19:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Läxhjälp",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_kategori_laxhjalp_1_5188623be6.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1295",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -879,37 +569,6 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Noetknaepparen_1_2_webb_24becfc58a.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/notknapparen-en-julsaga-for-alla-sinnen-5",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-o0x9pxjib4dfqepzarjburv0",
-      "titel": "Babyhäng",
-      "beskrivning": "Välkommen på babyhäng för alla föräldrar \noch barn i åldern 3 till 2 år.\nUnder träffarna bjuder vi på roliga aktiviteter: \nHögläsning & sångstund\nSkapande & dramatik.\nSpråkutveckling och boktips. Vi pratar om barns språk och recenserar böcker tillsammans.\n\nBiblioteket bjuder på fika.\nAnmälan till: linnea.cedergren@stockholm.se",
-      "arrangor": "Skärholmens bibliotek",
-      "plats": "Skärholmens bibliotek",
-      "stadsdel": null,
-      "lat": 59.276,
-      "lon": 17.90601,
-      "datum": "2026-12-17",
-      "slutdatum": "2026-12-17",
-      "starttid": "13:00",
-      "sluttid": "14:00",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 0,
-        "till": 1,
-        "kalla": "månadsålder i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": "Rim och ramsor",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webben_evenemang_Skaerholmens_bibliotek_barn_och_ungdom_2026_09_04_T181417_087_da2585b01b.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/babyhang-59",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -1719,6 +1378,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-t5nsp17yr0g5i1s3jm9ky92b",
+      "titel": "Familjelördag - Julpyssel",
+      "beskrivning": "Kom och julpyssla på Bibblerian!\nKanske en julklapp till dig eller någon du tycker om.\n\nVarmt välkomna!",
+      "arrangor": "Hässelby gårds bibliotek",
+      "plats": "Hässelby gårds bibliotek",
+      "stadsdel": null,
+      "lat": 59.36763,
+      "lon": 17.84372,
+      "datum": "2026-12-19",
+      "slutdatum": "2026-12-19",
+      "starttid": "11:00",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_2_f71b5d3aa0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-julpyssel-5",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "kul-historiedetektiverna-mysteriet-med-den-forsvunna-naktergalen",
       "titel": "Historiedetektiverna: Mysteriet med den försvunna näktergalen",
       "beskrivning": "En av världens vackraste röster är borta. Nu vill en tidsresande vaktmästare att vi ska lösa mysteriet och hitta rösten. Från 7 år.",
@@ -2184,6 +1874,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-olhaevybf0v494ml7pgrlsr8",
+      "titel": "Tipspromenad med jultema",
+      "beskrivning": "Utmana dig själv och dina vänner i vår tipsrunda! Svara på kluriga frågor med jultema. Tipsrundan sitter uppe under hela lovet.",
+      "arrangor": "Rinkeby bibliotek",
+      "plats": "Rinkeby bibliotek",
+      "stadsdel": null,
+      "lat": 59.38875,
+      "lon": 17.92707,
+      "datum": "2026-12-21",
+      "slutdatum": "2027-01-07",
+      "starttid": "00:00",
+      "sluttid": "00:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Frågesport",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_79_29246f0659.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/tipspromenad-med-jultema-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-lcm46r7rqof3gd9g1s5225m7",
+      "titel": "Tipspromenad",
+      "beskrivning": "Utmana dig själv och dina vänner i vår tipsrunda! Tipsrundan sitter uppe under hela lovet, även under meröppet.",
+      "arrangor": "Spånga bibliotek",
+      "plats": "Spånga bibliotek",
+      "stadsdel": null,
+      "lat": null,
+      "lon": null,
+      "datum": "2026-12-21",
+      "slutdatum": "2027-01-07",
+      "starttid": "00:00",
+      "sluttid": "00:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Frågesport",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_79_29246f0659.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/tipspromenad-2",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-bkw53pxn6q16wxmyuqwvjhn1",
       "titel": "Vinterfrågesport!",
       "beskrivning": "Hur mycket kan du om vintern, jul och nyår? Testa dina kunskaper i vår frågesport och få chans att vinna en liten gåva! Frågesporten pågår under hela jullovet.",
@@ -2618,6 +2370,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-nfvwzmfbpvt0h8s527tj45m9",
+      "titel": "Sagostund med jultema",
+      "beskrivning": "Välkommen på en mysig sagostund. Vi läser en berättelse med jultema. Passar barn 0-5 år.",
+      "arrangor": "Rinkeby bibliotek",
+      "plats": "Rinkeby bibliotek",
+      "stadsdel": null,
+      "lat": 59.38875,
+      "lon": 17.92707,
+      "datum": "2026-12-22",
+      "slutdatum": "2026-12-22",
+      "starttid": "14:00",
+      "sluttid": "14:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 5,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_78_6886493922.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-med-jultema-4",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-jb9eto6t3que2k8zk29oi7fd",
+      "titel": "Sagostund med jultema",
+      "beskrivning": "Välkommen på en mysig sagostund. Vi läser en berättelse med jultema. Passar barn 0-5 år.",
+      "arrangor": "Rinkeby bibliotek",
+      "plats": "Rinkeby bibliotek",
+      "stadsdel": null,
+      "lat": 59.38875,
+      "lon": 17.92707,
+      "datum": "2026-12-22",
+      "slutdatum": "2026-12-22",
+      "starttid": "15:00",
+      "sluttid": "15:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 5,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_78_6886493922.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-med-jultema-5",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-h238c4intw2fxhbrjph2ujph",
       "titel": "Vinterpyssel",
       "beskrivning": "Välkomna till roligt vinterpyssel där ni får skapa färgglada smällkarameller.\n\nDrop in! För barn 6-12 år! Max 10 barn",
@@ -2990,6 +2804,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ykmdrfwaitoyp49f1uwcgpof",
+      "titel": "Nyårspyssel på Bibblerian",
+      "beskrivning": "Nyårspyssla med oss på biblioteket.\nPyssla ett glittrande diadem att fira in nyårsafton med!",
+      "arrangor": "Hässelby gårds bibliotek",
+      "plats": "Hässelby gårds bibliotek",
+      "stadsdel": null,
+      "lat": 59.36763,
+      "lon": 17.84372,
+      "datum": "2026-12-29",
+      "slutdatum": "2026-12-29",
+      "starttid": "12:00",
+      "sluttid": "17:45",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_1_3f6e86a352.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/nyarspyssel-pa-bibblerian-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-k3uhyt4hfe4voi5b1n0gvsc3",
       "titel": "Dekorera pepparkakor i kartong",
       "beskrivning": "Vi målar och dekorerar pepparkakor gjorda av kartong! Drop-in, för barn i alla åldrar.",
@@ -3297,37 +3142,6 @@
       "underkategori": "Sagostund",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_TAKK_sagostund_hoesten_f4c608787a.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-med-takk-34",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-u877rvqy6fhlp4ujm8jju9el",
-      "titel": "Öppen ateljé",
-      "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker.  Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. \nSe nedan för info om insläpp.",
-      "arrangor": "Tranströmerbiblioteket",
-      "plats": "Tranströmerbiblioteket",
-      "stadsdel": null,
-      "lat": 59.31458,
-      "lon": 18.07293,
-      "datum": "2027-01-02",
-      "slutdatum": "2027-01-02",
-      "starttid": "12:00",
-      "sluttid": "15:30",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Skapandematerial_30668797f6.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/oppen-atelje-8",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -3920,6 +3734,37 @@
       "kalla": "kultur.stockholm"
     },
     {
+      "id": "bib-qyouxsa0zp8cfmcem17xdvot",
+      "titel": "Öppen Kulturskola: Prova på piano",
+      "beskrivning": "Musiklek med utgångspunkt från pianot, för barn 6-7 år. På Kulturskolan, plan 6. Föräldrar deltar ej. Antal platser: 4. \n\nPedagog: Maja Thorén, pianopedagog med bred erfarenhet inom flera olika genrer.",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2027-01-10",
+      "slutdatum": "2027-01-10",
+      "starttid": "12:00",
+      "sluttid": "13:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 7,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Övrigt",
+      "underkategori": "Musik",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_oeppen_kulturskola_06182f08a1.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/oppen-kulturskola-prova-pa-piano-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "kul-spokvisning-for-hela-familjen",
       "titel": "Spökvisning för hela familjen",
       "beskrivning": "Vad kan vårt gamla hus bära för hemskheter? Följ med och kolla! Från 7 år.",
@@ -3980,6 +3825,37 @@
       "bild": null,
       "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/01/spokvisning-for-hela-familjen2/",
       "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "bib-n63trkab68749lrakqx6icc2",
+      "titel": "Baby Rhyme Time",
+      "beskrivning": "Songs, rythm and movement for 0-3 year olds and their parents and carers.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-01-11",
+      "slutdatum": "2027-01-11",
+      "starttid": "11:00",
+      "sluttid": "11:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 3,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_babysang_toddler1200x630beskuren_b14ac640c2.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/baby-rhyme-time-58",
+      "kalla": "Stockholms stadsbibliotek"
     },
     {
       "id": "bib-idj41jfnp4qt9lcnjivk3jie",
@@ -4232,7 +4108,7 @@
     {
       "id": "bib-q56h5icyl0sqnpmh7uzplmnm",
       "titel": "Öppen ateljé",
-      "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker.  Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. \nSe nedan för info om insläpp.",
+      "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker. Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. Se nedan för info om insläpp.",
       "arrangor": "Tranströmerbiblioteket",
       "plats": "Tranströmerbiblioteket",
       "stadsdel": null,
@@ -4256,7 +4132,7 @@
       },
       "kategori": "Skaparverkstad",
       "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Skapandematerial_30668797f6.png",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_png_5a16ec1431.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/oppen-atelje-9",
       "kalla": "Stockholms stadsbibliotek"
     },
@@ -4478,6 +4354,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-k2je6aezq8mgwnd52iqstsz7",
+      "titel": "Baby Rhyme Time",
+      "beskrivning": "Songs, rythm and movement for 0-3 year olds and their parents and carers.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-01-18",
+      "slutdatum": "2027-01-18",
+      "starttid": "11:00",
+      "sluttid": "11:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 3,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_babysang_toddler1200x630beskuren_b14ac640c2.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/baby-rhyme-time-59",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-h3hviidft6nj7ejd9k5od62h",
+      "titel": "Vernissage: Måla till musik med Öppna förskolan",
+      "beskrivning": "För föräldralediga och deras barn!\n\nKom och prata om utställningen där barnen målat till musik med alla sina sinnen. \n\nÖppna förskolans pedagoger berättar lite om förskolans verksamhet och bibliotekspedagogen tipsar om böcker för de yngsta. Ni har också möjligheter att ställa frågor som dyker upp under dagen. \n\nVälkomna!",
+      "arrangor": "Blackebergs bibliotek",
+      "plats": "Blackebergs bibliotek",
+      "stadsdel": null,
+      "lat": 59.34777,
+      "lon": 17.88438,
+      "datum": "2027-01-18",
+      "slutdatum": "2027-01-18",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Utställning",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Vernissage_Oeppna_foerskolan_35dbfd879e.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/vernissage-oppna-forskolan-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-f0jwpuev7r2y453i26bbvhru",
       "titel": "Babybabbel",
       "beskrivning": "Varmt välkommen till Babybabbel! Vi läser, ramsar och sjunger med de yngsta. Babytecken används som språkstimulans.\nFör barn mellan 5–18 mån och deras vuxna. Efteråt finns det tid för mingel och fika. Bokningen öppnar tre veckor innan varje tillfälle. 1 plats = 1 bebis.",
@@ -4695,6 +4633,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ws8idwjdnnohvgqjl2thxsts",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Går du på låg, mellan eller högstadiet, eller gymnasiet? Hos oss kan du få hjälp i alla ämnen för alla stadier, ta med dina läxor och kom och träffa våra duktiga volontärer!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-01-19",
+      "slutdatum": "2027-01-19",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "skolstadium i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1368",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-vpfe96wonpzlmydmxtqwfogl",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -4909,6 +4878,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_b8135812d9.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1350",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-ucbj74nr16cnuo16vwiu2rnp",
+      "titel": "Sångstund för 0-2 år",
+      "beskrivning": "Sångstund för 0-2 år! Vi sjunger och ramsar ihop med små barn och deras föräldrar eller andra stora. En bibliotekarie leder sång, ramsa och tipsar om några småbarnsböcker att läsa hemma. Vi avslutar med såpbubblor. Ingen föranmälan. Varmt välkomna!",
+      "arrangor": "Högdalens bibliotek",
+      "plats": "Högdalens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26346,
+      "lon": 18.04257,
+      "datum": "2027-01-22",
+      "slutdatum": "2027-01-22",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 2,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Sang_och_saga_0_2_ar_42414bdb97.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sangstund-for-0-2-ar-6",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -5222,6 +5222,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-y3kecp6rxx40na356cefjzhf",
+      "titel": "Baby Rhyme Time",
+      "beskrivning": "Songs, rythm and movement for 0-3 year olds and their parents and carers.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-01-25",
+      "slutdatum": "2027-01-25",
+      "starttid": "11:00",
+      "sluttid": "11:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 3,
+        "kalla": "spann utan enhet"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_babysang_toddler1200x630beskuren_b14ac640c2.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/baby-rhyme-time-60",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-jayru4pd5rk0d4fbek3ferfb",
       "titel": "Babymingel",
       "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
@@ -5374,6 +5405,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-32",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-kb9sp07yd1kruvm3u9iwi5lq",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Går du på låg, mellan eller högstadiet, eller gymnasiet? Hos oss kan du få hjälp i alla ämnen för alla stadier, ta med dina läxor och kom och träffa våra duktiga volontärer!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-01-26",
+      "slutdatum": "2027-01-26",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "skolstadium i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1369",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -5782,7 +5844,7 @@
     {
       "id": "bib-bmsjx28op3ibmoitsfgw74mk",
       "titel": "Öppen ateljé",
-      "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker.  Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. \nSe nedan för info om insläpp.",
+      "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker. Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. Se nedan för info om insläpp.",
       "arrangor": "Tranströmerbiblioteket",
       "plats": "Tranströmerbiblioteket",
       "stadsdel": null,
@@ -5806,7 +5868,7 @@
       },
       "kategori": "Skaparverkstad",
       "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Skapandematerial_30668797f6.png",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_png_5a16ec1431.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/oppen-atelje-10",
       "kalla": "Stockholms stadsbibliotek"
     },
@@ -5966,6 +6028,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-jjs3gnus2nqrr3hfdeisqt7q",
+      "titel": "Pekboksklubben",
+      "beskrivning": "Tre måndagar under våren öppnar biblioteket för de allra yngsta. Kl 10 startar vi med en gemensam stund där vi ramsar, sjunger och läser böcker. Därefter är biblioteket öppet bara för er fram till kl 11.15. Här finns amningsfåtöljer, mikrovågsugn och en massa böcker! Välkommen med ditt barn som är 0-2 år. I anmälan anger du antal barn: 1 barn= 1 person.",
+      "arrangor": "Hagsätra bibliotek",
+      "plats": "Hagsätra bibliotek",
+      "stadsdel": null,
+      "lat": 59.26191,
+      "lon": 18.01454,
+      "datum": "2027-02-01",
+      "slutdatum": "2027-02-01",
+      "starttid": "10:00",
+      "sluttid": "11:15",
+      "aterkommande": false,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 2,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_strapipekboksklubbbild_d1d732865f.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/pekboksklubben-19",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-j61y89j4onsolryzmu7cyu3l",
       "titel": "Babybabbel",
       "beskrivning": "Varmt välkommen till Babybabbel! Vi läser, ramsar och sjunger med de yngsta. Babytecken används som språkstimulans.\nFör barn mellan 5–18 mån och deras vuxna. Efteråt finns det tid för mingel och fika. Bokningen öppnar tre veckor innan varje tillfälle. 1 plats = 1 bebis.",
@@ -6118,6 +6211,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-33",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-xkovbhajqiydzasuerjz3xso",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Går du på låg, mellan eller högstadiet, eller gymnasiet? Hos oss kan du få hjälp i alla ämnen för alla stadier, ta med dina läxor och kom och träffa våra duktiga volontärer!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-02-02",
+      "slutdatum": "2027-02-02",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "skolstadium i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1370",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -6338,6 +6462,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-g7vpl9z1p6vuckbygtas9t09",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-02-06",
+      "slutdatum": "2027-02-06",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-223",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-mmi3sf491kjwhtn84xxtxd75",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
@@ -6459,6 +6614,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-108",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-gplyyei58ogp49dygawt481f",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-02-07",
+      "slutdatum": "2027-02-07",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-224",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -6707,6 +6893,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-34",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-tyib7ipjp8q7xeiwq8p45p7d",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Går du på låg, mellan eller högstadiet, eller gymnasiet? Hos oss kan du få hjälp i alla ämnen för alla stadier, ta med dina läxor och kom och träffa våra duktiga volontärer!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-02-09",
+      "slutdatum": "2027-02-09",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "skolstadium i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1371",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7020,6 +7237,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-n0pe9pm0vhnfq9khj3l43uc4",
+      "titel": "Sångstund för 0-2 år",
+      "beskrivning": "Sångstund för 0-2 år! Vi sjunger och ramsar ihop med små barn och deras föräldrar eller andra stora. En bibliotekarie leder sång, ramsa och tipsar om några småbarnsböcker att läsa hemma. Vi avslutar med såpbubblor. Ingen föranmälan. Varmt välkomna!",
+      "arrangor": "Högdalens bibliotek",
+      "plats": "Högdalens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26346,
+      "lon": 18.04257,
+      "datum": "2027-02-12",
+      "slutdatum": "2027-02-12",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 2,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Sang_och_saga_0_2_ar_42414bdb97.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sangstund-for-0-2-ar-6",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-u5vr5jumlcq9srbbn7dsjg40",
       "titel": "Extraöppet för familjer med NPF",
       "beskrivning": "Hornstulls bibliotek har extra öppet bara \nför familjer med NPF - neuropsykiatriska funktionsvariationer. Till exempel Autimsspektrumtillstånd, ADHD, ADD, och liknande tankespektra. (dvs Att ta in flera skilda infallsvinklar i stället för att låsa sig vid en enda idé.) Välkomna mellan klockan 10.00 – 11.30 lördagen 23/1, 13/2, 6/3, 17/4 & 8/5.\n\nALLTID SAGOSTUND VID SCENEN KL. 10.15 (För den som vill)",
@@ -7048,6 +7296,37 @@
       "underkategori": "Funktionsnedsättning",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Autism_4a2475775e.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-208",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-f12lzghxyr4gk583akel5vy9",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-02-13",
+      "slutdatum": "2027-02-13",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-225",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7115,7 +7394,7 @@
     {
       "id": "bib-vjfa3gl0vbmny74rqnhs364o",
       "titel": "Öppen ateljé",
-      "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker.  Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. \nSe nedan för info om insläpp.",
+      "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker. Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. Se nedan för info om insläpp.",
       "arrangor": "Tranströmerbiblioteket",
       "plats": "Tranströmerbiblioteket",
       "stadsdel": null,
@@ -7139,7 +7418,7 @@
       },
       "kategori": "Skaparverkstad",
       "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Skapandematerial_30668797f6.png",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_png_5a16ec1431.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/oppen-atelje-11",
       "kalla": "Stockholms stadsbibliotek"
     },
@@ -7172,6 +7451,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Tisdagspyssel_e6fd3cbfc9.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lust-att-skapa-lordagar-for-barn-och-deras-vuxna-20",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-hoxcrr5pp0qdhgd87qdl41bu",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-02-14",
+      "slutdatum": "2027-02-14",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-226",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7389,6 +7699,68 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-35",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-zdni2pd88wmkwfw20p62swga",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Går du på låg, mellan eller högstadiet, eller gymnasiet? Hos oss kan du få hjälp i alla ämnen för alla stadier, ta med dina läxor och kom och träffa våra duktiga volontärer!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-02-16",
+      "slutdatum": "2027-02-16",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "skolstadium i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1372",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-ao60mi8iu8w1das2ak8oygry",
+      "titel": "Sagostund",
+      "beskrivning": "Kl 16.00 läser vi högt på Hagsätra bibliotek. Välkommen att tillsammans med ditt barn lyssna på en bok med bilder. Du behöver inte anmäla dig. Passar bra för dig som tycker om att lyssna på bilderböcker.",
+      "arrangor": "Hagsätra bibliotek",
+      "plats": "Hagsätra bibliotek",
+      "stadsdel": null,
+      "lat": 59.26191,
+      "lon": 18.01454,
+      "datum": "2027-02-16",
+      "slutdatum": "2027-02-16",
+      "starttid": "16:00",
+      "sluttid": "16:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Kopia_av_Strapi_Bilder_till_Kalendern_b4281fb193.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-481",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7671,6 +8043,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-s54rzwygl3etj2hx6lawx8o9",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-02-20",
+      "slutdatum": "2027-02-20",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-227",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-j4eurjyh9pctl2c1cjw3evs0",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
@@ -7761,6 +8164,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-109",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-jrqefx4ajbg4rs73k2s2tca4",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-02-21",
+      "slutdatum": "2027-02-21",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-228",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -8074,6 +8508,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-um1nhj4mfe1ow1qc1eci32zg",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Går du på låg, mellan eller högstadiet, eller gymnasiet? Hos oss kan du få hjälp i alla ämnen för alla stadier, ta med dina läxor och kom och träffa våra duktiga volontärer!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-02-23",
+      "slutdatum": "2027-02-23",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "skolstadium i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1373",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-rnzxux53ssfe6u7q6btqzuh4",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -8384,6 +8849,37 @@
       "kalla": "kultur.stockholm"
     },
     {
+      "id": "bib-zs9mkw8gby2lsdslvnsnm0rg",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-02-27",
+      "slutdatum": "2027-02-27",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-229",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-q20oi2xunu5altgoa2mpq6uq",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
@@ -8417,7 +8913,7 @@
     {
       "id": "bib-ogruikmrzcdm9a2a8dfoch6p",
       "titel": "Öppen ateljé",
-      "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker.  Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. \nSe nedan för info om insläpp.",
+      "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker. Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. Se nedan för info om insläpp.",
       "arrangor": "Tranströmerbiblioteket",
       "plats": "Tranströmerbiblioteket",
       "stadsdel": null,
@@ -8441,7 +8937,7 @@
       },
       "kategori": "Skaparverkstad",
       "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Skapandematerial_30668797f6.png",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_png_5a16ec1431.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/oppen-atelje-12",
       "kalla": "Stockholms stadsbibliotek"
     },
@@ -8537,6 +9033,37 @@
       "bild": null,
       "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/02/27-pappa-gosta-en-familjevandring-i-gustav-vasas-spar/",
       "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "bib-olgjuz3a7ej404wyaob484bo",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-02-28",
+      "slutdatum": "2027-02-28",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-230",
+      "kalla": "Stockholms stadsbibliotek"
     },
     {
       "id": "bib-b7s2yzc2p8i8f7e6h40qjcbe",
@@ -8784,6 +9311,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-37",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-knuvghpm14g9aliluo7lyu9c",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Går du på låg, mellan eller högstadiet, eller gymnasiet? Hos oss kan du få hjälp i alla ämnen för alla stadier, ta med dina läxor och kom och träffa våra duktiga volontärer!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-03-02",
+      "slutdatum": "2027-03-02",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "skolstadium i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1374",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9252,6 +9810,37 @@
       "kalla": "kultur.stockholm"
     },
     {
+      "id": "bib-jd6qk1du46bv5f27tiq97f84",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-03-06",
+      "slutdatum": "2027-03-06",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-231",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-fsatktom8is038kwhi895sko",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
@@ -9374,6 +9963,37 @@
       "bild": null,
       "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/03/historiedetektiverna-mysteriet-med-den-snarkande-ankan2/",
       "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "bib-ejq933sks1su83wkb12013fz",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-03-07",
+      "slutdatum": "2027-03-07",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-232",
+      "kalla": "Stockholms stadsbibliotek"
     },
     {
       "id": "bib-yv69ve6ybvdtcme7ty9uh7vq",
@@ -9590,6 +10210,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-38",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-kcl2uyrdyxqsdv7jnzkfk121",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Går du på låg, mellan eller högstadiet, eller gymnasiet? Hos oss kan du få hjälp i alla ämnen för alla stadier, ta med dina läxor och kom och träffa våra duktiga volontärer!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-03-09",
+      "slutdatum": "2027-03-09",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "skolstadium i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1375",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9810,6 +10461,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-p9qi107nm1ol9t9onasnxyu0",
+      "titel": "Sångstund för 0-2 år",
+      "beskrivning": "Sångstund för 0-2 år! Vi sjunger och ramsar ihop med små barn och deras föräldrar eller andra stora. En bibliotekarie leder sång, ramsa och tipsar om några småbarnsböcker att läsa hemma. Vi avslutar med såpbubblor. Ingen föranmälan. Varmt välkomna!",
+      "arrangor": "Högdalens bibliotek",
+      "plats": "Högdalens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26346,
+      "lon": 18.04257,
+      "datum": "2027-03-12",
+      "slutdatum": "2027-03-12",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 2,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Sang_och_saga_0_2_ar_42414bdb97.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sangstund-for-0-2-ar-6",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-rxly0skancu5qcdtk8h2s8vb",
       "titel": "Extraöppet för familjer med NPF",
       "beskrivning": "Välkommen till oss på extraöppet för familjer med NPF, neuropsykiatriska funktionsnedsättningar såsom autismspektrumtillstånd, ADHD, ADD och liknande diagnoser. Bekanta er med biblioteket i lugn och ro, på era egna villkor. Det finns bibliotekarier på plats som kan hjälpa till med frågor om biblioteket, böcker och hur ni lånar. Det är bara att komma och gratis.",
@@ -9838,6 +10520,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_6b818c33_9b51_4ffc_abe0_e8fc49b6d774_ae06eeb514.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-214",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-vhh9wfzgfmnexbo1quzz8ztd",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-03-13",
+      "slutdatum": "2027-03-13",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-233",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9874,7 +10587,7 @@
     {
       "id": "bib-pzag4lrx2howciinysd57igo",
       "titel": "Öppen ateljé",
-      "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker.  Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. \nSe nedan för info om insläpp.",
+      "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker. Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. Se nedan för info om insläpp.",
       "arrangor": "Tranströmerbiblioteket",
       "plats": "Tranströmerbiblioteket",
       "stadsdel": null,
@@ -9898,7 +10611,7 @@
       },
       "kategori": "Skaparverkstad",
       "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Skapandematerial_30668797f6.png",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_png_5a16ec1431.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/oppen-atelje-13",
       "kalla": "Stockholms stadsbibliotek"
     },
@@ -9996,6 +10709,37 @@
       "kalla": "kultur.stockholm"
     },
     {
+      "id": "bib-ftmukioydgf6hmm7voo35e67",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-03-14",
+      "slutdatum": "2027-03-14",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-234",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-rbub51xr54jz8fgc7wjhp4nh",
       "titel": "Sagolika söndagar",
       "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
@@ -10024,6 +10768,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-54",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-bd1fanew77cgtd6o9hbq5r5w",
+      "titel": "Pekboksklubben",
+      "beskrivning": "Tre måndagar under våren öppnar biblioteket för de allra yngsta. Kl 10 startar vi med en gemensam stund där vi ramsar, sjunger och läser böcker. Därefter är biblioteket öppet bara för er fram till kl 11.15. Här finns amningsfåtöljer, mikrovågsugn och en massa böcker! Välkommen med ditt barn som är 0-2 år. I anmälan anger du antal barn: 1 barn= 1 person.",
+      "arrangor": "Hagsätra bibliotek",
+      "plats": "Hagsätra bibliotek",
+      "stadsdel": null,
+      "lat": 59.26191,
+      "lon": 18.01454,
+      "datum": "2027-03-15",
+      "slutdatum": "2027-03-15",
+      "starttid": "10:00",
+      "sluttid": "11:15",
+      "aterkommande": false,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 2,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_strapipekboksklubbbild_d1d732865f.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/pekboksklubben-18",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -10179,6 +10954,68 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-39",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-vejjvtbbme9hq0cpsl26qyds",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Går du på låg, mellan eller högstadiet, eller gymnasiet? Hos oss kan du få hjälp i alla ämnen för alla stadier, ta med dina läxor och kom och träffa våra duktiga volontärer!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-03-16",
+      "slutdatum": "2027-03-16",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "skolstadium i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1376",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-l2t71keenyouwhqfx82f3rij",
+      "titel": "Sagostund",
+      "beskrivning": "Kl 16.00 läser vi högt på Hagsätra bibliotek. Välkommen att tillsammans med ditt barn lyssna på en bok med bilder. Du behöver inte anmäla dig. Passar bra för dig som tycker om att lyssna på bilderböcker.",
+      "arrangor": "Hagsätra bibliotek",
+      "plats": "Hagsätra bibliotek",
+      "stadsdel": null,
+      "lat": 59.26191,
+      "lon": 18.01454,
+      "datum": "2027-03-16",
+      "slutdatum": "2027-03-16",
+      "starttid": "16:00",
+      "sluttid": "16:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Kopia_av_Strapi_Bilder_till_Kalendern_b4281fb193.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-482",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -10399,6 +11236,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-oblldetx8c372da8niwqndxd",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-03-20",
+      "slutdatum": "2027-03-20",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-235",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-tl7o1fi33862uy7vc4k2h0lr",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
@@ -10521,6 +11389,37 @@
       "bild": null,
       "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/03/20-pappa-gosta-en-familjevandring-i-gustav-vasas-spar/",
       "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "bib-n3g4kaqyao6eyqmgy1fbp312",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-03-21",
+      "slutdatum": "2027-03-21",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-236",
+      "kalla": "Stockholms stadsbibliotek"
     },
     {
       "id": "bib-atwvcnl6ls5g39knsqyuj842",
@@ -10802,6 +11701,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-z08i3pac3fhp8kmyxl1xmb7l",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Går du på låg, mellan eller högstadiet, eller gymnasiet? Hos oss kan du få hjälp i alla ämnen för alla stadier, ta med dina läxor och kom och träffa våra duktiga volontärer!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-03-23",
+      "slutdatum": "2027-03-23",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "skolstadium i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1377",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-lsp5ev6zdpn3to21bn2tld8v",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -11050,6 +11980,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-p96pt2ccbwm6n7jacrvndm8b",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-03-27",
+      "slutdatum": "2027-03-27",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-237",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-q3zrifnnwh1q8lx1xvkn82ud",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
@@ -11109,6 +12070,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Tisdagspyssel_e6fd3cbfc9.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lust-att-skapa-lordagar-for-barn-och-deras-vuxna-26",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-ovlhm1uzr6eqiwqyvyi86nlr",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-03-28",
+      "slutdatum": "2027-03-28",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-238",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11295,6 +12287,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-41",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-qdgopaa414m46db1e2xoadbh",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Går du på låg, mellan eller högstadiet, eller gymnasiet? Hos oss kan du få hjälp i alla ämnen för alla stadier, ta med dina läxor och kom och träffa våra duktiga volontärer!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-03-30",
+      "slutdatum": "2027-03-30",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "skolstadium i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1378",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11639,6 +12662,37 @@
       "kalla": "kultur.stockholm"
     },
     {
+      "id": "bib-c11f80nrasekeoxwxw5uj18p",
+      "titel": "Sångstund för 0-2 år",
+      "beskrivning": "Sångstund för 0-2 år! Vi sjunger och ramsar ihop med små barn och deras föräldrar eller andra stora. En bibliotekarie leder sång, ramsa och tipsar om några småbarnsböcker att läsa hemma. Vi avslutar med såpbubblor. Ingen föranmälan. Varmt välkomna!",
+      "arrangor": "Högdalens bibliotek",
+      "plats": "Högdalens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26346,
+      "lon": 18.04257,
+      "datum": "2027-04-02",
+      "slutdatum": "2027-04-02",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 2,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Sang_och_saga_0_2_ar_42414bdb97.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sangstund-for-0-2-ar-6",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "kul-2-alla-agg-i-en-korg",
       "titel": "Alla ägg i en korg",
       "beskrivning": "Familjevandring i Gamla stan med påsktema. Passar barn från 5 år.",
@@ -11698,6 +12752,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_6b818c33_9b51_4ffc_abe0_e8fc49b6d774_ae06eeb514.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-215",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-slqd08v9wmit2eoz7n2hrc0z",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-04-03",
+      "slutdatum": "2027-04-03",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-239",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11823,6 +12908,37 @@
       "bild": null,
       "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/04/3-glomda-drakar-och-skatter/",
       "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "bib-gmqskb3ip7dxkrpoggo521wp",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-04-04",
+      "slutdatum": "2027-04-04",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-240",
+      "kalla": "Stockholms stadsbibliotek"
     },
     {
       "id": "bib-noe99m34y0ehx4vepfz6f6yw",
@@ -12008,6 +13124,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-42",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-k9haxcc0rvk8gdcuq1o6lqj2",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Går du på låg, mellan eller högstadiet, eller gymnasiet? Hos oss kan du få hjälp i alla ämnen för alla stadier, ta med dina läxor och kom och träffa våra duktiga volontärer!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-04-06",
+      "slutdatum": "2027-04-06",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "skolstadium i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1379",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -12228,6 +13375,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-k26f4ebm364r1j0d9x451qod",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-04-10",
+      "slutdatum": "2027-04-10",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-241",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-nzrv0lp13hlqdaic7nt0467w",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
@@ -12288,6 +13466,37 @@
       "bild": null,
       "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/04/astrid-lindgrens-sagolika-stockholm222/",
       "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "bib-plho02vvoeufyr54jxwp7e0e",
+      "titel": "Öppen ateljé",
+      "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker. Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. Se nedan för info om insläpp.",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2027-04-10",
+      "slutdatum": "2027-04-10",
+      "starttid": "12:00",
+      "sluttid": "15:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_png_5a16ec1431.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/oppen-atelje-16",
+      "kalla": "Stockholms stadsbibliotek"
     },
     {
       "id": "bib-m5dns7rmvbi8q69fchxyveju",
@@ -12381,6 +13590,37 @@
       "bild": null,
       "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/04/10-familjevandring-i-gamla-stan/",
       "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "bib-dynnm1dm4rzxlsaefqjfkxq6",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-04-11",
+      "slutdatum": "2027-04-11",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-242",
+      "kalla": "Stockholms stadsbibliotek"
     },
     {
       "id": "bib-ystw1lrwq36ucauhxz2oudti",
@@ -12566,6 +13806,68 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-43",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-p3k4ku62svx793m0xxfqv7to",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Går du på låg, mellan eller högstadiet, eller gymnasiet? Hos oss kan du få hjälp i alla ämnen för alla stadier, ta med dina läxor och kom och träffa våra duktiga volontärer!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-04-13",
+      "slutdatum": "2027-04-13",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "skolstadium i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1380",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-mk26kafo0bs2nfagexdixatg",
+      "titel": "Sagostund",
+      "beskrivning": "Kl 16.00 läser vi högt på Hagsätra bibliotek. Välkommen att tillsammans med ditt barn lyssna på en bok med bilder. Du behöver inte anmäla dig. Passar bra för dig som tycker om att lyssna på bilderböcker.",
+      "arrangor": "Hagsätra bibliotek",
+      "plats": "Hagsätra bibliotek",
+      "stadsdel": null,
+      "lat": 59.26191,
+      "lon": 18.01454,
+      "datum": "2027-04-13",
+      "slutdatum": "2027-04-13",
+      "starttid": "16:00",
+      "sluttid": "17:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Kopia_av_Strapi_Bilder_till_Kalendern_b4281fb193.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-480",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -12817,6 +14119,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-cuj1r80gi1huplwvdtegiw2c",
+      "titel": "Sångstund för 0-2 år",
+      "beskrivning": "Sångstund för 0-2 år! Vi sjunger och ramsar ihop med små barn och deras föräldrar eller andra stora. En bibliotekarie leder sång, ramsa och tipsar om några småbarnsböcker att läsa hemma. Vi avslutar med såpbubblor. Ingen föranmälan. Varmt välkomna!",
+      "arrangor": "Högdalens bibliotek",
+      "plats": "Högdalens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26346,
+      "lon": 18.04257,
+      "datum": "2027-04-16",
+      "slutdatum": "2027-04-16",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 2,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Sang_och_saga_0_2_ar_42414bdb97.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sangstund-for-0-2-ar-6",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-hzxjtej24xydz265lxvypscy",
       "titel": "Extraöppet för familjer med NPF",
       "beskrivning": "Hornstulls bibliotek har extra öppet bara \nför familjer med NPF - neuropsykiatriska funktionsvariationer. Till exempel Autimsspektrumtillstånd, ADHD, ADD, och liknande tankespektra. (dvs Att ta in flera skilda infallsvinklar i stället för att låsa sig vid en enda idé.) Välkomna mellan klockan 10.00 – 11.30 lördagen 23/1, 13/2, 6/3, 17/4 & 8/5.\n\nALLTID SAGOSTUND VID SCENEN KL. 10.15 (För den som vill)",
@@ -12845,6 +14178,37 @@
       "underkategori": "Funktionsnedsättning",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Autism_4a2475775e.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-210",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-ribzf6gsuwreg2ehlmdua6j2",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-04-17",
+      "slutdatum": "2027-04-17",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-243",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -12970,6 +14334,37 @@
       "bild": null,
       "lank": "https://medeltidsmuseet.stockholm/aktuellt/kalendarium/2027/04/17-glomda-drakar-och-skatter/",
       "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "bib-si35aj956n8uyyg0rwbeygz3",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-04-18",
+      "slutdatum": "2027-04-18",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-244",
+      "kalla": "Stockholms stadsbibliotek"
     },
     {
       "id": "bib-dhrixf2pqhezhbm6ugytnnre",
@@ -13186,6 +14581,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-44",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-c6092qbhfco6welcrzuumvoq",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Går du på låg, mellan eller högstadiet, eller gymnasiet? Hos oss kan du få hjälp i alla ämnen för alla stadier, ta med dina läxor och kom och träffa våra duktiga volontärer!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-04-20",
+      "slutdatum": "2027-04-20",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "skolstadium i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1381",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -13468,6 +14894,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-hrxytdo5h4l95vob1qg9ngnk",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-04-24",
+      "slutdatum": "2027-04-24",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-245",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-klgdnpayucdmpyj686q77ims",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
@@ -13496,6 +14953,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-106",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-vknmretjqggrdrwxj919lc86",
+      "titel": "Öppen ateljé",
+      "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker. Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. Se nedan för info om insläpp.",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2027-04-24",
+      "slutdatum": "2027-04-24",
+      "starttid": "12:00",
+      "sluttid": "15:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_png_5a16ec1431.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/oppen-atelje-17",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -13621,6 +15109,37 @@
       "bild": null,
       "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/04/kulturknatten2/",
       "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "bib-vqcup3gas712d6m3n7ag4rsx",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-04-25",
+      "slutdatum": "2027-04-25",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-246",
+      "kalla": "Stockholms stadsbibliotek"
     },
     {
       "id": "bib-sx7gc9rgtefhxuglc90qh0su",
@@ -13837,6 +15356,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-45",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-fn53bbstq6siqfvh50yw1py5",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Går du på låg, mellan eller högstadiet, eller gymnasiet? Hos oss kan du få hjälp i alla ämnen för alla stadier, ta med dina läxor och kom och träffa våra duktiga volontärer!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-04-27",
+      "slutdatum": "2027-04-27",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "skolstadium i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1382",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -14057,6 +15607,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-r08m8rbpyccsi9k4wodius5z",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-05-01",
+      "slutdatum": "2027-05-01",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-247",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-xxyi46zbfvuefyd19b2ry258",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
@@ -14085,6 +15666,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-107",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-t534u1anz9wwban1b2e5r24e",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-05-02",
+      "slutdatum": "2027-05-02",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-248",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -14305,6 +15917,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-n9f0mm9u8utkz3kwo0pyrogb",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Går du på låg, mellan eller högstadiet, eller gymnasiet? Hos oss kan du få hjälp i alla ämnen för alla stadier, ta med dina läxor och kom och träffa våra duktiga volontärer!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-05-04",
+      "slutdatum": "2027-05-04",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "skolstadium i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1383",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-g6w1jj10s9jwywiywsoisia3",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -14460,6 +16103,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-a535ta11ry2uchq3cs9o1xpk",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-05-08",
+      "slutdatum": "2027-05-08",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-249",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-hof87iza2wnq0jedpmw7ok7j",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
@@ -14522,6 +16196,37 @@
       "kalla": "kultur.stockholm"
     },
     {
+      "id": "bib-xhxnvek03nqiu4j9duvdwt4j",
+      "titel": "Öppen ateljé",
+      "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker. Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. Se nedan för info om insläpp.",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2027-05-08",
+      "slutdatum": "2027-05-08",
+      "starttid": "12:00",
+      "sluttid": "15:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_png_5a16ec1431.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/oppen-atelje-18",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-mxbwohd488p1o7p0dl4vwind",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -14582,6 +16287,37 @@
       "bild": null,
       "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/05/familjevisning-av-blockmakarens-hus/",
       "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "bib-knby78r74ejc426ndzv0wxay",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-05-09",
+      "slutdatum": "2027-05-09",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-250",
+      "kalla": "Stockholms stadsbibliotek"
     },
     {
       "id": "bib-kybhg811yvjlxg2qm4447zd9",
@@ -14767,6 +16503,68 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-47",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-sp26dyfvpxltk8f6drro7z45",
+      "titel": "Läxhjälp",
+      "beskrivning": "Vill du ha hjälp med läxor och skolarbeten? Går du på låg, mellan eller högstadiet, eller gymnasiet? Hos oss kan du få hjälp i alla ämnen för alla stadier, ta med dina läxor och kom och träffa våra duktiga volontärer!",
+      "arrangor": "Hässelby villastads bibliotek",
+      "plats": "Hässelby villastads bibliotek",
+      "stadsdel": null,
+      "lat": 59.37985,
+      "lon": 17.81748,
+      "datum": "2027-05-11",
+      "slutdatum": "2027-05-11",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 7,
+        "till": null,
+        "kalla": "skolstadium i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1384",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-ya2s5n5ib4arus91mx2wv6jx",
+      "titel": "Sagostund",
+      "beskrivning": "Kl 16.00 läser vi högt på Hagsätra bibliotek. Välkommen att tillsammans med ditt barn lyssna på en bok med bilder. Du behöver inte anmäla dig. Passar bra för dig som tycker om att lyssna på bilderböcker.",
+      "arrangor": "Hagsätra bibliotek",
+      "plats": "Hagsätra bibliotek",
+      "stadsdel": null,
+      "lat": 59.26191,
+      "lon": 18.01454,
+      "datum": "2027-05-11",
+      "slutdatum": "2027-05-11",
+      "starttid": "16:00",
+      "sluttid": "16:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Kopia_av_Strapi_Bilder_till_Kalendern_b4281fb193.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-483",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -15018,6 +16816,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-wt248jzcxw0y7h4m96uxc04h",
+      "titel": "Sångstund för 0-2 år",
+      "beskrivning": "Sångstund för 0-2 år! Vi sjunger och ramsar ihop med små barn och deras föräldrar eller andra stora. En bibliotekarie leder sång, ramsa och tipsar om några småbarnsböcker att läsa hemma. Vi avslutar med såpbubblor. Ingen föranmälan. Varmt välkomna!",
+      "arrangor": "Högdalens bibliotek",
+      "plats": "Högdalens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26346,
+      "lon": 18.04257,
+      "datum": "2027-05-14",
+      "slutdatum": "2027-05-14",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 2,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Sang_och_saga_0_2_ar_42414bdb97.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sangstund-for-0-2-ar-6",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-la2o60utorp8x05ny5ym8zh8",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-05-15",
+      "slutdatum": "2027-05-15",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-251",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-kdbwoek4i7jpz0vm8p8dv21x",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
@@ -15108,6 +16968,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-115",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-k6q9ifopphxqyt8buiyxzdp2",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-05-16",
+      "slutdatum": "2027-05-16",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-252",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -15514,6 +17405,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-izai2e2kqndgzq5v83jnoyro",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-05-22",
+      "slutdatum": "2027-05-22",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-253",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ynqxmyebioklebrz1snhumrw",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
@@ -15542,6 +17464,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-110",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-kuwh73o98rpwckz5epl0xpkd",
+      "titel": "Öppen ateljé",
+      "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker. Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. Se nedan för info om insläpp.",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2027-05-22",
+      "slutdatum": "2027-05-22",
+      "starttid": "12:00",
+      "sluttid": "15:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_png_5a16ec1431.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/oppen-atelje-19",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -15604,6 +17557,68 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-116",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-bjplhpz0hl8hroldausg8hxq",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-05-23",
+      "slutdatum": "2027-05-23",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-254",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-idy0t96objhfgkcxengz8qtr",
+      "titel": "Pekboksklubben",
+      "beskrivning": "Tre måndagar under våren öppnar biblioteket för de allra yngsta. Kl 10 startar vi med en gemensam stund där vi ramsar, sjunger och läser böcker. Därefter är biblioteket öppet bara för er fram till kl 11.15. Här finns amningsfåtöljer, mikrovågsugn och en massa böcker! Välkommen med ditt barn som är 0-2 år. I anmälan anger du antal barn: 1 barn= 1 person.",
+      "arrangor": "Hagsätra bibliotek",
+      "plats": "Hagsätra bibliotek",
+      "stadsdel": null,
+      "lat": 59.26191,
+      "lon": 18.01454,
+      "datum": "2027-05-24",
+      "slutdatum": "2027-05-24",
+      "starttid": "10:00",
+      "sluttid": "11:15",
+      "aterkommande": false,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 2,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_strapipekboksklubbbild_d1d732865f.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/pekboksklubben-17",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -15979,6 +17994,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-z2er6pewrme9qiroacmm1c0e",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-05-29",
+      "slutdatum": "2027-05-29",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-255",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-nsatn5nfhgb5n942xk50cajc",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
@@ -16038,6 +18084,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Tisdagspyssel_e6fd3cbfc9.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lust-att-skapa-lordagar-for-barn-och-deras-vuxna-35",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-l56hm2uon55pj36redmhhnhu",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-05-30",
+      "slutdatum": "2027-05-30",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-256",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -16351,6 +18428,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-oypa6oq53u9eio5t84d3wkw6",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-06-05",
+      "slutdatum": "2027-06-05",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-257",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-z3bgug8ibnvfsm7qq4vkd64y",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
@@ -16379,6 +18487,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-112",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-u52yk8q6bavyluckkuv8zb7i",
+      "titel": "Öppen ateljé",
+      "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker. Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. Se nedan för info om insläpp.",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2027-06-05",
+      "slutdatum": "2027-06-05",
+      "starttid": "12:00",
+      "sluttid": "15:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_png_5a16ec1431.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/oppen-atelje-20",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -16441,6 +18580,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-117",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-orbknyr6o3il4b01sgkvr6fk",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-06-06",
+      "slutdatum": "2027-06-06",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-258",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -16534,6 +18704,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-51",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-cnnn2myhez4tbkkb5ots3mgx",
+      "titel": "Sagostund",
+      "beskrivning": "Kl 16.00 läser vi högt på Hagsätra bibliotek. Välkommen att tillsammans med ditt barn lyssna på en bok med bilder. Du behöver inte anmäla dig. Passar bra för dig som tycker om att lyssna på bilderböcker.",
+      "arrangor": "Hagsätra bibliotek",
+      "plats": "Hagsätra bibliotek",
+      "stadsdel": null,
+      "lat": 59.26191,
+      "lon": 18.01454,
+      "datum": "2027-06-08",
+      "slutdatum": "2027-06-08",
+      "starttid": "16:00",
+      "sluttid": "16:30",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Kopia_av_Strapi_Bilder_till_Kalendern_b4281fb193.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-484",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -16661,6 +18862,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-qh6b8tquoq46h3ihh1tt82oe",
+      "titel": "Sångstund för 0-2 år",
+      "beskrivning": "Sångstund för 0-2 år! Vi sjunger och ramsar ihop med små barn och deras föräldrar eller andra stora. En bibliotekarie leder sång, ramsa och tipsar om några småbarnsböcker att läsa hemma. Vi avslutar med såpbubblor. Ingen föranmälan. Varmt välkomna!",
+      "arrangor": "Högdalens bibliotek",
+      "plats": "Högdalens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26346,
+      "lon": 18.04257,
+      "datum": "2027-06-11",
+      "slutdatum": "2027-06-11",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 2,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Sang_och_saga_0_2_ar_42414bdb97.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sangstund-for-0-2-ar-6",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-hk3jhqmduhb071exldji285a",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-06-12",
+      "slutdatum": "2027-06-12",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-259",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ybzteqds5ud93eqjxlqsft25",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
@@ -16723,6 +18986,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-zz9440l43qaq3iaq57zjgn3l",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-06-13",
+      "slutdatum": "2027-06-13",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-260",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-xqb2q233198d8jh4yik618ct",
       "titel": "Babymingel",
       "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
@@ -16754,6 +19048,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-aq9y5hlrmmkzkf76zsqyv9mw",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-06-19",
+      "slutdatum": "2027-06-19",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-261",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-vp3l12d3yvhmtix2rku65nk8",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag myser vi till det lite och bjuder på fika, pyssel och sagostund/minibio. Ingen föranmälan behövs, men kom gärna i god tid till sagostunden/filmen, som hålls 13.00-13.30.\nVälkomna!",
@@ -16782,6 +19107,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-114",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-ja32hgsi0c8c9a7wk91ziq3c",
+      "titel": "Familjehelg",
+      "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-06-20",
+      "slutdatum": "2027-06-20",
+      "starttid": "11:00",
+      "sluttid": "16:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-262",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
