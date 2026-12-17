@@ -1,9 +1,9 @@
 {
-  "uppdaterad": "2026-12-16T15:00:37.107Z",
-  "antal": 781,
+  "uppdaterad": "2026-12-17T10:44:19.164Z",
+  "antal": 835,
   "kallor": {
     "Stockholms stadsbibliotek": {
-      "antal": 721,
+      "antal": 775,
       "fel": null
     },
     "kultur.stockholm": {
@@ -13,192 +13,6 @@
   },
   "utan_koordinat": 2,
   "evenemang": [
-    {
-      "id": "bib-e9mgobq5rn2rdyi2mm2kv7j9",
-      "titel": "Julpyssla pepparkakshus",
-      "beskrivning": "Välkommen in i värmen och julpyssla på Björkhagens bibliotek. Under några dagar före jul plockar vi fram vårt pysselbord, där du kan tillverka dina egna pepparkakshus i papper. Ta med hela familjen. Drop-in, ingen föranmälan.",
-      "arrangor": "Björkhagens bibliotek",
-      "plats": "Björkhagens bibliotek",
-      "stadsdel": null,
-      "lat": 59.29074,
-      "lon": 18.11673,
-      "datum": "2026-12-16",
-      "slutdatum": "2026-12-16",
-      "starttid": "10:00",
-      "sluttid": "18:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Julpyssel_pepparkakshus_ca7990e764.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/julpyssla-pepparkakshus-1",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-ub2hrrbgy5y6ntb35yzegqin",
-      "titel": "Persisk-svensk bokklubb för barn",
-      "beskrivning": "Välkomna till en bokklubb där vi läser högt, leker med ord, pratar om berättelser och fikar tillsammans – på både persiska och svenska! Här får barnen upptäcka böcker, språk och berättelser på ett lekfullt sätt. En mysig stund för nyfikenhet, läsglädje och hitta kompisar. För barn från 6 år.",
-      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
-      "plats": "Kungsholmens bibliotek Internationella biblioteket",
-      "stadsdel": null,
-      "lat": 59.33288,
-      "lon": 18.03129,
-      "datum": "2026-12-16",
-      "slutdatum": "2026-12-16",
-      "starttid": "16:00",
-      "sluttid": "17:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 6,
-        "till": null,
-        "kalla": "undre gräns i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Bokklubb",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Faeltans_bokklubb_9fb123611c.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/persisk-svensk-bokklubb-for-barn-14",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-sfywd2ut69mqs2s2vliygfvl",
-      "titel": "Högläsning",
-      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
-      "arrangor": "Östermalms bibliotek, Fältöversten",
-      "plats": "Östermalms bibliotek, Fältöversten",
-      "stadsdel": null,
-      "lat": 59.34011,
-      "lon": 18.09168,
-      "datum": "2026-12-16",
-      "slutdatum": "2026-12-16",
-      "starttid": "16:00",
-      "sluttid": "16:15",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": 6,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-69",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-ep5td249lftmt6sa9i47w6hf",
-      "titel": "Sagoläsning",
-      "beskrivning": "Välkommen till Rinkeby bibliotek och lyssna på saga! Vi läser bilderböcker som passar barn cirka 3-8 år, men givetvis är alla välkomna och vuxna får gärna lyssna tillsammans med sina barn!",
-      "arrangor": "Rinkeby bibliotek",
-      "plats": "Rinkeby bibliotek",
-      "stadsdel": null,
-      "lat": 59.38875,
-      "lon": 17.92707,
-      "datum": "2026-12-16",
-      "slutdatum": "2026-12-16",
-      "starttid": "16:00",
-      "sluttid": "16:30",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": 8,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_strapisagostundbild_55dfce87bd.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/sagolasning-16",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-z4zx1xq6c5s0l1v2fbgjflyc",
-      "titel": "Sagostund!",
-      "beskrivning": "Välkomna på sagostund!\nBibliotekarie högläser bilderböcker som passar barn från cirka 3 år.\n\nDrop in!",
-      "arrangor": "Stadsbiblioteket Spelbomskan",
-      "plats": "Stadsbiblioteket Spelbomskan",
-      "stadsdel": null,
-      "lat": 59.34327,
-      "lon": 18.05349,
-      "datum": "2026-12-16",
-      "slutdatum": "2026-12-16",
-      "starttid": "16:00",
-      "sluttid": "16:30",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": null,
-        "kalla": "undre gräns i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Nyhetsbrev_webb_76_ef0940f119.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-383",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-igkvshmw1jjh6fj6xb3wtoav",
-      "titel": "Föräldrakafé",
-      "beskrivning": "Välkommen till vårt mysiga föräldrakafé!\nHär kan du som förälder träffa andra föräldrar och dela erfarenheter, skapa och pyssla, ta del av kulturhusets aktiviteter, umgås och fika. Kom precis som du är – med eller utan barn!\nAlla föräldrar är varmt välkomna och ingen föranmälan behövs.",
-      "arrangor": "Östberga bibliotek",
-      "plats": "Östberga bibliotek",
-      "stadsdel": null,
-      "lat": 59.28896,
-      "lon": 18.03338,
-      "datum": "2026-12-17",
-      "slutdatum": "2026-12-17",
-      "starttid": "09:45",
-      "sluttid": "11:30",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Övrigt",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_kategori_rim_och_ramsor_1_d086a39059.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/foraldrakafe-4",
-      "kalla": "Stockholms stadsbibliotek"
-    },
     {
       "id": "bib-idc8igj2hbzqb6ewjpnysbaa",
       "titel": "Julpyssla pepparkakshus",
@@ -228,37 +42,6 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Julpyssel_pepparkakshus_ca7990e764.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/julpyssla-pepparkakshus-2",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-msrqldf4pef0yx60dyut62ae",
-      "titel": "Nötknäpparen - en julsaga för alla sinnen!",
-      "beskrivning": "Följ med på en magisk och sinnlig stund på biblioteket! Fritt tolkat efter E.T.A. Hoffmanns klassiska julsaga och till Pjotr Tjajkovskijs stämningsfulla musik. \n\nFör bebisar som kan sitta eller krypa och deras vuxna, ca 5-12 månader.",
-      "arrangor": "Vällingby bibliotek",
-      "plats": "Vällingby bibliotek",
-      "stadsdel": null,
-      "lat": 59.36245,
-      "lon": 17.8705,
-      "datum": "2026-12-17",
-      "slutdatum": "2026-12-17",
-      "starttid": "10:30",
-      "sluttid": "11:00",
-      "aterkommande": true,
-      "kraverBokning": true,
-      "alder": {
-        "fran": 0,
-        "till": 1,
-        "kalla": "månadsålder i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Teater",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Noetknaepparen_webb_7b3faaa72b.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/notknapparen-en-julsaga-for-alla-sinnen-2",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -476,37 +259,6 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-85",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-j6zvjqyz5bwutx15jhyi0n3f",
-      "titel": "Kreativ torsdag",
-      "beskrivning": "Välkommen att skapa och pyssla tillsammans på biblioteket. Vi ses vid stora bordet vid fönstret! Ingen föranmälan, men kom gärna i tid! \nBibblan bjuder på fika :-)",
-      "arrangor": "Enskede bibliotek",
-      "plats": "Enskede bibliotek",
-      "stadsdel": null,
-      "lat": 59.28539,
-      "lon": 18.09432,
-      "datum": "2026-12-17",
-      "slutdatum": "2026-12-17",
-      "starttid": "16:00",
-      "sluttid": "17:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_kreativtorsdag_webben_0d52c7d1a4.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-torsdag-73",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -4137,6 +3889,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-f1xgkec6mm9c0b0epj6z6nl5",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-01-12",
+      "slutdatum": "2027-01-12",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1385",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ht5dnko1wr5epbzwu6pyfq9u",
       "titel": "Högläsning",
       "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
@@ -5036,6 +4819,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-n1i5hr98qq35ydail89kojak",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-01-19",
+      "slutdatum": "2027-01-19",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-153",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-iqddotklkrgw59ejhn16pagv",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-01-19",
+      "slutdatum": "2027-01-19",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1386",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-vpfe96wonpzlmydmxtqwfogl",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -5188,6 +5033,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_82_4fd7c70c07.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagolasning-18",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-gzgieywsf4b58ahtayqloffl",
+      "titel": "Babybubblor och sång",
+      "beskrivning": "Vi bubblar, sjunger och ramsar med våra minsta 3-18 månader.\n\nVi hjälper varandra att komma ihåg sånger och ramsor. Kanske vi lär oss nya!",
+      "arrangor": "Brommaplans bibliotek",
+      "plats": "Brommaplans bibliotek",
+      "stadsdel": null,
+      "lat": 59.33879,
+      "lon": 17.94015,
+      "datum": "2027-01-21",
+      "slutdatum": "2027-01-21",
+      "starttid": "13:30",
+      "sluttid": "14:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babybubblor_b7aa5dff96.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybubblor-och-sang-104",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -5780,6 +5656,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ojunhxgc1q900bjofse11kbo",
+      "titel": "Sagostund",
+      "beskrivning": "På söndagar läser en bibliotekarie bilderböcker som passar barn i förskoleåldern. Välkomna hela familjen!",
+      "arrangor": "Örby bibliotek",
+      "plats": "Örby bibliotek",
+      "stadsdel": null,
+      "lat": 59.27519,
+      "lon": 18.02762,
+      "datum": "2027-01-24",
+      "slutdatum": "2027-01-24",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 1,
+        "till": 5,
+        "kalla": "förskoleålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Sagostund_Oerby_514b51caab.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-506",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-y3kecp6rxx40na356cefjzhf",
       "titel": "Baby Rhyme Time",
       "beskrivning": "Songs, rythm and movement for 0-3 year olds and their parents and carers.",
@@ -6028,6 +5935,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-g8om8ym066g0y3kex652wiuh",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-01-26",
+      "slutdatum": "2027-01-26",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-154",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-qv79v28ynbq7hutse8gi5an3",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-01-26",
+      "slutdatum": "2027-01-26",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1387",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ihm5wwmtk8go3pwsuwzh39xt",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -6118,6 +6087,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babysang_hemsida_hoesten_2026_c1055661c7.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/poesicirkel-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-adpzi37rpgta7owek48e6hmk",
+      "titel": "After föris",
+      "beskrivning": "Under tre eftermiddagar i början av året kör vi After föris på Björkhagens bibliotek. Kom efter förskolan. Vi bjuder på frukt och saga, sång eller annat mysigt.\n\nFör förskolebarn och deras vuxna, ingen föranmälan behövs.\nVälkomna!",
+      "arrangor": "Björkhagens bibliotek",
+      "plats": "Björkhagens bibliotek",
+      "stadsdel": null,
+      "lat": 59.29074,
+      "lon": 18.11673,
+      "datum": "2027-01-27",
+      "slutdatum": "2027-01-27",
+      "starttid": "16:00",
+      "sluttid": "16:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_foeris_hemsidan_b747dc93d8.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-foris-120",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7051,6 +7051,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-t9sjbwzi3gbkyi1gjbe2l802",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-02-02",
+      "slutdatum": "2027-02-02",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-155",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-q149l9cvtk5lt1ctz8c663ly",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-02-02",
+      "slutdatum": "2027-02-02",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1388",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-a8p1szm91psihe1pv2ga5axp",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -7702,6 +7764,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-h1v5i2p1hs7tfp3ptgcxxawe",
+      "titel": "Sagostund",
+      "beskrivning": "På söndagar läser en bibliotekarie bilderböcker som passar barn i förskoleåldern. Välkomna hela familjen!",
+      "arrangor": "Örby bibliotek",
+      "plats": "Örby bibliotek",
+      "stadsdel": null,
+      "lat": 59.27519,
+      "lon": 18.02762,
+      "datum": "2027-02-07",
+      "slutdatum": "2027-02-07",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 1,
+        "till": 5,
+        "kalla": "förskoleålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Sagostund_Oerby_514b51caab.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-507",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-bc732h2x3lah5x2y0bapvgy8",
       "titel": "Babymingel",
       "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
@@ -7950,6 +8043,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-a5xswf7k1hxpqt8sfcnyajh4",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-02-09",
+      "slutdatum": "2027-02-09",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-156",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-hi672ircqghbm4va7etn6jsq",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-02-09",
+      "slutdatum": "2027-02-09",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1389",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ita5yyy5jfnluamlhs4gi1z3",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -8009,6 +8164,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Namnloes_design_4_f6bac3650e.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mama-village-creative-time-for-moms-babies-2",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-my28wj9npoocj96da4nrr7e2",
+      "titel": "After föris",
+      "beskrivning": "Under tre eftermiddagar i början av året kör vi After föris på Björkhagens bibliotek. Kom efter förskolan. Vi bjuder på frukt och saga, sång eller annat mysigt.\n\nFör förskolebarn och deras vuxna, ingen föranmälan behövs.\nVälkomna!",
+      "arrangor": "Björkhagens bibliotek",
+      "plats": "Björkhagens bibliotek",
+      "stadsdel": null,
+      "lat": 59.29074,
+      "lon": 18.11673,
+      "datum": "2027-02-10",
+      "slutdatum": "2027-02-10",
+      "starttid": "16:00",
+      "sluttid": "16:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_foeris_hemsidan_b747dc93d8.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-foris-121",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -8942,6 +9128,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-t147t645ly5na5w9a3wtgumk",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-02-16",
+      "slutdatum": "2027-02-16",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-157",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ao60mi8iu8w1das2ak8oygry",
       "titel": "Sagostund",
       "beskrivning": "Kl 16.00 läser vi högt på Hagsätra bibliotek. Välkommen att tillsammans med ditt barn lyssna på en bok med bilder. Du behöver inte anmäla dig. Passar bra för dig som tycker om att lyssna på bilderböcker.",
@@ -8970,6 +9187,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Kopia_av_Strapi_Bilder_till_Kalendern_b4281fb193.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-481",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-vum4aj02somvym0laopxw9ic",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-02-16",
+      "slutdatum": "2027-02-16",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1390",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9125,6 +9373,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_82_4fd7c70c07.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagolasning-22",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-n69ficmiaib98098uba2u94k",
+      "titel": "Babybubblor och sång",
+      "beskrivning": "Vi bubblar, sjunger och ramsar med våra minsta 3-18 månader.\n\nVi hjälper varandra att komma ihåg sånger och ramsor. Kanske vi lär oss nya!",
+      "arrangor": "Brommaplans bibliotek",
+      "plats": "Brommaplans bibliotek",
+      "stadsdel": null,
+      "lat": 59.33879,
+      "lon": 17.94015,
+      "datum": "2027-02-18",
+      "slutdatum": "2027-02-18",
+      "starttid": "13:30",
+      "sluttid": "14:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babybubblor_b7aa5dff96.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybubblor-och-sang-105",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9686,6 +9965,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ahkcaa8hgq110za9fcas5kjx",
+      "titel": "Sagostund",
+      "beskrivning": "På söndagar läser en bibliotekarie bilderböcker som passar barn i förskoleåldern. Välkomna hela familjen!",
+      "arrangor": "Örby bibliotek",
+      "plats": "Örby bibliotek",
+      "stadsdel": null,
+      "lat": 59.27519,
+      "lon": 18.02762,
+      "datum": "2027-02-21",
+      "slutdatum": "2027-02-21",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 1,
+        "till": 5,
+        "kalla": "förskoleålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Sagostund_Oerby_514b51caab.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-508",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "kul-historiedetektiverna-mysteriet-med-den-forsvunna-naktergalen",
       "titel": "Historiedetektiverna: Mysteriet med den försvunna näktergalen",
       "beskrivning": "En av världens vackraste röster är borta. Nu vill en tidsresande vaktmästare att vi ska lösa mysteriet och hitta rösten. Från 7 år.",
@@ -9965,6 +10275,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-cud8363glbvzn4sdsrdnwibl",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-02-23",
+      "slutdatum": "2027-02-23",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-158",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-ayoezmnldm4korxbdh42vnde",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-02-23",
+      "slutdatum": "2027-02-23",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1391",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-rnzxux53ssfe6u7q6btqzuh4",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -10055,6 +10427,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babysang_hemsida_hoesten_2026_c1055661c7.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/poesicirkel-2",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-jakyvhdmhvdlun57xk4oopxr",
+      "titel": "After föris",
+      "beskrivning": "Under tre eftermiddagar i början av året kör vi After föris på Björkhagens bibliotek. Kom efter förskolan. Vi bjuder på frukt och saga, sång eller annat mysigt.\n\nFör förskolebarn och deras vuxna, ingen föranmälan behövs.\nVälkomna!",
+      "arrangor": "Björkhagens bibliotek",
+      "plats": "Björkhagens bibliotek",
+      "stadsdel": null,
+      "lat": 59.29074,
+      "lon": 18.11673,
+      "datum": "2027-02-24",
+      "slutdatum": "2027-02-24",
+      "starttid": "16:00",
+      "sluttid": "16:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_After_foeris_hemsidan_b747dc93d8.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/after-foris-122",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -10988,6 +11391,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-k2q0mdodojnao2pyidqdepq5",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-03-02",
+      "slutdatum": "2027-03-02",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-159",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-xv22wvju96y52iyxu0466nue",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-03-02",
+      "slutdatum": "2027-03-02",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1392",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-xrtntli85evr6gcznffrv1js",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -11856,6 +12321,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-rme2rq8yrv2fjd5r65xfyhd7",
+      "titel": "Sagostund",
+      "beskrivning": "På söndagar läser en bibliotekarie bilderböcker som passar barn i förskoleåldern. Välkomna hela familjen!",
+      "arrangor": "Örby bibliotek",
+      "plats": "Örby bibliotek",
+      "stadsdel": null,
+      "lat": 59.27519,
+      "lon": 18.02762,
+      "datum": "2027-03-07",
+      "slutdatum": "2027-03-07",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 1,
+        "till": 5,
+        "kalla": "förskoleålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Sagostund_Oerby_514b51caab.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-509",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ylq2hgovbmddu1veb25wa676",
       "titel": "Bäbissnack",
       "beskrivning": "Förälder till bäbis i Hässelby? Välkommen till Hässelby villastads bibliotek med din bäbis för att rimramsa och få boktips. Bibliotekarien pratar språkutveckling och tipsar om lämpliga böcker för de allra yngsta. Några ramsor och babytecken gör vi tillsammans. Framförallt hoppas vi på en mysig stund med tillgång till biblioteket utanför öppettiden. Ålder 8-12 månader Drop in!",
@@ -12101,6 +12597,68 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1375",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-jkk7grqxzhzm5uoj2e3x6tby",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-03-09",
+      "slutdatum": "2027-03-09",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-160",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-dqwxq81h17m5x0q76uzudbdv",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-03-09",
+      "slutdatum": "2027-03-09",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1393",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -13096,6 +13654,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ilekgc0xw94zhbdg8q3ll4iz",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-03-16",
+      "slutdatum": "2027-03-16",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-161",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-l2t71keenyouwhqfx82f3rij",
       "titel": "Sagostund",
       "beskrivning": "Kl 16.00 läser vi högt på Hagsätra bibliotek. Välkommen att tillsammans med ditt barn lyssna på en bok med bilder. Du behöver inte anmäla dig. Passar bra för dig som tycker om att lyssna på bilderböcker.",
@@ -13124,6 +13713,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Kopia_av_Strapi_Bilder_till_Kalendern_b4281fb193.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-482",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-khawk5c7iw0h5z0qca0uimmk",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-03-16",
+      "slutdatum": "2027-03-16",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1394",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -13809,6 +14429,37 @@
       "kalla": "kultur.stockholm"
     },
     {
+      "id": "bib-u5g03nwbtwp2zqlp7m4juc1p",
+      "titel": "Sagostund",
+      "beskrivning": "På söndagar läser en bibliotekarie bilderböcker som passar barn i förskoleåldern. Välkomna hela familjen!",
+      "arrangor": "Örby bibliotek",
+      "plats": "Örby bibliotek",
+      "stadsdel": null,
+      "lat": 59.27519,
+      "lon": 18.02762,
+      "datum": "2027-03-21",
+      "slutdatum": "2027-03-21",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 1,
+        "till": 5,
+        "kalla": "förskoleålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Sagostund_Oerby_514b51caab.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-510",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "kul-historiedetektiverna-mysteriet-med-den-snarkande-ankan22",
       "titel": "Historiedetektiverna: Mysteriet med den snarkande änkan",
       "beskrivning": "Änkan Bökman levde i Gamla stan på 1500-talet. Tre äkta män hann hon med och nu ligger hon och snarkar på museet. Trodde vi … Passar barn från 7 år.",
@@ -14088,6 +14739,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-asp1ywxjwi0e90z42rj51wg0",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-03-23",
+      "slutdatum": "2027-03-23",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-162",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-wov6wesdsmea77ud64qxj8n8",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-03-23",
+      "slutdatum": "2027-03-23",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1395",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-lsp5ev6zdpn3to21bn2tld8v",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -14271,6 +14984,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Svenska_med_baby_c3fe40ad9a.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/svenska-med-baby-230",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-zee7sxfkbcofnxtad0maz6ir",
+      "titel": "Babybubblor och sång",
+      "beskrivning": "Vi bubblar, sjunger och ramsar med våra minsta 3-18 månader.\n\nVi hjälper varandra att komma ihåg sånger och ramsor. Kanske vi lär oss nya!",
+      "arrangor": "Brommaplans bibliotek",
+      "plats": "Brommaplans bibliotek",
+      "stadsdel": null,
+      "lat": 59.33879,
+      "lon": 17.94015,
+      "datum": "2027-03-25",
+      "slutdatum": "2027-03-25",
+      "starttid": "13:30",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babybubblor_b7aa5dff96.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybubblor-och-sang-103",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -14891,6 +15635,68 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1378",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-lhbtdgqz7t8cu6h13xc9655u",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-03-30",
+      "slutdatum": "2027-03-30",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-163",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-jdpvntywqttdif6mbhhb8ocs",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-03-30",
+      "slutdatum": "2027-03-30",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1396",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -15762,6 +16568,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-kdp08rqmmd6qh1vds7m1epxg",
+      "titel": "Sagostund",
+      "beskrivning": "På söndagar läser en bibliotekarie bilderböcker som passar barn i förskoleåldern. Välkomna hela familjen!",
+      "arrangor": "Örby bibliotek",
+      "plats": "Örby bibliotek",
+      "stadsdel": null,
+      "lat": 59.27519,
+      "lon": 18.02762,
+      "datum": "2027-04-04",
+      "slutdatum": "2027-04-04",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 1,
+        "till": 5,
+        "kalla": "förskoleålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Sagostund_Oerby_514b51caab.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-511",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-fb9r45kgbcmaoujjbpg2gshn",
       "titel": "Babymingel",
       "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
@@ -15976,6 +16813,68 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1379",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-hcdw16nyblcihy10lfngsurc",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-04-06",
+      "slutdatum": "2027-04-06",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-164",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-qfwg8lyt4ldacopjs310whmm",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-04-06",
+      "slutdatum": "2027-04-06",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1397",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -16878,6 +17777,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-mgcb2c1pkm1a4s4filgtr5cl",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-04-13",
+      "slutdatum": "2027-04-13",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-165",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-mk26kafo0bs2nfagexdixatg",
       "titel": "Sagostund",
       "beskrivning": "Kl 16.00 läser vi högt på Hagsätra bibliotek. Välkommen att tillsammans med ditt barn lyssna på en bok med bilder. Du behöver inte anmäla dig. Passar bra för dig som tycker om att lyssna på bilderböcker.",
@@ -16906,6 +17836,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Kopia_av_Strapi_Bilder_till_Kalendern_b4281fb193.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-480",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-kugyh4j45st9lwt1lj5w29mu",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-04-13",
+      "slutdatum": "2027-04-13",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1398",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -17653,6 +18614,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-lr58t1c13zan9h35cqtyte99",
+      "titel": "Sagostund",
+      "beskrivning": "På söndagar läser en bibliotekarie bilderböcker som passar barn i förskoleåldern. Välkomna hela familjen!",
+      "arrangor": "Örby bibliotek",
+      "plats": "Örby bibliotek",
+      "stadsdel": null,
+      "lat": 59.27519,
+      "lon": 18.02762,
+      "datum": "2027-04-18",
+      "slutdatum": "2027-04-18",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 1,
+        "till": 5,
+        "kalla": "förskoleålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Sagostund_Oerby_514b51caab.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-512",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-d0ukwe75ibx4o5kgzh5t2itn",
       "titel": "Bäbissnack",
       "beskrivning": "Förälder till bäbis i Hässelby? Välkommen till Hässelby villastads bibliotek med din bäbis för att rimramsa och få boktips. Bibliotekarien pratar språkutveckling och tipsar om lämpliga böcker för de allra yngsta. Några ramsor och babytecken gör vi tillsammans. Framförallt hoppas vi på en mysig stund med tillgång till biblioteket utanför öppettiden. Ålder 8-12 månader Drop in!",
@@ -17901,6 +18893,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-g0c4ft0v92k23nn2r5d45vbp",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-04-20",
+      "slutdatum": "2027-04-20",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-166",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-k1o7frfvxjrs309ol2bxpe6k",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-04-20",
+      "slutdatum": "2027-04-20",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1399",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ayggcvvmoplp0p6p014i60db",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -18053,6 +19107,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Svenska_med_baby_c3fe40ad9a.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/svenska-med-baby-234",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-khvbrrrqlsfvmnqsod13bdj9",
+      "titel": "Babybubblor och sång",
+      "beskrivning": "Vi bubblar, sjunger och ramsar med våra minsta 3-18 månader.\n\nVi hjälper varandra att komma ihåg sånger och ramsor. Kanske vi lär oss nya!",
+      "arrangor": "Brommaplans bibliotek",
+      "plats": "Brommaplans bibliotek",
+      "stadsdel": null,
+      "lat": 59.33879,
+      "lon": 17.94015,
+      "datum": "2027-04-22",
+      "slutdatum": "2027-04-22",
+      "starttid": "13:30",
+      "sluttid": "14:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babybubblor_b7aa5dff96.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybubblor-och-sang-102",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -18955,6 +20040,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-g98zbmlelh9ljsh6o416vxsw",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-04-27",
+      "slutdatum": "2027-04-27",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-167",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-btwq5ndx3kx16suqageu74ok",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-04-27",
+      "slutdatum": "2027-04-27",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1400",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-bnmcn3ukxju8leo9rmt31vjk",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -19513,6 +20660,37 @@
       "kalla": "kultur.stockholm"
     },
     {
+      "id": "bib-drp0nnhcre3u8cu60qk7lwsi",
+      "titel": "Sagostund",
+      "beskrivning": "På söndagar läser en bibliotekarie bilderböcker som passar barn i förskoleåldern. Välkomna hela familjen!",
+      "arrangor": "Örby bibliotek",
+      "plats": "Örby bibliotek",
+      "stadsdel": null,
+      "lat": 59.27519,
+      "lon": 18.02762,
+      "datum": "2027-05-02",
+      "slutdatum": "2027-05-02",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 1,
+        "till": 5,
+        "kalla": "förskoleålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Sagostund_Oerby_514b51caab.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-513",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-dgmck0pdtayjh2bzejkqppsr",
       "titel": "Babymingel",
       "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
@@ -19727,6 +20905,68 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1383",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-pu347qyejj19z7lb8jjlhgw1",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-05-04",
+      "slutdatum": "2027-05-04",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-168",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-kz5epym97wx0dn0q6gbpq45i",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-05-04",
+      "slutdatum": "2027-05-04",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1401",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -20474,6 +21714,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-yl2v8w77l37hqyy2674hoq66",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-05-11",
+      "slutdatum": "2027-05-11",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-169",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ya2s5n5ib4arus91mx2wv6jx",
       "titel": "Sagostund",
       "beskrivning": "Kl 16.00 läser vi högt på Hagsätra bibliotek. Välkommen att tillsammans med ditt barn lyssna på en bok med bilder. Du behöver inte anmäla dig. Passar bra för dig som tycker om att lyssna på bilderböcker.",
@@ -20502,6 +21773,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Kopia_av_Strapi_Bilder_till_Kalendern_b4281fb193.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-483",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-mynxk9wur3zys9fja1i55xwa",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-05-11",
+      "slutdatum": "2027-05-11",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1402",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -21218,6 +22520,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-xftcd19vdtfl32syprimqldw",
+      "titel": "Sagostund",
+      "beskrivning": "På söndagar läser en bibliotekarie bilderböcker som passar barn i förskoleåldern. Välkomna hela familjen!",
+      "arrangor": "Örby bibliotek",
+      "plats": "Örby bibliotek",
+      "stadsdel": null,
+      "lat": 59.27519,
+      "lon": 18.02762,
+      "datum": "2027-05-16",
+      "slutdatum": "2027-05-16",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 1,
+        "till": 5,
+        "kalla": "förskoleålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Sagostund_Oerby_514b51caab.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-514",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ii4e3neqkzkxxhellu5bymkb",
       "titel": "Bäbissnack",
       "beskrivning": "Förälder till bäbis i Hässelby? Välkommen till Hässelby villastads bibliotek med din bäbis för att rimramsa och få boktips. Bibliotekarien pratar språkutveckling och tipsar om lämpliga böcker för de allra yngsta. Några ramsor och babytecken gör vi tillsammans. Framförallt hoppas vi på en mysig stund med tillgång till biblioteket utanför öppettiden. Ålder 8-12 månader Drop in!",
@@ -21435,6 +22768,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-tmblfq93tv204ovxppd8qd24",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-05-18",
+      "slutdatum": "2027-05-18",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-170",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-c3eymk0x4dfo64a4nev5pd2e",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-05-18",
+      "slutdatum": "2027-05-18",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1403",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-zit89t7lslhtw0h2jjmj4i18",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -21556,6 +22951,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_82_4fd7c70c07.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagolasning-35",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-e7sf6tj97qi140s3jtz61dsm",
+      "titel": "Babybubblor och sång",
+      "beskrivning": "Vi bubblar, sjunger och ramsar med våra minsta 3-18 månader.\n\nVi hjälper varandra att komma ihåg sånger och ramsor. Kanske vi lär oss nya!",
+      "arrangor": "Brommaplans bibliotek",
+      "plats": "Brommaplans bibliotek",
+      "stadsdel": null,
+      "lat": 59.33879,
+      "lon": 17.94015,
+      "datum": "2027-05-20",
+      "slutdatum": "2027-05-20",
+      "starttid": "13:30",
+      "sluttid": "14:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babybubblor_b7aa5dff96.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybubblor-och-sang-106",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -22241,6 +23667,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-do65u11i5j3plklpk7igbrlm",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-05-25",
+      "slutdatum": "2027-05-25",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-171",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-plbtfwxcyzqdspwxxklcgio4",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-05-25",
+      "slutdatum": "2027-05-25",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1404",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-cp9oxzhz4x13ggwr94v8z5h7",
       "titel": "Babysång",
       "beskrivning": "Varmt välkomna på babysång på Hornstulls bibliotek varje onsdag klockan 9.30-10 då vi sjunger och ramsar tillsammans! Sångstunden är för bebisar 4-10 månader och deras vuxna. Observera att du måste föranmäla dig- antalet platser är begränsat. Denna tid är biblioteket stängt för allmänheten, så ring på dörren. Kom gärna i god tid - vi öppnar från klockan 9.15 för er som ska på evenemanget. OBS! En bokning gäller för både förälder och barn!",
@@ -22799,6 +24287,37 @@
       "kalla": "kultur.stockholm"
     },
     {
+      "id": "bib-q9l6exqvdz6zoxft1t7i1v61",
+      "titel": "Sagostund",
+      "beskrivning": "På söndagar läser en bibliotekarie bilderböcker som passar barn i förskoleåldern. Välkomna hela familjen!",
+      "arrangor": "Örby bibliotek",
+      "plats": "Örby bibliotek",
+      "stadsdel": null,
+      "lat": 59.27519,
+      "lon": 18.02762,
+      "datum": "2027-05-30",
+      "slutdatum": "2027-05-30",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 1,
+        "till": 5,
+        "kalla": "förskoleålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Sagostund_Oerby_514b51caab.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-515",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ozecztt8kxccn4bf3jembygg",
       "titel": "Babymingel",
       "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
@@ -22951,6 +24470,68 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-50",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-ytqulphts07ji6rrlsp0vqbs",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-06-01",
+      "slutdatum": "2027-06-01",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-172",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-mg3tj1s3mcyybowg8zh9f3r0",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-06-01",
+      "slutdatum": "2027-06-01",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1405",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -23512,6 +25093,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-bhi70w8bljht1mm7jn1g5j0k",
+      "titel": "Räknestuga med Mattecentrum",
+      "beskrivning": "Vill du ha hjälp med matten? Kom och få gratis hjälp av volontärer från Mattecentrum! Vi hjälper till med matteläxor upp till och med gymnasienivå. Mattecentrum är en ideell förening som driver räknestugor runt om i Sverige. Alla är välkomna oavsett ålder eller vilken skola man går i. Går du i grundskolan, på gymnasiet, komvux eller är förälder som vill repetera för att hjälpa sina barn? Alla är välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-06-08",
+      "slutdatum": "2027-06-08",
+      "starttid": "16:00",
+      "sluttid": "18:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-173",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-cnnn2myhez4tbkkb5ots3mgx",
       "titel": "Sagostund",
       "beskrivning": "Kl 16.00 läser vi högt på Hagsätra bibliotek. Välkommen att tillsammans med ditt barn lyssna på en bok med bilder. Du behöver inte anmäla dig. Passar bra för dig som tycker om att lyssna på bilderböcker.",
@@ -23540,6 +25152,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Kopia_av_Strapi_Bilder_till_Kalendern_b4281fb193.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-484",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-pa8bpeamou6ldsdmlk8jv905",
+      "titel": "Läxhjälp",
+      "beskrivning": "Tycker du läxan är svår? Behöver du hjälp med en uppgift? Välkommen till läxhjälpen hos oss! Du får möta volontärer från Röda korset som hjälper dig. Det kostar inget och du behöver inte anmäla dig i förväg.",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-06-08",
+      "slutdatum": "2027-06-08",
+      "starttid": "17:00",
+      "sluttid": "19:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "okänd"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Läxhjälp",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1406",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -24160,6 +25803,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-262",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-es16t5isol8ta3itoyzcsabx",
+      "titel": "Babybubblor och sång",
+      "beskrivning": "Vi bubblar, sjunger och ramsar med våra minsta 3-18 månader.\n\nVi hjälper varandra att komma ihåg sånger och ramsor. Kanske vi lär oss nya!",
+      "arrangor": "Brommaplans bibliotek",
+      "plats": "Brommaplans bibliotek",
+      "stadsdel": null,
+      "lat": 59.33879,
+      "lon": 17.94015,
+      "datum": "2027-06-24",
+      "slutdatum": "2027-06-24",
+      "starttid": "13:30",
+      "sluttid": "14:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babybubblor_b7aa5dff96.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybubblor-och-sang-107",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
