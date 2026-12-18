@@ -1,9 +1,9 @@
 {
-  "uppdaterad": "2026-12-17T10:44:19.164Z",
-  "antal": 835,
+  "uppdaterad": "2026-12-18T10:15:50.965Z",
+  "antal": 866,
   "kallor": {
     "Stockholms stadsbibliotek": {
-      "antal": 775,
+      "antal": 806,
       "fel": null
     },
     "kultur.stockholm": {
@@ -11,349 +11,8 @@
       "fel": null
     }
   },
-  "utan_koordinat": 2,
+  "utan_koordinat": 7,
   "evenemang": [
-    {
-      "id": "bib-idc8igj2hbzqb6ewjpnysbaa",
-      "titel": "Julpyssla pepparkakshus",
-      "beskrivning": "Välkommen in i värmen och julpyssla på Björkhagens bibliotek. Under några dagar före jul plockar vi fram vårt pysselbord, där du kan tillverka dina egna pepparkakshus i papper. Ta med hela familjen. Drop-in, ingen föranmälan.",
-      "arrangor": "Björkhagens bibliotek",
-      "plats": "Björkhagens bibliotek",
-      "stadsdel": null,
-      "lat": 59.29074,
-      "lon": 18.11673,
-      "datum": "2026-12-17",
-      "slutdatum": "2026-12-17",
-      "starttid": "10:00",
-      "sluttid": "18:00",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Julpyssel_pepparkakshus_ca7990e764.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/julpyssla-pepparkakshus-2",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-ozc8o8ebkp4jbslmvvamkt5w",
-      "titel": "Nötknäpparen - en julsaga för alla sinnen!",
-      "beskrivning": "Följ med på en magisk och sinnlig stund på biblioteket! Fritt tolkat efter E.T.A. Hoffmanns klassiska julsaga och till Pjotr Tjajkovskijs stämningsfulla musik. \n\nFör barn födda 2025, 1-2 år.",
-      "arrangor": "Vällingby bibliotek",
-      "plats": "Vällingby bibliotek",
-      "stadsdel": null,
-      "lat": 59.36245,
-      "lon": 17.8705,
-      "datum": "2026-12-17",
-      "slutdatum": "2026-12-17",
-      "starttid": "13:00",
-      "sluttid": "13:30",
-      "aterkommande": true,
-      "kraverBokning": true,
-      "alder": {
-        "fran": 1,
-        "till": 2,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Teater",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Noetknaepparen_1_2_webb_24becfc58a.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/notknapparen-en-julsaga-for-alla-sinnen-5",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-lyhp80ahah7hqj3uar8qtit4",
-      "titel": "Babybubblor och sång",
-      "beskrivning": "Vi bubblar, sjunger och ramsar med våra minsta 3-8 månader.\n\nVi hjälper varandra att komma ihåg sånger och ramsor. Kanske lär vi oss nya. \nVälkomna!",
-      "arrangor": "Brommaplans bibliotek",
-      "plats": "Brommaplans bibliotek",
-      "stadsdel": null,
-      "lat": 59.33879,
-      "lon": 17.94015,
-      "datum": "2026-12-17",
-      "slutdatum": "2026-12-17",
-      "starttid": "13:30",
-      "sluttid": "14:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 0,
-        "till": 1,
-        "kalla": "månadsålder i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sångstund",
-      "underkategori": "Rim och ramsor",
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babybubblor_dfa0334aa1.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/babybubblor-och-sang-101",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-z3ntgc6v3pp9j75ou1maiuxu",
-      "titel": "Julsångsaga",
-      "beskrivning": "Program för barn 0-2 år och deras vuxna. Fri entré men förbokning krävs.\nVi läser, sjunger och låter vi en julig pekbok tillsammans. Avslutas med juliga boktips.",
-      "arrangor": "Rum för barn, Kulturhuset",
-      "plats": "Rum för barn, Kulturhuset",
-      "stadsdel": null,
-      "lat": 59.33204,
-      "lon": 18.06507,
-      "datum": "2026-12-17",
-      "slutdatum": "2026-12-17",
-      "starttid": "14:30",
-      "sluttid": "14:45",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 0,
-        "till": 2,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sångstund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_julsangsaga_1200x630_bibliotekssidor_c8ba115e28.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/sangsaga-33",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-smblvus8vd63d4zzgf1fz8bc",
-      "titel": "Adventsläsning och lucköppning",
-      "beskrivning": "Kom och lyssna på Glitterkalendern – en julsaga och öppna dagens kalenderlucka!",
-      "arrangor": "Farsta bibliotek",
-      "plats": "Farsta bibliotek",
-      "stadsdel": null,
-      "lat": 59.24254,
-      "lon": 18.09001,
-      "datum": "2026-12-17",
-      "slutdatum": "2026-12-17",
-      "starttid": "15:30",
-      "sluttid": "15:45",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Adventslaesning_Bild_till_webben_4fa8b83ed6.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/adventslasning-och-luckoppning-44",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-x3fnzpzia6s5ssojbk5lqucp",
-      "titel": "Kreativ torsdag på Östberga bibliotek",
-      "beskrivning": "En skapandeverkstad för dig som är mellan 7 och 13 år gammal. Varje torsdag! Ingen föranmälan krävs.",
-      "arrangor": "Östberga bibliotek",
-      "plats": "Östberga bibliotek",
-      "stadsdel": null,
-      "lat": 59.28896,
-      "lon": 18.03338,
-      "datum": "2026-12-17",
-      "slutdatum": "2026-12-17",
-      "starttid": "15:30",
-      "sluttid": "17:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 7,
-        "till": 13,
-        "kalla": "mellan x och y i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_1_8e92524472.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/kreativ-torsdag-pa-ostberga-bibliotek-125",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-t5aenff2cwqjy0l28sibggrm",
-      "titel": "Torsdagsklubben",
-      "beskrivning": "Kom och skapa med oss på torsdagar efter skolan! Vi använder konst och böcker som inspiration, och kommer att testa olika material och tekniker, pyssla loss och såklart fika. Drop in. Vi stänger dörren 10 minuter efter start.",
-      "arrangor": "Kista bibliotek",
-      "plats": "Kista bibliotek",
-      "stadsdel": null,
-      "lat": 59.40217,
-      "lon": 17.94552,
-      "datum": "2026-12-17",
-      "slutdatum": "2026-12-17",
-      "starttid": "15:30",
-      "sluttid": "17:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 6,
-        "till": 12,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_aa7105d938.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/torsdagsklubben-159",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-baiwjblfsj19sq4p5l6ibjjy",
-      "titel": "Högläsning",
-      "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna!",
-      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
-      "plats": "Kungsholmens bibliotek Internationella biblioteket",
-      "stadsdel": null,
-      "lat": 59.33288,
-      "lon": 18.03129,
-      "datum": "2026-12-17",
-      "slutdatum": "2026-12-17",
-      "starttid": "16:00",
-      "sluttid": "16:15",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": 6,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-85",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-zivp8n7uogj4g2y3rxv016m9",
-      "titel": "Mangahäng",
-      "beskrivning": "Välkommen till mangahäng på Högdalens bibliotek! Under träffarna gör vi allt från att pyssla till att diskutera våra favorit mangakaraktärer och såklart ge varandra våra bästa mangatips! Vi träffas, fikar och pratar om allt från Naruto till Sailor Moon. Perfekt för barn och unga som redan älskar Manga eller som vill dyka in i mangavärlden.",
-      "arrangor": "Högdalens bibliotek",
-      "plats": "Högdalsgången 10",
-      "stadsdel": null,
-      "lat": 59.26346,
-      "lon": 18.04257,
-      "datum": "2026-12-17",
-      "slutdatum": "2026-12-17",
-      "starttid": "16:00",
-      "sluttid": "17:00",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "okänd"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Bokcirkel",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Mangaoeversaettning_1200x630_5_c60c1db280.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/mangahang-2",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-sz06ov8scm1wg00ic0adtfxc",
-      "titel": "Adventssagostunder",
-      "beskrivning": "Varje torsdag innan jul har vi en mysig sagostund på biblioteket mellan hämtning och läggning. Passar barn från cirka 3 år. Drop in.",
-      "arrangor": "Kista bibliotek",
-      "plats": "Kista bibliotek",
-      "stadsdel": null,
-      "lat": 59.40217,
-      "lon": 17.94552,
-      "datum": "2026-12-17",
-      "slutdatum": "2026-12-17",
-      "starttid": "16:30",
-      "sluttid": "17:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 3,
-        "till": null,
-        "kalla": "undre gräns i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_0_5_bilder_till_webben_9_d5ebccd4ef.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/advent-sagostunder-3",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-md59zm0fie5hvf0a1dcwod95",
-      "titel": "Julgranen är stulen",
-      "beskrivning": "Bibliotek Rum för Barns julgran, julgranspynt och julklappar är försvunna! Vi behöver din hjälp att hitta dem och rädda julen!",
-      "arrangor": "Rum för barn, Kulturhuset",
-      "plats": "Rum för barn, Kulturhuset",
-      "stadsdel": null,
-      "lat": 59.33204,
-      "lon": 18.06507,
-      "datum": "2026-12-17",
-      "slutdatum": "2026-12-17",
-      "starttid": "16:30",
-      "sluttid": "17:30",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 6,
-        "till": 9,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Övrigt",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Untitled_Design_4_9183749c8b.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/julgranen-ar-stulen-1",
-      "kalla": "Stockholms stadsbibliotek"
-    },
     {
       "id": "bib-r4misb4vmdlkg8pa1jf006qk",
       "titel": "Vinterpyssel i Aktivitetsrummet",
@@ -2494,6 +2153,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-omwzfv1cipfhct8ochhakl17",
+      "titel": "Sommarskuggan-kalas!!",
+      "beskrivning": "Sommarskuggan har utsetts till vinnare i Barnens val 2026. Vi firar detta med ett Sommarskuggan-kalas! Det blir högläsning, Sommarskuggan-pyssel och fika.",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2026-12-29",
+      "slutdatum": "2026-12-29",
+      "starttid": "14:00",
+      "sluttid": "16:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Sommarskuggan_Illustration_Johanna_Arpiainen_a9b1c2ed2b.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sommarskuggan-kalas-2",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-h89t49zmyvea5etzwr5dyqkl",
       "titel": "Nyårspoesi- och konstworkshop",
       "beskrivning": "Vad drömmer du om inför det nya året? Vi kombinerar ord och bild i en kreativ workshop för barn från 6 år och deras vuxna. Drop in!",
@@ -3765,6 +3455,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-oad3p9bcmoagfs8umm21f2dz",
+      "titel": "Babybokprat",
+      "beskrivning": "Vi läser, sjunger och ramsar med de allra yngsta bebisarna som ännu inte börjat krypa. Måndagar 13:00 på Högdalens bibliotek.\nBokningen öppnar kl. 10 en vecka innan. En bokning gäller för ett barn och en till två vuxna, ring 08-508 30 900 om du vill ha hjälp att boka.\n\nDrop-in i mån av plats.",
+      "arrangor": "Högdalens bibliotek",
+      "plats": "Högdalens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26346,
+      "lon": 18.04257,
+      "datum": "2027-01-11",
+      "slutdatum": "2027-01-11",
+      "starttid": "13:00",
+      "sluttid": "14:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babybabbel_hemsidan_46009a2699.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybokprat-159",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-idj41jfnp4qt9lcnjivk3jie",
       "titel": "Babymingel",
       "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
@@ -4072,6 +3793,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-for-familjer-37",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-q2q6a2jnfy04k77xludzqwps",
+      "titel": "Fredagsmys för familjer",
+      "beskrivning": "Välkommen till \"Fredagsmys\" där vi myser till det med sagostund! Sagostunden passar barn i åldern 2-6 år men yngre och äldre syskon är också välkomna. Drop in!",
+      "arrangor": "Norra Djurgårdsstadens bibliotek",
+      "plats": "Norra Djurgårdsstadens bibliotek",
+      "stadsdel": null,
+      "lat": 59.35956,
+      "lon": 18.09508,
+      "datum": "2027-01-15",
+      "slutdatum": "2027-01-15",
+      "starttid": "16:00",
+      "sluttid": "16:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 2,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Fredagsmys_463073923d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/fredagsmys-for-familjer-8",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -4475,6 +4227,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Webben_Oe_ST_HT_2025_a57813829a.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/mandarin-for-barn-53",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-zeh92ospmfypcnonyi3p3oa2",
+      "titel": "Bäbisbabbel",
+      "beskrivning": "Har du en liten bebis där hemma? Välkommen på Bäbisbabbel på bibblan! Vi ramsar och sjunger välkända visor och läser pekböcker för de minsta. Efteråt finns det möjlighet att i avslappnad miljö umgås med andra föräldrar och/eller få boktips från bibliotekarien Anna. Programmet äger rum i bibliotekets ateljé. För vuxna med barn mellan ca 0-1,5 år.",
+      "arrangor": "Gubbängens bibliotek",
+      "plats": "Gubbängens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26232,
+      "lon": 18.08416,
+      "datum": "2027-01-18",
+      "slutdatum": "2027-01-18",
+      "starttid": "10:00",
+      "sluttid": "11:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_hemsidan_babybabbel_392482455b.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babisbabbel-77",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -5253,6 +5036,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-du5otwg5qwhtmdagrwax2p1l",
+      "titel": "Babysång",
+      "beskrivning": "Varmt välkomna på babysång på Tranströmerbiblioteket fredag kl. 11:00.\n\nVi sjunger och ramsar in helgen tillsammans. Sångstunden är för bebisar 4–12 månader och deras vuxna. \nEn bokning gäller för både förälder och barn!",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2027-01-22",
+      "slutdatum": "2027-01-22",
+      "starttid": "11:00",
+      "sluttid": "11:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": "TAKK",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babysang-209",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-n9c49cyx853tlxtnwkv7q2ld",
       "titel": "Extraöppet för familjer med NPF",
       "beskrivning": "Hornstulls bibliotek har extra öppet bara \nför familjer med NPF - neuropsykiatriska funktionsvariationer. Till exempel Autimsspektrumtillstånd, ADHD, ADD, och liknande tankespektra. (dvs Att ta in flera skilda infallsvinklar i stället för att låsa sig vid en enda idé.) Välkomna mellan klockan 10.00 – 11.30 lördagen 23/1, 13/2, 6/3, 17/4 & 8/5.\n\nALLTID SAGOSTUND VID SCENEN KL. 10.15 (För den som vill)",
@@ -5715,6 +5529,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_babysang_toddler1200x630beskuren_b14ac640c2.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/baby-rhyme-time-60",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-k63j2awv1lzviki4ldxz0v6x",
+      "titel": "Babybokprat",
+      "beskrivning": "Vi läser, sjunger och ramsar med de allra yngsta bebisarna som ännu inte börjat krypa. Måndagar 13:00 på Högdalens bibliotek.\nBokningen öppnar kl. 10 en vecka innan. En bokning gäller för ett barn och en till två vuxna, ring 08-508 30 900 om du vill ha hjälp att boka.\n\nDrop-in i mån av plats.",
+      "arrangor": "Högdalens bibliotek",
+      "plats": "Högdalens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26346,
+      "lon": 18.04257,
+      "datum": "2027-01-25",
+      "slutdatum": "2027-01-25",
+      "starttid": "13:00",
+      "sluttid": "14:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babybabbel_hemsidan_46009a2699.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybokprat-160",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -6400,6 +6245,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-rf2p2xp9xqou5joirhmx2eho",
+      "titel": "Fredagsmys för familjer",
+      "beskrivning": "Välkommen till \"Fredagsmys\" där vi myser till det med sagostund! Sagostunden passar barn i åldern 2-6 år men yngre och äldre syskon är också välkomna. Drop in!",
+      "arrangor": "Norra Djurgårdsstadens bibliotek",
+      "plats": "Norra Djurgårdsstadens bibliotek",
+      "stadsdel": null,
+      "lat": 59.35956,
+      "lon": 18.09508,
+      "datum": "2027-01-29",
+      "slutdatum": "2027-01-29",
+      "starttid": "16:00",
+      "sluttid": "16:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 2,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Fredagsmys_463073923d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/fredagsmys-for-familjer-11",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-n22amitd4u934ynasktgu8e0",
       "titel": "Extraöppet för familjer med NPF",
       "beskrivning": "Brommaplans bibliotek  har extraöppet för familjer med NPF (neuropsykiatriska funktionsnedsättningar) under utvalda lördagar på hösten och våren",
@@ -6769,6 +6645,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-48",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-krv7dozjh31lgjjgexu6z2pi",
+      "titel": "Bäbisbabbel",
+      "beskrivning": "Har du en liten bebis där hemma? Välkommen på Bäbisbabbel på bibblan! Vi ramsar och sjunger välkända visor och läser pekböcker för de minsta. Efteråt finns det möjlighet att i avslappnad miljö umgås med andra föräldrar och/eller få boktips från bibliotekarien Anna. Programmet äger rum i bibliotekets ateljé. För vuxna med barn mellan ca 0-1,5 år.",
+      "arrangor": "Gubbängens bibliotek",
+      "plats": "Gubbängens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26232,
+      "lon": 18.08416,
+      "datum": "2027-02-01",
+      "slutdatum": "2027-02-01",
+      "starttid": "10:00",
+      "sluttid": "11:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_hemsidan_babybabbel_392482455b.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babisbabbel-78",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7175,6 +7082,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-mw8ld7gqbpzpc1qqzfv4xdy4",
+      "titel": "Efterhäng: Rassel prassel, teater, pop och poesi",
+      "beskrivning": "Konsert, poesi och teater för förskolebarn i tiden mellan hämtning och läggning! Med finurlig och sinnrik musik tar vi oss in i Hanna Lundströms fantastiska värld av ord och poesi. Vi rör oss i vardagen: ”Stora bekymmer! Tandkrämen rymmer!” Vi rör oss i skogen: ”Samla på pinnar/ samla på barr/ samla på ljudet av stövlarnas knarr”.\nRassel Prassel Poesi är den finlandssvenska författaren Hanna Lundströms kritikerrosade diktsamling från 2019. Det är en mötesplats för stora och små och den perfekta introduktionen till poesins underbara värld.\nDrop in. Välkomna!",
+      "arrangor": "Farsta bibliotek",
+      "plats": "Farsta bibliotek",
+      "stadsdel": null,
+      "lat": 59.24254,
+      "lon": 18.09001,
+      "datum": "2027-02-03",
+      "slutdatum": "2027-02-03",
+      "starttid": "16:00",
+      "sluttid": "16:40",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 2,
+        "till": 5,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Musik",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Rassel_evenemangsbild_hemsidan_c22bdc77bb.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/efterhang-rassel-prassel-teater-pop-och-poesi-1",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-z2b8wruv9hn3f7j76dnmazdy",
       "titel": "Högläsning",
       "beskrivning": "Varje onsdag kl. 16 ses vi på barnavdelningen för en stunds högläsning! Ingen föranmälan behövs. Sagostunden passar barn i åldern 3-6 år men yngre och äldre syskon är såklart också välkomna! Vi läser på svenska och även på engelska om så önskas.",
@@ -7451,6 +7389,68 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbpuff_Laexhjaelp_b8135812d9.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/laxhjalp-1352",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-of00hl4s005bokq1kmf35aef",
+      "titel": "Babysång",
+      "beskrivning": "Varmt välkomna på babysång på Tranströmerbiblioteket fredag kl. 11:00.\n\nVi sjunger och ramsar in helgen tillsammans. Sångstunden är för bebisar 4–12 månader och deras vuxna. \nEn bokning gäller för både förälder och barn!",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2027-02-05",
+      "slutdatum": "2027-02-05",
+      "starttid": "11:00",
+      "sluttid": "11:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": "TAKK",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babysang-210",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-fer7quff9ujew6s3umh31rca",
+      "titel": "Fredagsmys för familjer",
+      "beskrivning": "Välkommen till \"Fredagsmys\" där vi myser till det med sagostund! Sagostunden passar barn i åldern 2-6 år men yngre och äldre syskon är också välkomna. Drop in!",
+      "arrangor": "Norra Djurgårdsstadens bibliotek",
+      "plats": "Norra Djurgårdsstadens bibliotek",
+      "stadsdel": null,
+      "lat": 59.35956,
+      "lon": 18.09508,
+      "datum": "2027-02-05",
+      "slutdatum": "2027-02-05",
+      "starttid": "16:00",
+      "sluttid": "16:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 2,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Fredagsmys_463073923d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/fredagsmys-for-familjer-9",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7792,6 +7792,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Sagostund_Oerby_514b51caab.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-507",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-v639l2yh64kt9wmnn3y6yuj1",
+      "titel": "Babybokprat",
+      "beskrivning": "Vi läser, sjunger och ramsar med de allra yngsta bebisarna som ännu inte börjat krypa. Måndagar 13:00 på Högdalens bibliotek.\nBokningen öppnar kl. 10 en vecka innan. En bokning gäller för ett barn och en till två vuxna, ring 08-508 30 900 om du vill ha hjälp att boka.\n\nDrop-in i mån av plats.",
+      "arrangor": "Högdalens bibliotek",
+      "plats": "Högdalens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26346,
+      "lon": 18.04257,
+      "datum": "2027-02-08",
+      "slutdatum": "2027-02-08",
+      "starttid": "13:00",
+      "sluttid": "14:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babybabbel_hemsidan_46009a2699.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybokprat-161",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -8880,6 +8911,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-pik160k0whqx1gtue2k4l3u4",
+      "titel": "Bäbisbabbel",
+      "beskrivning": "Har du en liten bebis där hemma? Välkommen på Bäbisbabbel på bibblan! Vi ramsar och sjunger välkända visor och läser pekböcker för de minsta. Efteråt finns det möjlighet att i avslappnad miljö umgås med andra föräldrar och/eller få boktips från bibliotekarien Anna. Programmet äger rum i bibliotekets ateljé. För vuxna med barn mellan ca 0-1,5 år.",
+      "arrangor": "Gubbängens bibliotek",
+      "plats": "Gubbängens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26232,
+      "lon": 18.08416,
+      "datum": "2027-02-15",
+      "slutdatum": "2027-02-15",
+      "starttid": "10:00",
+      "sluttid": "11:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_hemsidan_babybabbel_392482455b.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babisbabbel-79",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-svu6011whmbam2q191etfg7n",
       "titel": "Babybabbel",
       "beskrivning": "Varmt välkommen till Babybabbel! Vi läser, ramsar och sjunger med de yngsta. Babytecken används som språkstimulans.\nFör barn mellan 5–18 mån och deras vuxna. Efteråt finns det tid för mingel och fika. Bokningen öppnar tre veckor innan varje tillfälle. 1 plats = 1 bebis.",
@@ -9593,6 +9655,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-iiwkch0ix3md1f4bu1txjbtb",
+      "titel": "Babysång",
+      "beskrivning": "Varmt välkomna på babysång på Tranströmerbiblioteket fredag kl. 11:00.\n\nVi sjunger och ramsar in helgen tillsammans. Sångstunden är för bebisar 4–12 månader och deras vuxna. \nEn bokning gäller för både förälder och barn!",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2027-02-19",
+      "slutdatum": "2027-02-19",
+      "starttid": "11:00",
+      "sluttid": "11:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": "TAKK",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babysang-211",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-fz0lfjxgcvxtha9wltmwl0f2",
+      "titel": "Fredagsmys",
+      "beskrivning": "Välkomna på fredagsmys för att skapa och hänga efter skolan.\nFör dig 6-12 år.",
+      "arrangor": "Spånga bibliotek",
+      "plats": "Spånga bibliotek",
+      "stadsdel": null,
+      "lat": null,
+      "lon": null,
+      "datum": "2027-02-19",
+      "slutdatum": "2027-02-19",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Bokpresentation",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Skapar_Onsdag_cb875b050e.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/fredagsmys-22",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-uer74x5ydsaelyf289wltyz0",
       "titel": "Extraöppet för familjer med NPF",
       "beskrivning": "Brommaplans bibliotek  har extraöppet för familjer med NPF (neuropsykiatriska funktionsnedsättningar) under utvalda lördagar på hösten och våren",
@@ -10025,6 +10149,37 @@
       "bild": null,
       "lank": "https://stadsmuseet.stockholm/aktuellt/kalendarium/2027/02/historiedetektiverna-mysteriet-med-den-forsvunna-naktergalen/",
       "kalla": "kultur.stockholm"
+    },
+    {
+      "id": "bib-pi5ershio3x4nyyyayw7nwgs",
+      "titel": "Babybokprat",
+      "beskrivning": "Vi läser, sjunger och ramsar med de allra yngsta bebisarna som ännu inte börjat krypa. Måndagar 13:00 på Högdalens bibliotek.\nBokningen öppnar kl. 10 en vecka innan. En bokning gäller för ett barn och en till två vuxna, ring 08-508 30 900 om du vill ha hjälp att boka.\n\nDrop-in i mån av plats.",
+      "arrangor": "Högdalens bibliotek",
+      "plats": "Högdalens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26346,
+      "lon": 18.04257,
+      "datum": "2027-02-22",
+      "slutdatum": "2027-02-22",
+      "starttid": "13:00",
+      "sluttid": "14:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babybabbel_hemsidan_46009a2699.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybokprat-162",
+      "kalla": "Stockholms stadsbibliotek"
     },
     {
       "id": "bib-zxgyo76pd1e7ehkyfqz9x4zj",
@@ -10802,6 +10957,37 @@
       "kalla": "kultur.stockholm"
     },
     {
+      "id": "bib-hssexc8mujapfmx84gnha2iu",
+      "titel": "Fredagsmys för familjer",
+      "beskrivning": "Välkommen till \"Fredagsmys\" där vi myser till det med sagostund! Sagostunden passar barn i åldern 2-6 år men yngre och äldre syskon är också välkomna. Drop in!",
+      "arrangor": "Norra Djurgårdsstadens bibliotek",
+      "plats": "Norra Djurgårdsstadens bibliotek",
+      "stadsdel": null,
+      "lat": 59.35956,
+      "lon": 18.09508,
+      "datum": "2027-02-26",
+      "slutdatum": "2027-02-26",
+      "starttid": "16:00",
+      "sluttid": "16:30",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 2,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Fredagsmys_463073923d.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/fredagsmys-for-familjer-10",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-natg6momwu6p03qh5vcb4910",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag ställer vi fram pyssel till barn och deras vuxna. Pysslet står framme under bibliotekets öppettider och kan variera, ibland är det papperspyssel, pärlor, lera eller något annat klurigt att göra tillsammans. Varmt välkommen!",
@@ -10830,6 +11016,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjeloerdag_eb9ca0daee.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-116",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-akzzk9h283wwh2xe7vd1cpc8",
+      "titel": "Sagostund på finska - Tarinan aika suomeksi",
+      "beskrivning": "Kom och lyssna till högläsning på finska på Högdalens bibliotek! Vi läser en saga eller två på finska i vårt sagorum, för alla barn och deras vuxna. Välkomna!\n\nTule kuuntelemaan ääneen lukemista Högdalenin kirjastoon! Luemme yhdessä satuhuoneessamme suomenkielistä satua kaikille lapsille ja heidän aikuisilleen. Tervetuloa!",
+      "arrangor": "Högdalens bibliotek",
+      "plats": "Högdalens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26346,
+      "lon": 18.04257,
+      "datum": "2027-02-27",
+      "slutdatum": "2027-02-27",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Sagostund_foer_familjer_FINSKA_0bda1fb06f.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-finska-tarinan-aika-suomeksi-8",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11109,6 +11326,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-52",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-els3ivakqiybm5b4u65gm81b",
+      "titel": "Bäbisbabbel",
+      "beskrivning": "Har du en liten bebis där hemma? Välkommen på Bäbisbabbel på bibblan! Vi ramsar och sjunger välkända visor och läser pekböcker för de minsta. Efteråt finns det möjlighet att i avslappnad miljö umgås med andra föräldrar och/eller få boktips från bibliotekarien Anna. Programmet äger rum i bibliotekets ateljé. För vuxna med barn mellan ca 0-1,5 år.",
+      "arrangor": "Gubbängens bibliotek",
+      "plats": "Gubbängens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26232,
+      "lon": 18.08416,
+      "datum": "2027-03-01",
+      "slutdatum": "2027-03-01",
+      "starttid": "10:00",
+      "sluttid": "11:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_hemsidan_babybabbel_392482455b.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babisbabbel-80",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -12383,6 +12631,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-gntjicez55lbwzodykroypu9",
+      "titel": "Babybokprat",
+      "beskrivning": "Vi läser, sjunger och ramsar med de allra yngsta bebisarna som ännu inte börjat krypa. Måndagar 13:00 på Högdalens bibliotek.\nBokningen öppnar kl. 10 en vecka innan. En bokning gäller för ett barn och en till två vuxna, ring 08-508 30 900 om du vill ha hjälp att boka.\n\nDrop-in i mån av plats.",
+      "arrangor": "Högdalens bibliotek",
+      "plats": "Högdalens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26346,
+      "lon": 18.04257,
+      "datum": "2027-03-08",
+      "slutdatum": "2027-03-08",
+      "starttid": "13:00",
+      "sluttid": "14:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babybabbel_hemsidan_46009a2699.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybokprat-163",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-y31uh7a9g0atfs0ie9uxnwij",
       "titel": "Babymingel",
       "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
@@ -13034,6 +13313,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-g5agzmfhuiouu6vib0u3v28c",
+      "titel": "Babysång",
+      "beskrivning": "Varmt välkomna på babysång på Tranströmerbiblioteket fredag kl. 11:00.\n\nVi sjunger och ramsar in helgen tillsammans. Sångstunden är för bebisar 4–12 månader och deras vuxna. \nEn bokning gäller för både förälder och barn!",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2027-03-12",
+      "slutdatum": "2027-03-12",
+      "starttid": "11:00",
+      "sluttid": "11:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": "TAKK",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babysang-212",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-oqo9zimn11tpxpppzgbjoyst",
+      "titel": "Fredagsmys",
+      "beskrivning": "Välkomna på fredagsmys för att skapa och hänga efter skolan.\nFör dig 6-12 år.",
+      "arrangor": "Spånga bibliotek",
+      "plats": "Spånga bibliotek",
+      "stadsdel": null,
+      "lat": null,
+      "lon": null,
+      "datum": "2027-03-12",
+      "slutdatum": "2027-03-12",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Bokpresentation",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Skapar_Onsdag_cb875b050e.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/fredagsmys-23",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-rxly0skancu5qcdtk8h2s8vb",
       "titel": "Extraöppet för familjer med NPF",
       "beskrivning": "Välkommen till oss på extraöppet för familjer med NPF, neuropsykiatriska funktionsnedsättningar såsom autismspektrumtillstånd, ADHD, ADD och liknande diagnoser. Bekanta er med biblioteket i lugn och ro, på era egna villkor. Det finns bibliotekarier på plats som kan hjälpa till med frågor om biblioteket, böcker och hur ni lånar. Det är bara att komma och gratis.",
@@ -13403,6 +13744,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-54",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-qu46bx3rwzowplh0tz82zkzg",
+      "titel": "Bäbisbabbel",
+      "beskrivning": "Har du en liten bebis där hemma? Välkommen på Bäbisbabbel på bibblan! Vi ramsar och sjunger välkända visor och läser pekböcker för de minsta. Efteråt finns det möjlighet att i avslappnad miljö umgås med andra föräldrar och/eller få boktips från bibliotekarien Anna. Programmet äger rum i bibliotekets ateljé. För vuxna med barn mellan ca 0-1,5 år.",
+      "arrangor": "Gubbängens bibliotek",
+      "plats": "Gubbängens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26232,
+      "lon": 18.08416,
+      "datum": "2027-03-15",
+      "slutdatum": "2027-03-15",
+      "starttid": "10:00",
+      "sluttid": "11:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_hemsidan_babybabbel_392482455b.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babisbabbel-81",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -14491,6 +14863,37 @@
       "kalla": "kultur.stockholm"
     },
     {
+      "id": "bib-xkfdo1ccb4buabrvkt3ujmze",
+      "titel": "Babybokprat",
+      "beskrivning": "Vi läser, sjunger och ramsar med de allra yngsta bebisarna som ännu inte börjat krypa. Måndagar 13:00 på Högdalens bibliotek.\nBokningen öppnar kl. 10 en vecka innan. En bokning gäller för ett barn och en till två vuxna, ring 08-508 30 900 om du vill ha hjälp att boka.\n\nDrop-in i mån av plats.",
+      "arrangor": "Högdalens bibliotek",
+      "plats": "Högdalens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26346,
+      "lon": 18.04257,
+      "datum": "2027-03-22",
+      "slutdatum": "2027-03-22",
+      "starttid": "13:00",
+      "sluttid": "14:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babybabbel_hemsidan_46009a2699.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybokprat-164",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-r4c66ivhdcq9c3nsbaei8qrn",
       "titel": "Babymingel",
       "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
@@ -15418,6 +15821,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-56",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-drkm47xclkz9eboin6iy2f10",
+      "titel": "Bäbisbabbel",
+      "beskrivning": "Har du en liten bebis där hemma? Välkommen på Bäbisbabbel på bibblan! Vi ramsar och sjunger välkända visor och läser pekböcker för de minsta. Efteråt finns det möjlighet att i avslappnad miljö umgås med andra föräldrar och/eller få boktips från bibliotekarien Anna. Programmet äger rum i bibliotekets ateljé. För vuxna med barn mellan ca 0-1,5 år.",
+      "arrangor": "Gubbängens bibliotek",
+      "plats": "Gubbängens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26232,
+      "lon": 18.08416,
+      "datum": "2027-03-29",
+      "slutdatum": "2027-03-29",
+      "starttid": "10:00",
+      "sluttid": "11:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_hemsidan_babybabbel_392482455b.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babisbabbel-82",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -16599,6 +17033,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ikiajpzphozsi0t0biww4wh0",
+      "titel": "Babybokprat",
+      "beskrivning": "Vi läser, sjunger och ramsar med de allra yngsta bebisarna som ännu inte börjat krypa. Måndagar 13:00 på Högdalens bibliotek.\nBokningen öppnar kl. 10 en vecka innan. En bokning gäller för ett barn och en till två vuxna, ring 08-508 30 900 om du vill ha hjälp att boka.\n\nDrop-in i mån av plats.",
+      "arrangor": "Högdalens bibliotek",
+      "plats": "Högdalens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26346,
+      "lon": 18.04257,
+      "datum": "2027-04-05",
+      "slutdatum": "2027-04-05",
+      "starttid": "13:00",
+      "sluttid": "14:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babybabbel_hemsidan_46009a2699.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybokprat-165",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-fb9r45kgbcmaoujjbpg2gshn",
       "titel": "Babymingel",
       "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
@@ -17219,6 +17684,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-pf63t90tym91jlq2g5smfc80",
+      "titel": "Babysång",
+      "beskrivning": "Varmt välkomna på babysång på Tranströmerbiblioteket fredag kl. 11:00.\n\nVi sjunger och ramsar in helgen tillsammans. Sångstunden är för bebisar 4–12 månader och deras vuxna. \nEn bokning gäller för både förälder och barn!",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2027-04-09",
+      "slutdatum": "2027-04-09",
+      "starttid": "11:00",
+      "sluttid": "11:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": "TAKK",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babysang-213",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-cjjefo2wmhzrpbv9zwwklcz3",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag ställer vi fram pyssel till barn och deras vuxna. Pysslet står framme under bibliotekets öppettider och kan variera, ibland är det papperspyssel, pärlor, lera eller något annat klurigt att göra tillsammans. Varmt välkommen!",
@@ -17557,6 +18053,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-58",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-fym4p5ovv6v0s9j02cliq993",
+      "titel": "Bäbisbabbel",
+      "beskrivning": "Har du en liten bebis där hemma? Välkommen på Bäbisbabbel på bibblan! Vi ramsar och sjunger välkända visor och läser pekböcker för de minsta. Efteråt finns det möjlighet att i avslappnad miljö umgås med andra föräldrar och/eller få boktips från bibliotekarien Anna. Programmet äger rum i bibliotekets ateljé. För vuxna med barn mellan ca 0-1,5 år.",
+      "arrangor": "Gubbängens bibliotek",
+      "plats": "Gubbängens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26232,
+      "lon": 18.08416,
+      "datum": "2027-04-12",
+      "slutdatum": "2027-04-12",
+      "starttid": "10:00",
+      "sluttid": "11:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_hemsidan_babybabbel_392482455b.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babisbabbel-83",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -18676,6 +19203,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-cd7zmgmeveckjmxwshzrr3ek",
+      "titel": "Babybokprat",
+      "beskrivning": "Vi läser, sjunger och ramsar med de allra yngsta bebisarna som ännu inte börjat krypa. Måndagar 13:00 på Högdalens bibliotek.\nBokningen öppnar kl. 10 en vecka innan. En bokning gäller för ett barn och en till två vuxna, ring 08-508 30 900 om du vill ha hjälp att boka.\n\nDrop-in i mån av plats.",
+      "arrangor": "Högdalens bibliotek",
+      "plats": "Högdalens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26346,
+      "lon": 18.04257,
+      "datum": "2027-04-19",
+      "slutdatum": "2027-04-19",
+      "starttid": "13:00",
+      "sluttid": "14:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babybabbel_hemsidan_46009a2699.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybokprat-166",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-sckkg9inye0jniert1tyh8zx",
       "titel": "Babymingel",
       "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
@@ -19358,6 +19916,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-y46uxhyud0pxzhb9c9ijb95d",
+      "titel": "Babysång",
+      "beskrivning": "Varmt välkomna på babysång på Tranströmerbiblioteket fredag kl. 11:00.\n\nVi sjunger och ramsar in helgen tillsammans. Sångstunden är för bebisar 4–12 månader och deras vuxna. \nEn bokning gäller för både förälder och barn!",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2027-04-23",
+      "slutdatum": "2027-04-23",
+      "starttid": "11:00",
+      "sluttid": "11:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": "TAKK",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babysang-214",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-y6s445xo8cuchfqaw04tpd4b",
+      "titel": "Fredagsmys",
+      "beskrivning": "Välkomna på fredagsmys för att skapa och hänga efter skolan.\nFör dig 6-12 år.",
+      "arrangor": "Spånga bibliotek",
+      "plats": "Spånga bibliotek",
+      "stadsdel": null,
+      "lat": null,
+      "lon": null,
+      "datum": "2027-04-23",
+      "slutdatum": "2027-04-23",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Bokpresentation",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Skapar_Onsdag_cb875b050e.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/fredagsmys-25",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-sulpgd233ouj9w4vvhmk52w8",
       "titel": "Extraöppet för familjer med NPF",
       "beskrivning": "Brommaplans bibliotek  har extraöppet för familjer med NPF (neuropsykiatriska funktionsnedsättningar) under utvalda lördagar på hösten och våren",
@@ -19789,6 +20409,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-60",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-v5031wtz6ympnr4sd8a0ouig",
+      "titel": "Bäbisbabbel",
+      "beskrivning": "Har du en liten bebis där hemma? Välkommen på Bäbisbabbel på bibblan! Vi ramsar och sjunger välkända visor och läser pekböcker för de minsta. Efteråt finns det möjlighet att i avslappnad miljö umgås med andra föräldrar och/eller få boktips från bibliotekarien Anna. Programmet äger rum i bibliotekets ateljé. För vuxna med barn mellan ca 0-1,5 år.",
+      "arrangor": "Gubbängens bibliotek",
+      "plats": "Gubbängens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26232,
+      "lon": 18.08416,
+      "datum": "2027-04-26",
+      "slutdatum": "2027-04-26",
+      "starttid": "10:00",
+      "sluttid": "11:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_hemsidan_babybabbel_392482455b.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babisbabbel-84",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -20691,6 +21342,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-hmw9f02220uypl7ls2it45tc",
+      "titel": "Babybokprat",
+      "beskrivning": "Vi läser, sjunger och ramsar med de allra yngsta bebisarna som ännu inte börjat krypa. Måndagar 13:00 på Högdalens bibliotek.\nBokningen öppnar kl. 10 en vecka innan. En bokning gäller för ett barn och en till två vuxna, ring 08-508 30 900 om du vill ha hjälp att boka.\n\nDrop-in i mån av plats.",
+      "arrangor": "Högdalens bibliotek",
+      "plats": "Högdalens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26346,
+      "lon": 18.04257,
+      "datum": "2027-05-03",
+      "slutdatum": "2027-05-03",
+      "starttid": "13:00",
+      "sluttid": "14:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babybabbel_hemsidan_46009a2699.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybokprat-167",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-dgmck0pdtayjh2bzejkqppsr",
       "titel": "Babymingel",
       "beskrivning": "Varmt välkommen till bibblan och mingla med oss och andra föräldrar och bebisar! Biblioteket bjuder på fika och babybokprat. Ingen föranmälan krävs. Vi ses på barnavdelningen!",
@@ -21497,6 +22179,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-bujtpzkosewv04hepe2ixzsi",
+      "titel": "Bäbisbabbel",
+      "beskrivning": "Har du en liten bebis där hemma? Välkommen på Bäbisbabbel på bibblan! Vi ramsar och sjunger välkända visor och läser pekböcker för de minsta. Efteråt finns det möjlighet att i avslappnad miljö umgås med andra föräldrar och/eller få boktips från bibliotekarien Anna. Programmet äger rum i bibliotekets ateljé. För vuxna med barn mellan ca 0-1,5 år.",
+      "arrangor": "Gubbängens bibliotek",
+      "plats": "Gubbängens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26232,
+      "lon": 18.08416,
+      "datum": "2027-05-10",
+      "slutdatum": "2027-05-10",
+      "starttid": "10:00",
+      "sluttid": "11:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_hemsidan_babybabbel_392482455b.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babisbabbel-85",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ihosbmoktzr91yv2qg3m9yep",
       "titel": "Babybabbel",
       "beskrivning": "Varmt välkommen till Babybabbel! Vi läser, ramsar och sjunger med de yngsta. Babytecken används som språkstimulans.\nFör barn mellan 5–18 mån och deras vuxna. Efteråt finns det tid för mingel och fika. Bokningen öppnar tre veckor innan varje tillfälle. 1 plats = 1 bebis.",
@@ -22241,6 +22954,68 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-rgf1pe5w34hg9g7y8vqtg2ab",
+      "titel": "Babysång",
+      "beskrivning": "Varmt välkomna på babysång på Tranströmerbiblioteket fredag kl. 11:00.\n\nVi sjunger och ramsar in helgen tillsammans. Sångstunden är för bebisar 4–12 månader och deras vuxna. \nEn bokning gäller för både förälder och barn!",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2027-05-14",
+      "slutdatum": "2027-05-14",
+      "starttid": "11:00",
+      "sluttid": "11:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": "TAKK",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babysang-215",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-p2ceq77ud8zgcgua4ampxx4c",
+      "titel": "Fredagsmys",
+      "beskrivning": "Välkomna på fredagsmys för att skapa och hänga efter skolan.\nFör dig 6-12 år.",
+      "arrangor": "Spånga bibliotek",
+      "plats": "Spånga bibliotek",
+      "stadsdel": null,
+      "lat": null,
+      "lon": null,
+      "datum": "2027-05-14",
+      "slutdatum": "2027-05-14",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Bokpresentation",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Skapar_Onsdag_cb875b050e.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/fredagsmys-26",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-xddna081ipc2dl8h0umiw7lp",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag ställer vi fram pyssel till barn och deras vuxna. Pysslet står framme under bibliotekets öppettider och kan variera, ibland är det papperspyssel, pärlor, lera eller något annat klurigt att göra tillsammans. Varmt välkommen!",
@@ -22579,6 +23354,37 @@
       "underkategori": "Sångstund",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_bebis_d1a2707590.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/babissnack-pa-biblioteket-4",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-ibhb25r8a09txnzl34bpjusc",
+      "titel": "Babybokprat",
+      "beskrivning": "Vi läser, sjunger och ramsar med de allra yngsta bebisarna som ännu inte börjat krypa. Måndagar 13:00 på Högdalens bibliotek.\nBokningen öppnar kl. 10 en vecka innan. En bokning gäller för ett barn och en till två vuxna, ring 08-508 30 900 om du vill ha hjälp att boka.\n\nDrop-in i mån av plats.",
+      "arrangor": "Högdalens bibliotek",
+      "plats": "Högdalens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26346,
+      "lon": 18.04257,
+      "datum": "2027-05-17",
+      "slutdatum": "2027-05-17",
+      "starttid": "13:00",
+      "sluttid": "14:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babybabbel_hemsidan_46009a2699.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybokprat-168",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -23419,6 +24225,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-hp0e702exbgn1opt19uuk42p",
+      "titel": "Bäbisbabbel",
+      "beskrivning": "Har du en liten bebis där hemma? Välkommen på Bäbisbabbel på bibblan! Vi ramsar och sjunger välkända visor och läser pekböcker för de minsta. Efteråt finns det möjlighet att i avslappnad miljö umgås med andra föräldrar och/eller få boktips från bibliotekarien Anna. Programmet äger rum i bibliotekets ateljé. För vuxna med barn mellan ca 0-1,5 år.",
+      "arrangor": "Gubbängens bibliotek",
+      "plats": "Gubbängens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26232,
+      "lon": 18.08416,
+      "datum": "2027-05-24",
+      "slutdatum": "2027-05-24",
+      "starttid": "10:00",
+      "sluttid": "11:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_hemsidan_babybabbel_392482455b.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babisbabbel-86",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-idy0t96objhfgkcxengz8qtr",
       "titel": "Pekboksklubben",
       "beskrivning": "Tre måndagar under våren öppnar biblioteket för de allra yngsta. Kl 10 startar vi med en gemensam stund där vi ramsar, sjunger och läser böcker. Därefter är biblioteket öppet bara för er fram till kl 11.15. Här finns amningsfåtöljer, mikrovågsugn och en massa böcker! Välkommen med ditt barn som är 0-2 år. I anmälan anger du antal barn: 1 barn= 1 person.",
@@ -24070,6 +24907,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-a774j8btnlajdas62bvpd6qr",
+      "titel": "Babysång",
+      "beskrivning": "Varmt välkomna på babysång på Tranströmerbiblioteket fredag kl. 11:00.\n\nVi sjunger och ramsar in helgen tillsammans. Sångstunden är för bebisar 4–12 månader och deras vuxna. \nEn bokning gäller för både förälder och barn!",
+      "arrangor": "Tranströmerbiblioteket",
+      "plats": "Tranströmerbiblioteket",
+      "stadsdel": null,
+      "lat": 59.31458,
+      "lon": 18.07293,
+      "datum": "2027-05-28",
+      "slutdatum": "2027-05-28",
+      "starttid": "11:00",
+      "sluttid": "11:30",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "månadsålder i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sångstund",
+      "underkategori": "TAKK",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Babymingel_807d7a02da.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babysang-216",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-rl07yl7v59atmcag3icqpadd",
       "titel": "Familjelördag",
       "beskrivning": "Varje lördag ställer vi fram pyssel till barn och deras vuxna. Pysslet står framme under bibliotekets öppettider och kan variera, ibland är det papperspyssel, pärlor, lera eller något annat klurigt att göra tillsammans. Varmt välkommen!",
@@ -24315,6 +25183,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Sagostund_Oerby_514b51caab.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-515",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-yu9zp5dguj2ku2tynbzm2akl",
+      "titel": "Babybokprat",
+      "beskrivning": "Vi läser, sjunger och ramsar med de allra yngsta bebisarna som ännu inte börjat krypa. Måndagar 13:00 på Högdalens bibliotek.\nBokningen öppnar kl. 10 en vecka innan. En bokning gäller för ett barn och en till två vuxna, ring 08-508 30 900 om du vill ha hjälp att boka.\n\nDrop-in i mån av plats.",
+      "arrangor": "Högdalens bibliotek",
+      "plats": "Högdalens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26346,
+      "lon": 18.04257,
+      "datum": "2027-05-31",
+      "slutdatum": "2027-05-31",
+      "starttid": "13:00",
+      "sluttid": "14:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Babybabbel_hemsidan_46009a2699.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babybokprat-169",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -24752,6 +25651,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-mdfz518jkwqr1zo9slh2dzwc",
+      "titel": "Fredagsmys",
+      "beskrivning": "Välkomna på fredagsmys för att skapa och hänga efter skolan.\nFör dig 6-12 år.",
+      "arrangor": "Spånga bibliotek",
+      "plats": "Spånga bibliotek",
+      "stadsdel": null,
+      "lat": null,
+      "lon": null,
+      "datum": "2027-06-04",
+      "slutdatum": "2027-06-04",
+      "starttid": "15:30",
+      "sluttid": "17:00",
+      "aterkommande": true,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 6,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Skaparverkstad",
+      "underkategori": "Bokpresentation",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Skapar_Onsdag_cb875b050e.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/fredagsmys-27",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ljymf2u9ju5nuphid2fag24b",
       "titel": "Extraöppet för familjer med NPF",
       "beskrivning": "Brommaplans bibliotek  har extraöppet för familjer med NPF (neuropsykiatriska funktionsnedsättningar) under utvalda lördagar på hösten och våren",
@@ -25028,6 +25958,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-258",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-pr1dxgiyluu1p4sl4sgrp5h7",
+      "titel": "Bäbisbabbel",
+      "beskrivning": "Har du en liten bebis där hemma? Välkommen på Bäbisbabbel på bibblan! Vi ramsar och sjunger välkända visor och läser pekböcker för de minsta. Efteråt finns det möjlighet att i avslappnad miljö umgås med andra föräldrar och/eller få boktips från bibliotekarien Anna. Programmet äger rum i bibliotekets ateljé. För vuxna med barn mellan ca 0-1,5 år.",
+      "arrangor": "Gubbängens bibliotek",
+      "plats": "Gubbängens bibliotek",
+      "stadsdel": null,
+      "lat": 59.26232,
+      "lon": 18.08416,
+      "datum": "2027-06-07",
+      "slutdatum": "2027-06-07",
+      "starttid": "10:00",
+      "sluttid": "11:00",
+      "aterkommande": true,
+      "kraverBokning": true,
+      "alder": {
+        "fran": 0,
+        "till": 1,
+        "kalla": "ord för spädbarn i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Rim och ramsor",
+      "underkategori": "Sångstund",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_hemsidan_babybabbel_392482455b.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/babisbabbel-76",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
