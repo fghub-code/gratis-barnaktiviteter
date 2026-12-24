@@ -1,9 +1,9 @@
 {
-  "uppdaterad": "2026-12-23T11:06:32.121Z",
-  "antal": 823,
+  "uppdaterad": "2026-12-24T11:07:41.515Z",
+  "antal": 843,
   "kallor": {
     "Stockholms stadsbibliotek": {
-      "antal": 835,
+      "antal": 855,
       "fel": null
     },
     "kultur.stockholm": {
@@ -13,161 +13,6 @@
   },
   "utan_koordinat": 12,
   "evenemang": [
-    {
-      "id": "bib-tkjelsh4rbxytnz16esb3zi5",
-      "titel": "Julpyssla pepparkakshus",
-      "beskrivning": "Välkommen in i värmen och julpyssla på Björkhagens bibliotek. Under några dagar före jul plockar vi fram vårt pysselbord, där du kan tillverka dina egna pepparkakshus i papper. Ta med hela familjen. Drop-in, ingen föranmälan.",
-      "arrangor": "Björkhagens bibliotek",
-      "plats": "Björkhagens bibliotek",
-      "stadsdel": null,
-      "lat": 59.29074,
-      "lon": 18.11673,
-      "datum": "2026-12-23",
-      "slutdatum": "2026-12-23",
-      "starttid": "10:00",
-      "sluttid": "17:00",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Julpyssel_pepparkakshus_ca7990e764.jpg",
-      "lank": "https://biblioteket.stockholm.se/evenemang/julpyssla-pepparkakshus-6",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-r131h8438vphj9qiroxqo0ne",
-      "titel": "Jullov i ateljén",
-      "beskrivning": "Välkommen till bibliotekets ateljé på jullovet! Här kan du skapa och spela spel tillsammans med andra. Gör egna julklappar, skapa personliga julkort, pyssla ihop en festlig nyårshatt eller utmana någon i brädspel. Vid vissa tillfällen bjuder vi även på mysig högläsning. Kom förbi när du vill, stanna en liten stund eller stanna länge. Drop in - ingen föranmälan behövs.",
-      "arrangor": "Tranströmerbiblioteket",
-      "plats": "Tranströmerbiblioteket",
-      "stadsdel": null,
-      "lat": 59.31458,
-      "lon": 18.07293,
-      "datum": "2026-12-23",
-      "slutdatum": "2026-12-23",
-      "starttid": "14:00",
-      "sluttid": "16:00",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Jullov_webbpuff_1200x630_a9739b58da.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/jullov-i-ateljen-8",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-jzk8f7zav6rmxcx6rjzqgzyo",
-      "titel": "Fläta pappershjärtan",
-      "beskrivning": "Vi pysslar flätade pappershjärtan i olika färger! Drop-in, för barn i alla åldrar.",
-      "arrangor": "Bredängs bibliotek",
-      "plats": "Bredängs bibliotek",
-      "stadsdel": null,
-      "lat": 59.29464,
-      "lon": 17.934,
-      "datum": "2026-12-23",
-      "slutdatum": "2026-12-23",
-      "starttid": "14:00",
-      "sluttid": "16:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Jullov_c5e2558742.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/flata-pappershjartan-1",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-auj55119y2ljzd405ww2jh9p",
-      "titel": "Adventsläsning och lucköppning",
-      "beskrivning": "Kom och lyssna på Glitterkalendern – en julsaga och öppna dagens kalenderlucka!",
-      "arrangor": "Farsta bibliotek",
-      "plats": "Farsta bibliotek",
-      "stadsdel": null,
-      "lat": 59.24254,
-      "lon": 18.09001,
-      "datum": "2026-12-23",
-      "slutdatum": "2026-12-23",
-      "starttid": "15:30",
-      "sluttid": "15:45",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Adventslaesning_Bild_till_webben_4fa8b83ed6.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/adventslasning-och-luckoppning-50",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-fjyexkjissnaoc74478ltswl",
-      "titel": "Adventsläsning och lucköppning",
-      "beskrivning": "Kom och lyssna på Glitterkalendern – en julsaga och öppna dagens kalenderlucka!",
-      "arrangor": "Farsta bibliotek",
-      "plats": "Farsta bibliotek",
-      "stadsdel": null,
-      "lat": 59.24254,
-      "lon": 18.09001,
-      "datum": "2026-12-24",
-      "slutdatum": "2026-12-24",
-      "starttid": "15:30",
-      "sluttid": "15:45",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Sagostund",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Adventslaesning_Bild_till_webben_4fa8b83ed6.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/adventslasning-och-luckoppning-51",
-      "kalla": "Stockholms stadsbibliotek"
-    },
     {
       "id": "bib-rl66dqvt1x73sk2rjw4gk48z",
       "titel": "Sagolik söndag: Mellandagsmys och pyssel i verkstaden",
@@ -1468,6 +1313,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Familjesoendag_Bredaeng_4b595e8278.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjelordag-91",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-f039cs2i4l9tbto0jzwwq6gj",
+      "titel": "Sagostund på polska",
+      "beskrivning": "Välkomna till en mysig sagostund där vi läser sagor på polska för barnfamiljer. Vi sjunger sånger, leker och pysslar tillsammans.\n\nPiosenki, bajki, zabawy i kącik plastyczny po polsku. Do zobaczenia!",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-01-09",
+      "slutdatum": "2027-01-09",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Nyhetsbrev_webb_89_89fc01daae.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-polska-14",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -3638,6 +3514,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_83_3f4b7bde54.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-114",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-r9t3zurkhbwy4ujzne62d7ge",
+      "titel": "Sagostund på portugisiska",
+      "beskrivning": "Sagostund på portugisiska! É hora da história! Sejam bem-vindos à contação de histórias em português! Gabriella contará histórias para as crianças na Biblioteca de Kungsholmen. Välkomna på portugisisk sagostund! Sagor och berättelser för barn och familjer. Välkomna! Sejam bem-vindos!",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-01-23",
+      "slutdatum": "2027-01-23",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_kategori_sagostund2_f72f56f9f3.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-portugisiska-10",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -5966,6 +5873,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-l7wlqo996d7ru9lfgvri9py9",
+      "titel": "Sagostund på polska",
+      "beskrivning": "Välkomna till en mysig sagostund där vi läser sagor på polska för barnfamiljer. Vi sjunger sånger, leker och pysslar tillsammans.\n\nPiosenki, bajki, zabawy i kącik plastyczny po polsku. Do zobaczenia!",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-02-06",
+      "slutdatum": "2027-02-06",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Nyhetsbrev_webb_89_89fc01daae.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-polska-15",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ze417evpujp8i30p0ua8h1oo",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -6090,6 +6028,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-a8s53rcg4wlzgvrus1mnsy6e",
+      "titel": "Sagostund på kantonesiska!",
+      "beskrivning": "Vi bjuder in barn och familjer till en mysig sagostund på kantonesiska. Vi kommer att läsa spännande berättelser på traditionell kinesiska och sjunga härliga barnsånger tillsammans. Det blir en rolig och interaktiv stund för de små! Drop-in! Välkomna! 歡迎大家參加!",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-02-06",
+      "slutdatum": "2027-02-06",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 2,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Nyhetsbrev_webb_76_ef0940f119.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-kantonesiska-12",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-gplyyei58ogp49dygawt481f",
       "titel": "Familjehelg",
       "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
@@ -6180,6 +6149,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_stickcafe2027_webb_fff13f0c5e.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/stickcirkel-for-alla-aldrar-4",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-xapkbdfhluslctnb5j9s07sr",
+      "titel": "Sagostund på turkiska",
+      "beskrivning": "Välkomna till en mysig sagostund på turkiska!\nMissa inte denna unika sagostund!\nEfter sagan fortsätter vi med roliga aktiviteter tillsammans med barnen.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-02-07",
+      "slutdatum": "2027-02-07",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Nyhetsbrev_webb_1920_x_1005_px_1200_x_630_px_45_f84046c9d1.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-turkiska-9",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -7485,6 +7485,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-idumek9r35c3hxg5nresd4dz",
+      "titel": "Sagostund på engelska",
+      "beskrivning": "Join us for a storytime filled with stories, songs, and rhymes!\n\nStorytime is a wonderful opportunity to learn and build early literacy skills.\n\nFor children up to 6 years old, older siblings are also welcome!",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-02-14",
+      "slutdatum": "2027-02-14",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 2,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Nyhetsbrev_webb_2025_10_22_T173729_076_a3ce4c4246.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-engelska-49",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-pik160k0whqx1gtue2k4l3u4",
       "titel": "Bäbisbabbel",
       "beskrivning": "Har du en liten bebis där hemma? Välkommen på Bäbisbabbel på bibblan! Vi ramsar och sjunger välkända visor och läser pekböcker för de minsta. Efteråt finns det möjlighet att i avslappnad miljö umgås med andra föräldrar och/eller få boktips från bibliotekarien Anna. Programmet äger rum i bibliotekets ateljé. För vuxna med barn mellan ca 0-1,5 år.",
@@ -8477,6 +8508,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-u3ijzdaots9phs4ghnzr3czk",
+      "titel": "Sagostund på nederländska",
+      "beskrivning": "Voorlezen, kom jij ook in de kring?\n\nVälkomna till sagostund på nederländska! \nLaura och Evelyne kommer till Kungsholmens bibliotek Internationella biblioteket och läser för er!\nEfter läsningen pysslar vi tillsammans.\nIngen föranmälan!",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-02-20",
+      "slutdatum": "2027-02-20",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_strapi_6f10496100.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-nederlandska-15",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-jbtmuo2xctsdyadd2ogf2yjf",
       "titel": "Lust att skapa-lördagar för barn och deras vuxna",
       "beskrivning": "Vi öppnar upp ateljén mellan kl. 12-14 med ett enklare pyssel. Lämpligt för barn från 4 år. Barnen behöver ha sällskap av en vuxen. Välkomna in och pyssla!",
@@ -8632,6 +8694,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ev4bj20x0dtpl2t5mn56nui1",
+      "titel": "Sagostund på koreanska",
+      "beskrivning": "Alla är välkomna till sagostund på koreanska! 한국어 동화교실에 여러분을 초대합니다. \nVi kommer att läsa en bok och pyssla tillsammans efteråt.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-02-20",
+      "slutdatum": "2027-02-20",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Nyhetsbrev_webb_1920_x_1005_px_1200_x_630_px_30_94908f1812.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-koreanska-9",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-jrqefx4ajbg4rs73k2s2tca4",
       "titel": "Familjehelg",
       "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
@@ -8660,6 +8753,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-228",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-m9dmdrsx08p0ioc4huytu2fr",
+      "titel": "Sagostund på spanska",
+      "beskrivning": "¡Bienvenidas y bienvenidos a la hora del cuento y canciones en español para familias! Marian llega a la biblioteca y vamos a divertirnos leyendo, jugando y cantando juntas y juntos. ¡Todas y todos son bienvenidos! Välkommen till sagostund och sånger på spanska för familjer! Vi kommer att läsa, leka, och sjunga tillsammans.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-02-21",
+      "slutdatum": "2027-02-21",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_evenemang_sagostund2_50f662e571.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-spanska-9",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -9965,6 +10089,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-my37wi62032m5ry87ezyphdo",
+      "titel": "Sagostund på isländska",
+      "beskrivning": "Välkommen till sagostund på isländska!\nKom och lyssna på spännande berättelser tillsammans med oss. Njut av en mysig stund fylld av berättelser och gemenskap!",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-02-28",
+      "slutdatum": "2027-02-28",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Nyhetsbrev_webb_6_5fd06fde0d.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-islandska-6",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-b7s2yzc2p8i8f7e6h40qjcbe",
       "titel": "Sagolika söndagar",
       "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
@@ -10923,6 +11078,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-53",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-alebxmt9p6hik5deuc6vucvp",
+      "titel": "Sagostund på thailändska",
+      "beskrivning": "Välkommen till sagostund på thailändska! \nยินดีต้อนรับสู่ช่วงเวลาเล่านิทานภาษาไทย\nEn mysig stund för barn och familj tillsammans.\nIngen föranmälan behövs!",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-03-07",
+      "slutdatum": "2027-03-07",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Nyhetsbrev_webb_1920_x_1005_px_1200_x_630_px_30_cfa42a3122.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-thailandska-9",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -11949,6 +12135,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-m2mjh4ba38zl7oqldxkt9gen",
+      "titel": "Sagostund på polska",
+      "beskrivning": "Välkomna till en mysig sagostund där vi läser sagor på polska för barnfamiljer. Vi sjunger sånger, leker och pysslar tillsammans.\n\nPiosenki, bajki, zabawy i kącik plastyczny po polsku. Do zobaczenia!",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-03-13",
+      "slutdatum": "2027-03-13",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Nyhetsbrev_webb_89_89fc01daae.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-polska-16",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-pzag4lrx2howciinysd57igo",
       "titel": "Öppen ateljé",
       "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker. Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. Se nedan för info om insläpp.",
@@ -12070,6 +12287,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-111",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-cl5hcli374kzljelab1v4fej",
+      "titel": "Sagostund på italienska",
+      "beskrivning": "Ciao! Välkommen till en sagostund på italienska för barn 4–7 år! \nVi läser en saga tillsammans och efteråt blir det lite pyssel för den som vill.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-03-13",
+      "slutdatum": "2027-03-13",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 4,
+        "till": 7,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Nyhetsbrev_webb_6_5b6fdbaf14.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-italienska-11",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -13189,6 +13437,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-e7firojevbpobyipeu8wktxm",
+      "titel": "Sagostund på koreanska",
+      "beskrivning": "Alla är välkomna till sagostund på koreanska! 한국어 동화교실에 여러분을 초대합니다. \nVi kommer att läsa en bok och pyssla tillsammans efteråt.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-03-20",
+      "slutdatum": "2027-03-20",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Nyhetsbrev_webb_1920_x_1005_px_1200_x_630_px_30_94908f1812.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-koreanska-10",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-z3aso80xpl38fguokj5wgyhs",
       "titel": "Sagostund på svenska",
       "beskrivning": "Kom och lyssna till högläsning på Högdalens bibliotek! En bibliotekarie läser en saga eller två på svenska i vårt sagorum, för alla barn och deras vuxna. Ålder: 3-5 år. Evenemanget är gratis, ingen föranmälan.",
@@ -13248,6 +13527,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-236",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-io0pq89mogmc56qrxbgtvlx0",
+      "titel": "Sagostund på spanska",
+      "beskrivning": "¡Bienvenidas y bienvenidos a la hora del cuento y canciones en español para familias! Marian llega a la biblioteca y vamos a divertirnos leyendo, jugando y cantando juntas y juntos. ¡Todas y todos son bienvenidos! Välkommen till sagostund och sånger på spanska för familjer! Vi kommer att läsa, leka, och sjunga tillsammans.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-03-21",
+      "slutdatum": "2027-03-21",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_evenemang_sagostund2_50f662e571.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-spanska-10",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -16227,6 +16537,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-w4hw4rn9u3njlgy0hmjxvns5",
+      "titel": "Sagostund på koreanska",
+      "beskrivning": "Alla är välkomna till sagostund på koreanska! 한국어 동화교실에 여러분을 초대합니다. \nVi kommer att läsa en bok och pyssla tillsammans efteråt.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-04-10",
+      "slutdatum": "2027-04-10",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 0,
+        "till": 12,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Nyhetsbrev_webb_1920_x_1005_px_1200_x_630_px_30_94908f1812.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-koreanska-11",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-dynnm1dm4rzxlsaefqjfkxq6",
       "titel": "Familjehelg",
       "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
@@ -16258,6 +16599,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-zlsgurvwtho1chbntcsmyuc3",
+      "titel": "Sagostund på isländska",
+      "beskrivning": "Välkommen till sagostund på isländska!\nKom och lyssna på spännande berättelser tillsammans med oss. Njut av en mysig stund fylld av berättelser och gemenskap!",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-04-11",
+      "slutdatum": "2027-04-11",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Nyhetsbrev_webb_6_5fd06fde0d.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-islandska-7",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-ystw1lrwq36ucauhxz2oudti",
       "titel": "Sagolika söndagar",
       "beskrivning": "Barn med sina vuxna är hjärtligt välkomna till en extra barnvänlig dag på biblioteket. Varje söndag erbjuder vi en självgående aktivitet vid bibliotekets pysselbord, det finns fingerdockor att leka med i vår miniteater och massor av härliga böcker att läsa och låna.\n\nVissa söndagar har vi även sagostund i sagorummet.\nDrop-in under bibliotekets ordinarie bemannade öppettider. Ingen föranmälan behövs.",
@@ -16286,6 +16658,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-58",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-u8oazspz7kso09mtokms23hd",
+      "titel": "Sagostund på turkiska",
+      "beskrivning": "Välkomna till en mysig sagostund på turkiska!\nMissa inte denna unika sagostund!\nEfter sagan fortsätter vi med roliga aktiviteter tillsammans med barnen.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-04-11",
+      "slutdatum": "2027-04-11",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Nyhetsbrev_webb_1920_x_1005_px_1200_x_630_px_45_f84046c9d1.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-turkiska-10",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -17436,6 +17839,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-vtf0bccaue269vwb90tdkz3l",
+      "titel": "Sagostund på engelska",
+      "beskrivning": "Join us for a storytime filled with stories, songs, and rhymes!\n\nStorytime is a wonderful opportunity to learn and build early literacy skills.\n\nFor children up to 6 years old, older siblings are also welcome!",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-04-18",
+      "slutdatum": "2027-04-18",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 2,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Nyhetsbrev_webb_2025_10_22_T173729_076_a3ce4c4246.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-engelska-50",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-lr58t1c13zan9h35cqtyte99",
       "titel": "Sagostund",
       "beskrivning": "På söndagar läser en bibliotekarie bilderböcker som passar barn i förskoleåldern. Välkomna hela familjen!",
@@ -18552,6 +18986,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-ffe2ur9iqxtkepfg4t4i7mri",
+      "titel": "Sagostund på nederländska",
+      "beskrivning": "Voorlezen, kom jij ook in de kring?\n\nVälkomna till sagostund på nederländska! \nLaura och Evelyne kommer till Kungsholmens bibliotek Internationella biblioteket och läser för er!\nEfter läsningen pysslar vi tillsammans.\nIngen föranmälan!",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-04-24",
+      "slutdatum": "2027-04-24",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_strapi_6f10496100.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-nederlandska-16",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-vknmretjqggrdrwxj919lc86",
       "titel": "Öppen ateljé",
       "beskrivning": "Vi ses varannan lördag i ateljén och provar olika typer av skapande, material och tekniker. Öppen ateljé är ett kreativt, lustfyllt och tillåtande rum där barn genom olika estetiska uttryck kan formulera sina tankar, åsikter och drömmar oavsett vana, ålder och intresse. Se nedan för info om insläpp.",
@@ -18676,6 +19141,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-xbhchzeuz6n3dg2ql3pfjrhl",
+      "titel": "Sagostund på italienska",
+      "beskrivning": "Ciao! Välkommen till en sagostund på italienska för barn 4–7 år! \nVi läser en saga tillsammans och efteråt blir det lite pyssel för den som vill.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-04-24",
+      "slutdatum": "2027-04-24",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 4,
+        "till": 7,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Nyhetsbrev_webb_6_5b6fdbaf14.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-italienska-12",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-vqcup3gas712d6m3n7ag4rsx",
       "titel": "Familjehelg",
       "beskrivning": "Högläsning varje lördag och söndag klockan 11 och 15 på barnavdelningen. Efter lässtunden dukar vi fram en aktivitet som barn och vuxna kan göra tillsammans. Välkomna till biblioteket \noch se vad vi har hittat på!",
@@ -18704,6 +19200,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjehelg_6ad5ec99a0.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/familjehelg-246",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-gy106phb3ulzo1cmjtbib9hv",
+      "titel": "Sagostund på spanska",
+      "beskrivning": "¡Bienvenidas y bienvenidos a la hora del cuento y canciones en español para familias! Marian llega a la biblioteca y vamos a divertirnos leyendo, jugando y cantando juntas y juntos. ¡Todas y todos son bienvenidos! Välkommen till sagostund och sånger på spanska för familjer! Vi kommer att läsa, leka, och sjunga tillsammans.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-04-25",
+      "slutdatum": "2027-04-25",
+      "starttid": "11:00",
+      "sluttid": "12:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_evenemang_sagostund2_50f662e571.jpg",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-spanska-11",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -19665,6 +20192,37 @@
       "underkategori": "Skaparverkstad",
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_sagolik_soendag_0bae9e16af.jpg",
       "lank": "https://biblioteket.stockholm.se/evenemang/sagolika-sondagar-61",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-yanmpl7itgh5ukfp9tc966xg",
+      "titel": "Sagostund på thailändska",
+      "beskrivning": "Välkommen till sagostund på thailändska! \nยินดีต้อนรับสู่ช่วงเวลาเล่านิทานภาษาไทย\nEn mysig stund för barn och familj tillsammans.\nIngen föranmälan behövs!",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-05-02",
+      "slutdatum": "2027-05-02",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Nyhetsbrev_webb_1920_x_1005_px_1200_x_630_px_30_cfa42a3122.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-thailandska-10",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
@@ -23791,6 +24349,37 @@
       "kalla": "Stockholms stadsbibliotek"
     },
     {
+      "id": "bib-d0er6finmcfraj609s6boyid",
+      "titel": "Sagostund på engelska",
+      "beskrivning": "Join us for a storytime filled with stories, songs, and rhymes!\n\nStorytime is a wonderful opportunity to learn and build early literacy skills.\n\nFor children up to 6 years old, older siblings are also welcome!",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-05-30",
+      "slutdatum": "2027-05-30",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": 2,
+        "till": 6,
+        "kalla": "spann i text"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": null,
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Nyhetsbrev_webb_2025_10_22_T173729_076_a3ce4c4246.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-engelska-51",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
       "id": "bib-q9l6exqvdz6zoxft1t7i1v61",
       "titel": "Sagostund",
       "beskrivning": "På söndagar läser en bibliotekarie bilderböcker som passar barn i förskoleåldern. Välkomna hela familjen!",
@@ -24594,6 +25183,37 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-117",
+      "kalla": "Stockholms stadsbibliotek"
+    },
+    {
+      "id": "bib-jtk8j7gkagvem61mh42zl6nh",
+      "titel": "Sagostund på turkiska",
+      "beskrivning": "Välkomna till en mysig sagostund på turkiska!\nMissa inte denna unika sagostund!\nEfter sagan fortsätter vi med roliga aktiviteter tillsammans med barnen.",
+      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
+      "plats": "Kungsholmens bibliotek Internationella biblioteket",
+      "stadsdel": null,
+      "lat": 59.33288,
+      "lon": 18.03129,
+      "datum": "2027-06-05",
+      "slutdatum": "2027-06-05",
+      "starttid": "14:00",
+      "sluttid": "15:00",
+      "aterkommande": false,
+      "kraverBokning": false,
+      "alder": {
+        "fran": null,
+        "till": null,
+        "kalla": "kategori tyder på små barn"
+      },
+      "pris": {
+        "lagsta": 0,
+        "text": "Gratis",
+        "status": "gratis"
+      },
+      "kategori": "Sagostund",
+      "underkategori": "Skaparverkstad",
+      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Nyhetsbrev_webb_1920_x_1005_px_1200_x_630_px_45_f84046c9d1.png",
+      "lank": "https://biblioteket.stockholm.se/evenemang/sagostund-pa-turkiska-11",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
