@@ -1,9 +1,9 @@
 {
-  "uppdaterad": "2026-12-28T12:45:06.588Z",
-  "antal": 899,
+  "uppdaterad": "2026-12-29T11:57:08.224Z",
+  "antal": 893,
   "kallor": {
     "Stockholms stadsbibliotek": {
-      "antal": 854,
+      "antal": 848,
       "fel": null
     },
     "kultur.stockholm": {
@@ -13,161 +13,6 @@
   },
   "utan_koordinat": 13,
   "evenemang": [
-    {
-      "id": "bib-q53espw7m05evr3ecftp6akf",
-      "titel": "Nyårspyssel i ateljén",
-      "beskrivning": "Kom och fira in det nya året med biblioteket! Vi gör nyårshattar och girlanger i ateljén. Allt material finns på plats. Passar alla barn. Drop-in.",
-      "arrangor": "Gubbängens bibliotek",
-      "plats": "Gubbängens bibliotek",
-      "stadsdel": null,
-      "lat": 59.26232,
-      "lon": 18.08416,
-      "datum": "2026-12-28",
-      "slutdatum": "2026-12-28",
-      "starttid": "14:00",
-      "sluttid": "16:00",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Jul_och_nyarspyssel_f47cf9f53e.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/nyarspyssel-i-ateljen-1",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-o6uo9oa20swdulwvqhzv0if8",
-      "titel": "Jullov i ateljén",
-      "beskrivning": "Välkommen till bibliotekets ateljé på jullovet! Här kan du skapa och spela spel tillsammans med andra. Gör egna julklappar, skapa personliga julkort, pyssla ihop en festlig nyårshatt eller utmana någon i brädspel. Vid vissa tillfällen bjuder vi även på mysig högläsning. Kom förbi när du vill, stanna en liten stund eller stanna länge. Drop in - ingen föranmälan behövs.",
-      "arrangor": "Tranströmerbiblioteket",
-      "plats": "Tranströmerbiblioteket",
-      "stadsdel": null,
-      "lat": 59.31458,
-      "lon": 18.07293,
-      "datum": "2026-12-28",
-      "slutdatum": "2026-12-28",
-      "starttid": "14:00",
-      "sluttid": "16:00",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Jullov_webbpuff_1200x630_a9739b58da.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/jullov-i-ateljen-7",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-ae6rcvpifszt6sngwy639nca",
-      "titel": "Skapa pärlplattor",
-      "beskrivning": "Kom och pyssla pärlplattor under jullovet! Kanske blir det en snöflinga, tomte, ett paket eller något helt annat. Drop-in, för barn i alla åldrar.",
-      "arrangor": "Bredängs bibliotek",
-      "plats": "Bredängs bibliotek",
-      "stadsdel": null,
-      "lat": 59.29464,
-      "lon": 17.934,
-      "datum": "2026-12-28",
-      "slutdatum": "2026-12-28",
-      "starttid": "14:00",
-      "sluttid": "16:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Jullov_1_026edf9832.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/parlplattor-3",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-uupn6zrxhevdpimevfhtbbi4",
-      "titel": "Vinterverkstad: Önsketräd!",
-      "beskrivning": "Vad hoppas du på inför det nya året? Kom och hjälp oss att få bibliotekets önsketräd att blomma! I ateljén skapar vi vackra kort och dekorationer där du får skriva eller rita dina drömmar, önskningar och mål inför 2027, och hänger sedan upp dem i trädet tillsammans med andra. För alla barn och unga. Drop-in.",
-      "arrangor": "Kungsholmens bibliotek Internationella biblioteket",
-      "plats": "Kungsholmens bibliotek Internationella biblioteket",
-      "stadsdel": null,
-      "lat": 59.33288,
-      "lon": 18.03129,
-      "datum": "2026-12-28",
-      "slutdatum": "2026-12-28",
-      "starttid": "14:00",
-      "sluttid": "15:00",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": null,
-        "till": null,
-        "kalla": "kategori tyder på små barn"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_57_14256ce796.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/vinterverkstad-onsketrad-1",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-ixt9b89lv4zx64h3pknoslkg",
-      "titel": "Önskefönstret",
-      "beskrivning": "Vad ser du framför dig för det nya året som snart är här? Kom och lyssna på en berättelse och måla vad du ser genom ditt önskefönster! För dig som är 6-12 år.",
-      "arrangor": "Husby bibliotek",
-      "plats": "Husby bibliotek",
-      "stadsdel": null,
-      "lat": 59.40909,
-      "lon": 17.9262,
-      "datum": "2026-12-28",
-      "slutdatum": "2026-12-28",
-      "starttid": "14:00",
-      "sluttid": "16:00",
-      "aterkommande": false,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 6,
-        "till": 12,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Husby_Nyarspyssel_och_paerlor_894d0c68f3.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/onskefonstret-1",
-      "kalla": "Stockholms stadsbibliotek"
-    },
     {
       "id": "bib-ykmdrfwaitoyp49f1uwcgpof",
       "titel": "Nyårspyssel på Bibblerian",
@@ -233,7 +78,7 @@
     {
       "id": "bib-omwzfv1cipfhct8ochhakl17",
       "titel": "Sommarskuggan-kalas!!",
-      "beskrivning": "Sommarskuggan har utsetts till vinnare i Barnens val 2026. Vi firar detta med ett Sommarskuggan-kalas! Det blir högläsning, Sommarskuggan-pyssel och fika.",
+      "beskrivning": "Sommarskuggan har utsetts till vinnare i Barnens val 2026. Vi firar detta med ett Sommarskuggan-kalas! Det blir disco, fika och Sommarskuggan-pyssel.",
       "arrangor": "Tranströmerbiblioteket",
       "plats": "Tranströmerbiblioteket",
       "stadsdel": null,
@@ -5064,37 +4909,6 @@
       "underkategori": null,
       "bild": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_83_3f4b7bde54.png",
       "lank": "https://biblioteket.stockholm.se/evenemang/hoglasning-115",
-      "kalla": "Stockholms stadsbibliotek"
-    },
-    {
-      "id": "bib-frqzw3rowht2nvzdm6fzsl3c",
-      "titel": "Lördagsklubben",
-      "beskrivning": "Lördagsklubben på Husby bibliotek fortsätter! Ett antal lördagar under våren ses vi och gör olika skapande aktiviteter ihop så som målar, pysslar, skriver, skapar smycken, spelar spel och får tips på nya böcker. Du får väldigt gärna komma med egna förslag och idéer på vad vi kan hitta på tillsammans! För dig som är 4-12 år och medföljande familj. Ingen föranmälan behövs, hoppas att vi ses!",
-      "arrangor": "Husby bibliotek",
-      "plats": "Husby bibliotek",
-      "stadsdel": null,
-      "lat": 59.40909,
-      "lon": 17.9262,
-      "datum": "2027-01-30",
-      "slutdatum": "2027-01-30",
-      "starttid": "13:00",
-      "sluttid": "14:00",
-      "aterkommande": true,
-      "kraverBokning": false,
-      "alder": {
-        "fran": 4,
-        "till": 12,
-        "kalla": "spann i text"
-      },
-      "pris": {
-        "lagsta": 0,
-        "text": "Gratis",
-        "status": "gratis"
-      },
-      "kategori": "Skaparverkstad",
-      "underkategori": null,
-      "bild": "https://biblioteket.stockholm.se/cdn/strapi//large_Loerdagsklubben_22bc2d7107.png",
-      "lank": "https://biblioteket.stockholm.se/evenemang/lordagsklubben-107",
       "kalla": "Stockholms stadsbibliotek"
     },
     {
